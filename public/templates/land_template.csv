@@ -1,0 +1,2 @@
+locality_slug,village,survey_no,block_no,tp_scheme,original_plot_no,final_plot_no,lon,lat,boundary_kind,area_sqm,land_use,zoning,na_status,fsi,dev_regulations,ownership_type,road_frontage_m,road_width_m,corner_plot,listing_status,asking_price,rate,rate_unit,contact_business_name,contact_phone,contact_email,visibility,source_code,source_url,retrieved_on,verification,confidence
+shela,Shela,123/1,456,TP-1 (Shela),45,78,72.476,23.003,none,4180,residential,,,,,,30,18,false,available,85000000,17000,per_sqyd,Example Realty LLP,+91-79-00000000,,draft,,,2026-12-10,market_reported,low

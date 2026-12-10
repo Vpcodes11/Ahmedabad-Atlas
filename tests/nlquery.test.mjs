@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+if (!fs.existsSync('.test-build/nlquery.js')) throw new Error('run calc.test.mjs first (builds .test-build)');
+const { parseQuery } = await import('../.test-build/nlquery.js');
+const L = [{ slug: 'bopal', name: 'Bopal' }, { slug: 'south-bopal', name: 'South Bopal' }, { slug: 'shela', name: 'Shela' }, { slug: 'shilaj', name: 'Shilaj' }];
+test('locality longest-match', () => { assert.equal(parseQuery('projects in South Bopal', L).filters.locality, 'south-bopal'); });
+test('budget & bhk', () => { const p = parseQuery('3 BHK under 85 lakh', L); assert.equal(p.filters.budgetMax, 8500000); assert.deepEqual(p.filters.configs, ['3 BHK']); });
+test('last two years', () => { assert.equal(parseQuery('commercial projects launched in the last two years', L, 2026).filters.launchFrom, 2024); });
+test('metro', () => { assert.equal(parseQuery('residential projects close to metro stations', L).filters.metroKm, 1); });

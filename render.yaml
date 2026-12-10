@@ -1,0 +1,27 @@
+# Render Blueprint: New → Blueprint → select this repo. Creates a Postgres (PostGIS enabled on boot) + web service.
+databases:
+  - name: atlas-db
+    plan: free
+    postgresMajorVersion: "16"
+    databaseName: atlas
+services:
+  - type: web
+    name: ahmedabad-atlas
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm run start:prod
+    healthCheckPath: /api/sources
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATABASE_URL_OWNER
+        fromDatabase: { name: atlas-db, property: connectionString }
+      - key: AUTH_SECRET
+        generateValue: true
+      - key: SEED_ADMIN_EMAIL
+        sync: false
+      - key: SEED_ADMIN_PASSWORD
+        sync: false
+      - key: NEXT_PUBLIC_VECTOR_STYLE_BASE
+        value: https://tiles.openfreemap.org/styles

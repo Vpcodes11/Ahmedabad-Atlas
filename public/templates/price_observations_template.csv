@@ -1,0 +1,2 @@
+project_rera_or_slug,observed_on,price_kind,configuration,amount,amount_min,amount_max,rate,rate_unit,area_basis,sample_size,source_code,source_url,retrieved_on,verification,confidence
+PR/GJ/AHMEDABAD/XXXX/XXX/XXXX,2026-11-30,asking,3 BHK,,9500000,14500000,6200,per_sqft,carpet,,,https://example.com/price-list.pdf,2026-12-10,developer_reported,medium

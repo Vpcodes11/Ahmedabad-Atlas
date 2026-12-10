@@ -1,0 +1,19 @@
+# One-command local/self-hosted stack:  AUTH_SECRET=$(openssl rand -base64 48) SEED_ADMIN_PASSWORD=... docker compose up --build
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment: { POSTGRES_USER: atlas, POSTGRES_PASSWORD: atlas_owner_pw, POSTGRES_DB: atlas }
+    volumes: [dbdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U atlas"], interval: 5s, retries: 20 }
+  app:
+    build: .
+    depends_on: { db: { condition: service_healthy } }
+    ports: ["3000:3000"]
+    environment:
+      DATABASE_URL_OWNER: postgres://atlas:atlas_owner_pw@db:5432/atlas
+      DATABASE_URL: postgres://atlas_app:atlas_app_runtime_pw@db:5432/atlas
+      AUTH_SECRET: ${AUTH_SECRET:?set AUTH_SECRET}
+      SEED_ADMIN_EMAIL: ${SEED_ADMIN_EMAIL:-admin@example.com}
+      SEED_ADMIN_PASSWORD: ${SEED_ADMIN_PASSWORD:-}
+    volumes: [uploads:/app/storage/uploads]
+volumes: { dbdata: {}, uploads: {} }

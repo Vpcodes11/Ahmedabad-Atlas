@@ -1,0 +1,42 @@
+@import 'maplibre-gl/dist/maplibre-gl.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body { height: 100%; background: #07090d; color: #e3e8ef; -webkit-font-smoothing: antialiased; }
+body { font-family: var(--font-sans), system-ui, sans-serif; font-feature-settings: 'ss01', 'cv11'; }
+.font-mono, .tabular-nums { font-variant-numeric: tabular-nums; }
+::selection { background: rgba(34, 211, 238, 0.35); }
+* { scrollbar-width: thin; scrollbar-color: #263244 transparent; }
+
+/* MapLibre controls in Atlas style */
+.maplibregl-ctrl-group { background: rgba(11, 15, 21, 0.88) !important; border: 1px solid rgba(255,255,255,0.08); border-radius: 10px !important; box-shadow: 0 10px 30px -10px rgba(0,0,0,.7) !important; backdrop-filter: blur(12px); overflow: hidden; }
+.maplibregl-ctrl-group button { width: 34px !important; height: 34px !important; }
+.maplibregl-ctrl-group button + button { border-top: 1px solid rgba(255,255,255,0.06) !important; }
+.maplibregl-ctrl-group button .maplibregl-ctrl-icon { filter: invert(0.88); }
+.maplibregl-ctrl-group button:hover { background-color: rgba(255,255,255,0.06) !important; }
+.maplibregl-ctrl-scale { background: rgba(11,15,21,.75) !important; color: #b8c1cf !important; border-color: #5d6b80 !important; font: 10.5px var(--font-mono), monospace; }
+.maplibregl-ctrl-attrib { background: rgba(7,9,13,.75) !important; color: #8a96a8 !important; font-size: 10px; }
+.maplibregl-ctrl-attrib a { color: #b8c1cf !important; }
+.maplibregl-ctrl-attrib-button { filter: invert(1); }
+.maplibregl-ctrl-bottom-right { bottom: 8px; right: 6px; }
+.maplibregl-ctrl-bottom-left { left: 64px; bottom: 6px; }
+.atlas-popup .maplibregl-popup-content { background: rgba(11,15,21,.95); border: 1px solid rgba(255,255,255,.08); color: #e3e8ef; padding: 7px 10px; border-radius: 8px; font: 12px var(--font-sans), sans-serif; box-shadow: 0 10px 30px -8px rgba(0,0,0,.8); }
+.atlas-popup .maplibregl-popup-tip { border-top-color: rgba(11,15,21,.95) !important; border-bottom-color: rgba(11,15,21,.95) !important; }
+.atlas-popup .pp-t { font-weight: 600; color: #fff; }
+.atlas-popup .pp-s { color: #8a96a8; font-size: 11px; margin-top: 1px; text-transform: capitalize; }
+.atlas-popup b { color: #f0abfc; }
+
+input[type=range] { accent-color: #22d3ee; }
+
+@media print {
+  html, body { background: #fff !important; color: #111 !important; }
+  .no-print { display: none !important; }
+  .print-table td, .print-table th { color: #111 !important; border-color: #ccc !important; }
+}
+@media (max-width: 767px) {
+  .maplibregl-ctrl-bottom-right { bottom: 60px; }
+  .maplibregl-ctrl-bottom-left { left: 6px; bottom: 60px; }
+  .maplibregl-ctrl-fullscreen { display: none !important; }
+}

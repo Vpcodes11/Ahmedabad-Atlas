@@ -1,0 +1,2 @@
+name,slug,website,phone,email,whatsapp,office_address,description,visibility,source_code,source_url,retrieved_on,verification,confidence
+Example Developers Pvt Ltd,example-developer,https://example.com,+91-79-00000000,sales@example.com,,"Corporate Rd, Ahmedabad",,public,,https://example.com/about,2026-12-10,developer_reported,medium

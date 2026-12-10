@@ -1,0 +1,2 @@
+project_rera_or_slug,observed_on,inventory_kind,configuration,total_units,booked_units,sold_units,available_units,reserved_units,source_code,source_url,retrieved_on,verification,confidence
+PR/GJ/AHMEDABAD/XXXX/XXX/XXXX,2026-09-30,developer_reported_bookings,,252,140,,112,,gujrera,https://gujrera.gujarat.gov.in/...,2026-12-10,officially_verified,high

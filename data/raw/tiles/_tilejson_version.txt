@@ -1,0 +1,2 @@
+https://tiles.openfreemap.org/planet/20261122_124456_pt/{z}/{x}/{y}.pbf
+2026-12-10T07:28:53.819Z
