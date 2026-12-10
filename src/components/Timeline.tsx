@@ -28,7 +28,7 @@ export default function Timeline() {
   const cur = rows.find((r) => r.yr === year);
   const totalObs = rows.reduce((a, r) => a + r.observations, 0);
   return (
-    <div className={cx('no-print absolute bottom-3 z-20 rounded-xl border border-white/[0.07] bg-ink-900/90 px-4 py-3 shadow-xl backdrop-blur-xl', tab ? 'left-[434px]' : 'left-[66px]', 'right-[60px] max-md:inset-x-2 max-md:bottom-16')} data-testid="timeline">
+    <div className={cx('no-print absolute bottom-3 z-20 rounded-xl border border-white/[0.07] bg-ink-900/90 px-4 py-3 shadow-xl backdrop-blur-xl', tab ? 'left-[454px]' : 'left-[86px]', 'right-[60px] max-md:inset-x-2 max-md:bottom-16')} data-testid="timeline">
       <div className="flex items-center gap-3">
         <button onClick={() => { if (!playing && year >= (rows.at(-1)?.yr ?? 2029)) setFilters({ year: 2010 }); setPlaying(!playing); }} className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-cyan-400 text-ink-950" aria-label="Play timeline">{playing ? <Pause size={14} /> : <Play size={14} />}</button>
         <div className="w-14 shrink-0 font-mono text-xl font-semibold text-white">{year}</div>

@@ -55,7 +55,7 @@ export default function TopBar() {
   }
 
   return (
-    <div className="no-print pointer-events-none absolute left-0 right-0 top-0 z-30 flex items-start gap-2 p-2 md:left-14 md:p-3">
+    <div className="no-print pointer-events-none absolute left-0 right-0 top-0 z-30 flex items-start gap-2 p-2 md:left-[76px] md:p-3">
       <div ref={box} className="pointer-events-auto relative w-full max-w-[560px]">
         <Glass className="flex h-11 items-center gap-1 px-1.5">
           <div className="flex rounded-md bg-white/[0.04] p-0.5">
@@ -64,7 +64,7 @@ export default function TopBar() {
           </div>
           <input value={q} onChange={(e) => { setQ(e.target.value); setOpen(true); }} onFocus={() => setOpen(true)}
             onKeyDown={(e) => { if (e.key === 'Enter' && mode === 'ask') ask(); if (e.key === 'Escape') setOpen(false); }}
-            placeholder={mode === 'search' ? 'Projects, developers, localities, RERA no., survey / FP / TP no., landmarks, lat,lng' : 'Ask the map — e.g. “3 BHK under ₹1 crore near metro”'}
+            placeholder={mode === 'search' ? 'Search a locality, project, landmark or RERA no.' : 'Ask the map — e.g. “3 BHK under ₹1 crore near metro”'}
             className="h-9 min-w-0 flex-1 bg-transparent px-2 text-[13.5px] text-white placeholder:text-ink-500 focus:outline-none" data-testid="search-input" />
           {loading ? <Loader2 size={16} className="mr-2 animate-spin text-cyan-300" /> : mode === 'ask' && <button onClick={() => ask()} className="mr-1 grid h-8 w-8 place-items-center rounded text-cyan-300 hover:bg-white/10" aria-label="Ask"><CornerDownLeft size={15} /></button>}
         </Glass>

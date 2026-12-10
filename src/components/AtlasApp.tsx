@@ -2,7 +2,7 @@
 import type React from 'react';
 import dynamic from 'next/dynamic';
 import { useEffect, useState } from 'react';
-import { Compass, SlidersHorizontal, Layers, Flame, LandPlot, MapPinned, Building2, Bookmark, Info, Calculator, GitCompare, ShieldCheck, LogIn, X, ChevronUp, ChevronDown } from 'lucide-react';
+import { Compass, SlidersHorizontal, Layers, Flame, LandPlot, MapPinned, Building2, Bookmark, Info, Calculator, GitCompare, ShieldCheck, LogIn, X, ChevronUp, ChevronDown, HelpCircle } from 'lucide-react';
 import { useAtlas, useData, type Tab } from '@/lib/store';
 import { useUrlState } from '@/lib/urlstate';
 import { api } from '@/lib/fetcher';
@@ -25,19 +25,26 @@ import DetailPanel from './detail/DetailPanel';
 import CompareModal from './modals/CompareModal';
 import LocalityCompareModal from './modals/LocalityCompareModal';
 import CalculatorsModal from './modals/CalculatorsModal';
+import Welcome from './Welcome';
 
 const MapView = dynamic(() => import('./map/MapView'), { ssr: false, loading: () => <div className="absolute inset-0 grid place-items-center bg-ink-950 text-ink-400">Loading 3D map…</div> });
 
-const NAV: { tab: Exclude<Tab, null>; label: string; icon: any }[] = [
-  { tab: 'explore', label: 'Explore projects', icon: Compass },
-  { tab: 'filters', label: 'Filters', icon: SlidersHorizontal },
-  { tab: 'layers', label: 'Map layers', icon: Layers },
-  { tab: 'analytics', label: 'Market analytics', icon: Flame },
-  { tab: 'land', label: 'Land intelligence', icon: LandPlot },
-  { tab: 'localities', label: 'Localities', icon: MapPinned },
-  { tab: 'developers', label: 'Developers', icon: Building2 },
-  { tab: 'saved', label: 'Saved & collections', icon: Bookmark },
+const NAV: { tab: Exclude<Tab, null>; label: string; short: string; icon: any }[] = [
+  { tab: 'explore', label: 'Explore projects', short: 'Projects', icon: Compass },
+  { tab: 'filters', label: 'Filters', short: 'Filters', icon: SlidersHorizontal },
+  { tab: 'layers', label: 'Map layers', short: 'Layers', icon: Layers },
+  { tab: 'analytics', label: 'Market analytics', short: 'Prices', icon: Flame },
+  { tab: 'land', label: 'Land intelligence', short: 'Land', icon: LandPlot },
+  { tab: 'localities', label: 'Localities', short: 'Areas', icon: MapPinned },
+  { tab: 'developers', label: 'Developers', short: 'Builders', icon: Building2 },
+  { tab: 'saved', label: 'Saved & collections', short: 'Saved', icon: Bookmark },
 ];
+
+function RailBtn({ label, short, active, onClick, children, badge, href }: { label: string; short: string; active?: boolean; onClick?: () => void; children: React.ReactNode; badge?: number; href?: string }) {
+  const cls = cx('relative flex w-[64px] flex-col items-center gap-0.5 rounded-lg py-1.5 text-[10.5px] leading-tight transition-colors', active ? 'bg-cyan-400/15 text-cyan-200' : 'text-ink-300 hover:bg-white/[0.06] hover:text-white');
+  const inner = <>{children}<span>{short}</span>{badge ? <span className="absolute right-2 top-0.5 grid h-4 min-w-4 place-items-center rounded-full bg-emerald-500 px-1 text-[9px] font-bold text-ink-950">{badge}</span> : null}</>;
+  return href ? <a href={href} title={label} className={cls}>{inner}</a> : <button title={label} aria-label={label} onClick={onClick} className={cls}>{inner}</button>;
+}
 
 const PANELS: Record<Exclude<Tab, null>, { title: string; C: () => React.ReactElement }> = {
   explore: { title: 'Explore', C: ExplorePanel }, filters: { title: 'Filters', C: FiltersPanel }, layers: { title: 'Map layers', C: LayersPanel },
@@ -52,9 +59,9 @@ export default function AtlasApp() {
   const [sheetOpen, setSheetOpen] = useState(true);
 
   useEffect(() => {
+    try { if (!localStorage.getItem('atlas_welcome_v1')) useAtlas.setState({ welcomeOpen: true }); } catch { useAtlas.setState({ welcomeOpen: true }); }
     api('/api/meta').then((m) => useData.getState().setD({ meta: m })).catch(() => {});
     api('/api/auth/me').then((r) => useAtlas.setState({ user: r.user })).catch(() => {});
-    if (window.innerWidth < 768) useAtlas.setState({ tab: null });
   }, []);
 
   const Panel = tab ? PANELS[tab] : null;
@@ -64,19 +71,20 @@ export default function AtlasApp() {
     <main className="fixed inset-0 overflow-hidden bg-ink-950 text-ink-100">
       <MapView />
 
-      {/* Navigation rail (desktop) */}
-      <nav className="no-print absolute inset-y-0 left-0 z-30 hidden w-14 flex-col items-center border-r border-white/[0.06] bg-ink-950/90 py-3 backdrop-blur-xl md:flex">
-        <a href="/" className="mb-4 grid h-9 w-9 place-items-center rounded-lg bg-gradient-to-br from-emerald-400 to-cyan-500 font-mono text-[15px] font-bold text-ink-950" title="Ahmedabad Atlas">A</a>
-        <div className="flex flex-1 flex-col gap-1">
-          {NAV.map(({ tab: t, label, icon: I }) => <IconBtn key={t} label={label} active={tab === t} onClick={() => set({ tab: tab === t ? null : t })}><I size={18} strokeWidth={1.7} /></IconBtn>)}
-          <div className="my-1 h-px w-6 self-center bg-white/10" />
-          <IconBtn label={`Compare (${compare.length})`} onClick={() => set({ compareOpen: true })} className="relative"><GitCompare size={18} strokeWidth={1.7} />{compare.length > 0 && <span className="absolute -right-0.5 -top-0.5 grid h-4 w-4 place-items-center rounded-full bg-emerald-500 text-[9px] font-bold text-ink-950">{compare.length}</span>}</IconBtn>
-          <IconBtn label="Calculators" onClick={() => set({ calcOpen: true })}><Calculator size={18} strokeWidth={1.7} /></IconBtn>
+      {/* Navigation rail (desktop) — icons with labels */}
+      <nav className="no-print absolute inset-y-0 left-0 z-30 hidden w-[76px] flex-col items-center overflow-y-auto border-r border-white/[0.06] bg-ink-950/90 py-3 backdrop-blur-xl md:flex">
+        <a href="/" className="mb-3 grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-gradient-to-br from-emerald-400 to-cyan-500 font-mono text-[15px] font-bold text-ink-950" title="Ahmedabad Atlas">A</a>
+        <div className="flex flex-1 flex-col items-center gap-0.5">
+          {NAV.map(({ tab: t, label, short, icon: I }) => <RailBtn key={t} label={label} short={short} active={tab === t} onClick={() => set({ tab: tab === t ? null : t })}><I size={18} strokeWidth={1.7} /></RailBtn>)}
+          <div className="my-1.5 h-px w-8 bg-white/10" />
+          <RailBtn label={`Compare (${compare.length})`} short="Compare" badge={compare.length} onClick={() => set({ compareOpen: true })}><GitCompare size={18} strokeWidth={1.7} /></RailBtn>
+          <RailBtn label="Calculators" short="Calculate" onClick={() => set({ calcOpen: true })}><Calculator size={18} strokeWidth={1.7} /></RailBtn>
         </div>
-        <div className="flex flex-col gap-1">
-          <IconBtn label="Data sources & limitations" active={tab === 'about'} onClick={() => set({ tab: tab === 'about' ? null : 'about' })}><Info size={18} strokeWidth={1.7} /></IconBtn>
-          {staff ? <a href="/admin" title="Admin control centre" className="grid h-9 w-9 place-items-center rounded-md text-ink-300 hover:bg-white/[0.06] hover:text-white"><ShieldCheck size={18} strokeWidth={1.7} /></a>
-            : !user && <a href="/login" title="Sign in" className="grid h-9 w-9 place-items-center rounded-md text-ink-300 hover:bg-white/[0.06] hover:text-white"><LogIn size={18} strokeWidth={1.7} /></a>}
+        <div className="mt-2 flex flex-col items-center gap-0.5">
+          <RailBtn label="How to use this map" short="Help" onClick={() => set({ welcomeOpen: true })}><HelpCircle size={18} strokeWidth={1.7} /></RailBtn>
+          <RailBtn label="Data sources & limitations" short="Sources" active={tab === 'about'} onClick={() => set({ tab: tab === 'about' ? null : 'about' })}><Info size={18} strokeWidth={1.7} /></RailBtn>
+          {staff ? <RailBtn label="Admin control centre" short="Admin" href="/admin"><ShieldCheck size={18} strokeWidth={1.7} /></RailBtn>
+            : !user && <RailBtn label="Sign in" short="Sign in" href="/login"><LogIn size={18} strokeWidth={1.7} /></RailBtn>}
         </div>
       </nav>
 
@@ -85,7 +93,7 @@ export default function AtlasApp() {
       {/* Side panel: floating on desktop, bottom sheet on mobile */}
       {Panel && (
         <Glass className={cx('no-print absolute z-20 flex flex-col overflow-hidden',
-          'inset-x-0 bottom-14 rounded-b-none md:bottom-3 md:left-[64px] md:right-auto md:top-[64px] md:w-[360px] md:rounded-xl',
+          'inset-x-0 bottom-14 rounded-b-none md:bottom-3 md:left-[84px] md:right-auto md:top-[64px] md:w-[360px] md:rounded-xl',
           sheetOpen ? 'max-h-[62vh] md:max-h-none' : 'max-h-12 md:max-h-none')}>
           <div className="flex items-center justify-between border-b border-white/[0.06] px-4 py-2.5">
             <h2 className="text-[13px] font-semibold tracking-wide text-white">{Panel.title}</h2>
@@ -104,16 +112,17 @@ export default function AtlasApp() {
       <Timeline />
       <ToolResult />
 
-      {meta && meta.counts.real_projects === 0 && (
-        <button onClick={() => set({ tab: 'about' })} className="no-print absolute left-1/2 top-[60px] z-10 hidden -translate-x-1/2 items-center gap-2 rounded-full border border-fuchsia-400/25 bg-ink-950/85 px-3 py-1 text-2xs text-fuchsia-200 backdrop-blur md:flex">
-          <span className="h-1.5 w-1.5 rounded-full bg-fuchsia-400" /> Project & land records are DEMO data · geography, wards, metro & amenities are real open data · <span className="underline">details</span>
+      {meta && meta.counts.real_projects === 0 && !tab && (
+        <button onClick={() => set({ welcomeOpen: true })} className="no-print absolute left-1/2 top-[62px] z-10 hidden -translate-x-1/2 items-center gap-2 rounded-full border border-fuchsia-400/25 bg-ink-950/85 px-3 py-1 text-2xs text-fuchsia-200 backdrop-blur md:flex">
+          <span className="h-1.5 w-1.5 rounded-full bg-fuchsia-400" /> Projects & land shown are sample data · <span className="underline">what’s real?</span>
         </button>
       )}
+      <Welcome />
 
       {/* Mobile bottom navigation */}
       <nav className="no-print absolute inset-x-0 bottom-0 z-30 flex h-14 items-center justify-around border-t border-white/[0.06] bg-ink-950/95 backdrop-blur md:hidden">
-        {NAV.slice(0, 5).map(({ tab: t, label, icon: I }) => <IconBtn key={t} label={label} active={tab === t} onClick={() => { set({ tab: tab === t ? null : t }); setSheetOpen(true); }}><I size={19} /></IconBtn>)}
-        <IconBtn label="More: localities" active={tab === 'localities'} onClick={() => set({ tab: 'localities' })}><MapPinned size={19} /></IconBtn>
+        {[NAV[0], NAV[1], NAV[2], NAV[3], NAV[5]].map(({ tab: t, label, short, icon: I }) => <button key={t} aria-label={label} onClick={() => { set({ tab: tab === t ? null : t }); setSheetOpen(true); }} className={cx('flex flex-col items-center gap-0.5 px-2 text-[10px]', tab === t ? 'text-cyan-300' : 'text-ink-300')}><I size={19} />{short}</button>)}
+        <button aria-label="Help" onClick={() => set({ welcomeOpen: true })} className="flex flex-col items-center gap-0.5 px-2 text-[10px] text-ink-300"><HelpCircle size={19} />Help</button>
       </nav>
 
       <CompareModal />

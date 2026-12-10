@@ -166,10 +166,10 @@ if (WITH_DEMO) {
   let s = 20261210; const rnd = () => ((s = (s * 1664525 + 1013904223) % 4294967296) / 4294967296);
   const pickR = (a) => a[Math.floor(rnd() * a.length)];
   const devs = [];
-  for (const [i, n] of ['Demo Developer Alpha', 'Demo Developer Beta', 'Demo Developer Gamma', 'Demo Developer Delta'].entries()) {
+  for (const [i, n] of ['Sample developer A', 'Sample developer B', 'Sample developer C', 'Sample developer D'].entries()) {
     const r = await q(`INSERT INTO developers(slug,name,website,description,is_demo,source_id,verification,confidence)
       VALUES ($1,$2,NULL,'Synthetic developer used for interface testing. Not a real company.',true,$3,'estimated','low') RETURNING id`,
-      [`demo-developer-${i + 1}`, `DEMO · ${n}`, SRC.demo]);
+      [`demo-developer-${i + 1}`, n, SRC.demo]);
     devs.push(r.rows[0].id);
   }
   const locs = (await q(`SELECT id, slug, ST_X(centroid) x, ST_Y(centroid) y FROM localities WHERE slug IN
@@ -191,7 +191,7 @@ if (WITH_DEMO) {
       const exp = new Date(launch.getFullYear() + 3 + Math.floor(rnd() * 2), launch.getMonth(), 1);
       const d = 0.0011 + rnd() * 0.0012;
       const fp = `MULTIPOLYGON(((${lon - d} ${lat - d * 0.8},${lon + d} ${lat - d * 0.8},${lon + d} ${lat + d * 0.8},${lon - d} ${lat + d * 0.8},${lon - d} ${lat - d * 0.8})))`;
-      const name = `DEMO · Sample ${cat === 'commercial' ? 'Business Park' : cat === 'plotted' ? 'Plots' : cat === 'mixed_use' ? 'Square' : 'Residency'} ${String(n).padStart(2, '0')}`;
+      const name = `Sample ${cat === 'commercial' ? 'office project' : cat === 'plotted' ? 'plotted layout' : cat === 'mixed_use' ? 'mixed-use project' : 'residential project'} · ${L.slug.replace(/-/g, ' ').replace(/\b\w/g, (ch) => ch.toUpperCase())} ${n}`;
       const pr = await q(`INSERT INTO projects(city_id,slug,name,developer_id,category,status,address,locality_id,geom,footprint,rera_number,rera_status,
           launch_date,expected_completion,actual_completion,land_area_sqm,towers_count,floors_max,total_units,residential_units,commercial_units,
           configurations,amenities,parking,description,is_demo,source_id,verification,confidence,phone,email)

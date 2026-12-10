@@ -21,7 +21,7 @@ body { font-family: var(--font-sans), system-ui, sans-serif; font-feature-settin
 .maplibregl-ctrl-attrib a { color: #b8c1cf !important; }
 .maplibregl-ctrl-attrib-button { filter: invert(1); }
 .maplibregl-ctrl-bottom-right { bottom: 8px; right: 6px; }
-.maplibregl-ctrl-bottom-left { left: 64px; bottom: 6px; }
+.maplibregl-ctrl-bottom-left { left: 84px; bottom: 6px; }
 .atlas-popup .maplibregl-popup-content { background: rgba(11,15,21,.95); border: 1px solid rgba(255,255,255,.08); color: #e3e8ef; padding: 7px 10px; border-radius: 8px; font: 12px var(--font-sans), sans-serif; box-shadow: 0 10px 30px -8px rgba(0,0,0,.8); }
 .atlas-popup .maplibregl-popup-tip { border-top-color: rgba(11,15,21,.95) !important; border-bottom-color: rgba(11,15,21,.95) !important; }
 .atlas-popup .pp-t { font-weight: 600; color: #fff; }

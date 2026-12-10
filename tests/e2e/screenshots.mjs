@@ -5,8 +5,9 @@ const B = process.env.BASE_URL ?? 'http://localhost:3000';
 const OUT = 'docs/screenshots'; fs.mkdirSync(OUT, { recursive: true });
 const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH ?? '/usr/bin/google-chrome', args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--no-sandbox'] });
 const errors = [];
-async function page(w, h, mobile = false) {
+async function page(w, h, mobile = false, welcome = false) {
   const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1, isMobile: mobile, hasTouch: mobile });
+  if (!welcome) await ctx.addInitScript(() => { try { localStorage.setItem('atlas_welcome_v1', '1'); } catch {} });
   const p = await ctx.newPage();
   p.on('console', (m) => { if (m.type() === 'error') errors.push(m.text().slice(0, 300)); });
   p.on('pageerror', (e) => errors.push('pageerror: ' + e.message));
@@ -17,6 +18,8 @@ const shot = async (p, name) => { await p.screenshot({ path: `${OUT}/${name}.png
 const projects = await (await fetch(`${B}/api/projects?locality=shela`)).json();
 const pid = projects.features[0]?.id ?? (await (await fetch(`${B}/api/projects`)).json()).features[0].id;
 
+const w0 = await page(1600, 940, false, true);
+await w0.goto(`${B}/`); await idle(w0, 9000); await shot(w0, '00-welcome');
 const p = await page(1600, 940);
 await p.goto(`${B}/`); await idle(p, 9000); await shot(p, '01-overview-3d');
 await p.goto(`${B}/?v=23.01700,72.50500,15.40,62,-28&l=projects,land,buildings,localities,metro,airport,flyovers,highways`); await idle(p, 9000); await shot(p, '02-buildings-3d-close');
@@ -34,7 +37,7 @@ await p.goto(`${B}/?cmp=` + projects.features.slice(0, 3).map((f) => 'project:' 
 await p.click('[aria-label^="Compare ("]'); await idle(p, 4000); await shot(p, '10-compare');
 await p.keyboard.press('Escape'); await p.goto(`${B}/?l=projects,land,buildings,metro&v=23.00700,72.47800,14.2,0,0&d=2`); await idle(p, 6000);
 await p.click('[aria-label="Land intelligence"]'); await idle(p, 2000);
-await p.click('[data-testid=tool-area]'); const box = { x: 800, y: 450 };
+await p.click('[data-testid=tool-more]'); await p.waitForTimeout(300); await p.click('[data-testid=tool-area]'); const box = { x: 800, y: 450 };
 for (const [dx, dy] of [[0, 0], [160, -20], [190, 130], [10, 150]]) { await p.mouse.click(box.x + dx, box.y + dy); await p.waitForTimeout(250); }
 await p.mouse.dblclick(box.x + 10, box.y + 150); await idle(p, 800); await p.click('button:text-is("Analyse")').catch(() => {}); await idle(p, 2500); await shot(p, '11-land-area-analysis');
 await p.goto(`${B}/`); await idle(p, 4000); await p.click('[aria-label="Calculators"]'); await idle(p, 1000); await p.click('text=Appreciation & returns', { timeout: 15000 }).catch(() => {}); await idle(p, 1500); await shot(p, '12-calculators');
@@ -48,6 +51,7 @@ await p.setInputFiles('[data-testid=import-file]', '/tmp/import.csv'); await p.c
 await p.click('text=Discard').catch(() => {});
 // mobile
 const m = await page(390, 844, true);
+const mw = await page(390, 844, true, true); await mw.goto(`${B}/`); await idle(mw, 6000); await shot(mw, '19-mobile-welcome');
 await m.goto(`${B}/`); await idle(m, 9000); await shot(m, '17-mobile-map');
 await m.goto(`${B}/?sel=project:${pid}`); await idle(m, 8000); await shot(m, '18-mobile-detail');
 await browser.close();

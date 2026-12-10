@@ -63,6 +63,7 @@ interface AtlasState {
   radiusRings: boolean;
   floorMode: boolean;
   assistantOpen: boolean;
+  welcomeOpen: boolean;
   bbox: [number, number, number, number] | null;
   flyTo: { lon: number; lat: number; zoom?: number; pitch?: number; bearing?: number; t: number } | null;
   fitBounds: { bounds: [number, number, number, number]; t: number } | null;
@@ -82,7 +83,7 @@ export const useAtlas = create<AtlasState>((set, get) => ({
   view: INITIAL_VIEW,
   basemap: 'dark', is3D: true, terrain: false,
   layers: DEFAULT_LAYERS, heatmap: null, heatmapBasis: null,
-  filters: DEFAULT_FILTERS, selection: null, tab: 'explore', tool: 'none',
+  filters: DEFAULT_FILTERS, selection: null, tab: null, tool: 'none', welcomeOpen: false,
   compare: [], compareOpen: false, localityCompare: [], locCmpOpen: false, calcOpen: false, timelineOpen: false,
   radiusRings: false, floorMode: false, assistantOpen: false, bbox: null, flyTo: null, fitBounds: null, userOverlay: null, user: null,
   set: (p) => set(p),
