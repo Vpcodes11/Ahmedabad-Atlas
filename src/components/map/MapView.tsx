@@ -292,7 +292,8 @@ export default function MapView() {
     add({ id: 'proj-cluster-count', type: 'symbol', source: 'projects', filter: ['has', 'point_count'], layout: { 'text-field': ['get', 'point_count_abbreviated'], 'text-font': FONT_B, 'text-size': 12, 'text-allow-overlap': true }, paint: { 'text-color': '#ecfdf5' } });
     add({ id: 'sel-point', type: 'circle', source: 'selPoint', paint: { 'circle-radius': 18, 'circle-color': 'rgba(34,211,238,0.12)', 'circle-stroke-color': '#67e8f9', 'circle-stroke-width': 1.5 } });
     add({ id: 'proj-point', type: 'circle', source: 'projects', filter: ['!', ['has', 'point_count']], paint: {
-      'circle-radius': ['interpolate', ['linear'], ['zoom'], 10, 5, 16, 9],
+      'circle-radius': ['interpolate', ['linear'], ['zoom'], 10, ['case', ['==', ['get', 'geo'], 'locality'], 3.5, 5], 16, ['case', ['==', ['get', 'geo'], 'locality'], 6, 9]],
+      'circle-opacity': ['case', ['==', ['get', 'geo'], 'locality'], 0.6, 1],
       'circle-color': ['case', ['get', 'is_demo'], '#0b0f15', ['get', 'color']],
       'circle-stroke-color': ['case', ['get', 'is_demo'], ['get', 'color'], '#f8fafc'],
       'circle-stroke-width': ['case', ['get', 'is_demo'], 2.6, 1.6] } });

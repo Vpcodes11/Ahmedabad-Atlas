@@ -9,7 +9,7 @@ async function load(slug: string) {
   return withDb(session, async (c) => {
     const p = (await c.query(`SELECT p.*, ST_X(geom) lon, ST_Y(geom) lat, d.name developer_name, d.slug developer_slug, l.name locality_name, s.organization source_org
       FROM projects p LEFT JOIN developers d ON d.id=p.developer_id LEFT JOIN localities l ON l.id=p.locality_id LEFT JOIN data_sources s ON s.id=p.source_id
-      WHERE (p.slug=$1 OR p.id::text=$1) AND p.visibility<>'archived'`, [slug])).rows[0];
+      WHERE (p.slug=$1 OR p.id::text=$1) AND (p.visibility = 'public' OR app_is_staff())`, [slug])).rows[0];
     if (!p) return null;
     const prices = (await c.query(`SELECT * FROM price_observations WHERE subject_type='project' AND subject_id=$1 ORDER BY observed_on DESC`, [p.id])).rows;
     const inv = (await c.query(`SELECT * FROM inventory_observations WHERE project_id=$1 ORDER BY observed_on DESC LIMIT 1`, [p.id])).rows[0];

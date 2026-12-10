@@ -20,7 +20,7 @@ const META: Partial<Record<LayerKey, { sub: string; color?: string; disabled?: b
   airport: { sub: 'OSM aerodrome', color: '#e2e8f0' },
   schools: { sub: 'OSM POIs', color: '#a78bfa' }, hospitals: { sub: 'OSM POIs', color: '#f472b6' }, shopping: { sub: 'OSM POIs', color: '#fbbf24' },
   finance: { sub: 'OSM POIs', color: '#60a5fa' }, parks: { sub: 'OSM POIs', color: '#4ade80' },
-  tpSchemes: { sub: 'Not loaded — AUDA TP schemes are published as PDF maps. Import digitised GIS via Admin → Import → boundaries.', disabled: true },
+  tpSchemes: { sub: 'Boundaries not available as GIS. The official AUDA list of 94 schemes (with sanction dates & F-form PDFs) is searchable — type e.g. “TP 419” in search.', disabled: true },
   dpZones: { sub: 'Not loaded — no authoritative DP-2021 zoning GIS available to this build.', disabled: true },
   floodZones: { sub: 'Not loaded — no authoritative flood hazard dataset obtained.', disabled: true },
   userOverlay: { sub: 'Your file, kept in this browser only', color: '#e879f9' },

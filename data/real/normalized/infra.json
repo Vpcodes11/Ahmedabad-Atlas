@@ -1,0 +1,2934 @@
+[
+ {
+  "ingest_key": "infra:b61dc5ff76f2b849",
+  "name": "Ahmedabad Metro Phase-I East-West Corridor (Thaltej Gam - Vastral Gam)",
+  "kind": "metro_line",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "GMRC: 17 stations, 21.16 km, all operational. Phase-I sanctioned by GoI Nov 2014; commercial ops began March 2019 (Vastral Gam-Apparel Park, 6.5 km); 32.1 km Phase-I stretch operational Oct 2022 (inaugurated 2022-09-30); Thaltej-Thaltej Gam 1.43 km opened Dec 2024. GMRC entry/exit page lists 18 EW stations incl. Old High Court interchange. Commonly called Blue Line (Construction World).",
+  "locality": "Thaltej",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "route_length",
+     "stations",
+     "opening_dates",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/milestones2/",
+    "name": "GMRC Milestones",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "inauguration_dates"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "station_list"
+    ]
+   },
+   {
+    "url": "https://www.constructionworld.in/amp/transport-infrastructure/metro-rail-and-railways-infrastructure/ahmedabad-metro-phase-2-completed-with-final-5-km-launch/84630",
+    "name": "Construction World",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line_colour"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:02e948a7fbf4d8dd",
+  "name": "Ahmedabad Metro Phase-I North-South Corridor (APMC - Fortune Motera Stadium)",
+  "kind": "metro_line",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "GMRC: 15 stations, 18.87 km, all operational. Final remaining Phase-I station (Sabarmati Railway Station) opened 2026-11-28 per DeshGujarat/GMRC announcement, bringing all 32 Phase-I stations (40.03 km) into operation. Commonly called Red Line.",
+  "locality": "Motera",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "route_length",
+     "stations",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "station_list"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/11/27/ahmedabad-metro-sabarmati-railway-metro-station-to-open-on-nov-28/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "final_station_opening"
+    ]
+   },
+   {
+    "url": "https://www.constructionworld.in/amp/transport-infrastructure/metro-rail-and-railways-infrastructure/ahmedabad-metro-phase-2-completed-with-final-5-km-launch/84630",
+    "name": "Construction World",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line_colour"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:1220077050615792",
+  "name": "Ahmedabad Metro Phase-II Corridor 1 (Fortune Motera Stadium - Mahatma Mandir)",
+  "kind": "metro_line",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "GMRC: 20 stations, 22.8 km, all operational. Groundbreaking 2021-01-18. Motera-Sector-1 (with GNLU-GIFT City) inaugurated 2024-09-16 (commercial from 2024-09-17); extension to Sachivalaya with 7 more stations from 2025-04-27; Juna Koba & Koba Gam opened 2025-09-28; final section to Mahatma Mandir inaugurated 2026-01-11 (full Phase-II commissioning).",
+  "locality": "Motera",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "route_length",
+     "stations",
+     "status",
+     "dates"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/milestones2/",
+    "name": "GMRC Milestones",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "dates"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2025/04/25/opening-of-7-new-metro-stations-metro-rail-upto-sachivayala-from-april-27-gmrc/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "2025-04-27 extension"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2025/09/27/koba-gam-juna-koba-metro-stations-open-tomorrow-key-destinations-at-walking-distance/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "2025-09-28 stations"
+    ]
+   },
+   {
+    "url": "https://www.constructionworld.in/amp/transport-infrastructure/metro-rail-and-railways-infrastructure/ahmedabad-metro-phase-2-completed-with-final-5-km-launch/84630",
+    "name": "Construction World",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "final_section"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:c88cc11eba77c82f",
+  "name": "Ahmedabad Metro Phase-II Corridor 2 (GNLU - GIFT City)",
+  "kind": "metro_line",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "GMRC: 2 stations (PDEU, GIFT City), 5.4 km, operational; inaugurated 2024-09-16, commercial services from 2024-09-17 (The Metro Rail Guy).",
+  "locality": "GIFT City",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "route_length",
+     "stations",
+     "status"
+    ]
+   },
+   {
+    "url": "https://themetrorailguy.com/2024/09/16/ahmedabad-metros-phase-2-to-gandhinagar-inaugurated/",
+    "name": "The Metro Rail Guy",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:fcb5fd5432987f04",
+  "name": "Ahmedabad Metro Phase-2A (Koteshwar Road - SVPI Airport)",
+  "kind": "metro_line",
+  "status": "under_construction",
+  "status_as_of": "2026-12-10",
+  "details": "6.032 km, 5 stations (4 elevated, 1 underground): Ashram Road, Koteshwar Prachin Mandir, Sabarmati River, Sardar Nagar, Airport. Union Cabinet approval 2026-06-10; completion cost incl. IDC Rs 2,169.04 crore. GMRC lists it under 'Under Implementation' and its stations as 'WORK IN PROGRESS'.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-ahmedabad-metro-rail-project-phase-2a-koteshwar-road-to-airport-corridor/",
+    "name": "PM India (Cabinet decision)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "length",
+     "stations",
+     "approval_date",
+     "cost"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "length",
+     "stations",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/",
+    "name": "GMRC Ahmedabad Metro passenger portal (station selector)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "station_status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:83ed866a32c1f87e",
+  "name": "Ahmedabad Metro Phase-2B (GIFT City - Shahpur, Gandhinagar)",
+  "kind": "metro_line",
+  "status": "under_construction",
+  "status_as_of": "2026-12-10",
+  "details": "3.33 km elevated, 3 stations. Union Cabinet approval 2026-02-24; estimated cost Rs 1,067.35 crore; scheduled completion in approx. four years. GMRC lists it under 'Under Implementation'; station names shown as WORK IN PROGRESS on GMRC portal: GIFT City House, Gujarat Biotechnology University, Shahpur.",
+  "locality": "GIFT City",
+  "sources": [
+   {
+    "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-extension-of-existing-north-south-corridor-from-gift-city-to-shahpur-of-gujarat-metro-rail-corporation-limited-gmrc/",
+    "name": "PM India (Cabinet decision)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "length",
+     "stations",
+     "approval_date",
+     "cost",
+     "timeline"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "length",
+     "stations",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/",
+    "name": "GMRC Ahmedabad Metro passenger portal (station selector)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "station_names",
+     "station_status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:4e84b104fcd7f6a3",
+  "name": "Vastral Gam metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Elevated. Opened: March 2019. GMRC: initial opening March 2019 (Vastral Gam-Apparel Park inaugurated; GMRC milestone dated 2019-03-06; Wikipedia gives 2019-03-04).",
+  "locality": "Vastral",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_month"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/milestones2/",
+    "name": "GMRC Milestones",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "inauguration_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:214edb3f175f994c",
+  "name": "Nirant Cross Road metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Elevated. Opened: April 2019. Opening month per GMRC overview (Wikipedia gives 2019-03-04).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_month"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:44bfc4b2b6600869",
+  "name": "Vastral metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Elevated. Opened: March 2021. Opening month per GMRC overview (Wikipedia gives 2019-03-04).",
+  "locality": "Vastral",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_month"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:0210c656071dc715",
+  "name": "Rabari Colony metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Elevated. Opened: March 2021. Opening month per GMRC overview (Wikipedia gives 2019-03-04).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_month"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:379be7aa6b2bf995",
+  "name": "Amraiwadi metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Elevated. Opened: May 2019. Opening month per GMRC overview (Wikipedia gives 2019-03-04).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_month"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:5fd746045fb529a5",
+  "name": "Apparel Park metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Elevated. Opened: March 2019. GMRC: initial opening March 2019.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_month"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:b06dd33706ee4d5e",
+  "name": "Kankaria East metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Underground. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:158e315845206783",
+  "name": "Kalupur Metro Station metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Underground. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022. Direct subway link to Kalupur (Ahmedabad) railway station opened Dec 2026 (DeshGujarat 2026-12-05).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/12/05/now-direct-connectivity-between-ahmedabad-railway-station-and-metro/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "railway_subway_link"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:2f811942c28a9ecb",
+  "name": "Gheekanta metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Underground. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:b138b33dbaf08a6a",
+  "name": "Shahpur (Ahmedabad) metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Underground. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:3e603c01a6bf024a",
+  "name": "Old High Court metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Elevated. Opened: 2022-09-30. Interchange station (East-West & North-South). Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:bfcf9be794c34624",
+  "name": "SP Stadium metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:dddf2574b1d7d0e2",
+  "name": "Commerce Six Road metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:2d1b57870773d6c0",
+  "name": "Gujarat University metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:85ee12c1fd22f74a",
+  "name": "Gurukul Road metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:bb12650e7f923aa8",
+  "name": "Doordarshan Kendra metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:5638f440bd060212",
+  "name": "Thaltej metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": "Thaltej",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:9fdbf47391baee2a",
+  "name": "Thaltej Gam metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I East-West Corridor. Layout: Elevated. Opened: December 2024. GMRC: Thaltej-Thaltej Gam 1.43 km opened Dec 2024 (Wikipedia: 2024-12-08).",
+  "locality": "Thaltej",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_month"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:5e2d9edb49ff8cc5",
+  "name": "APMC metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I North-South Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:a4ed929bf3dc72b0",
+  "name": "Jivraj Park metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I North-South Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:14ce32db3fbecc19",
+  "name": "Rajiv Nagar metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I North-South Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:22e48dcf8196ee1a",
+  "name": "Shreyas metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I North-South Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:e357c5c5df73546d",
+  "name": "Paldi metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I North-South Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": "Paldi",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:bd01f23ba161602f",
+  "name": "Gandhigram metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I North-South Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:ae1e46fb2b204ba0",
+  "name": "Usmanpura metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I North-South Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": "Usmanpura",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:b0adbc641ae5c1f6",
+  "name": "Vijay Nagar metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I North-South Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:45f7ec3694b5ba10",
+  "name": "ADC Bank Vadaj metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I North-South Corridor. Layout: Elevated. Opened: 2022-09-30. Listed as 'Vadaj' on Wikipedia. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:b74f5c619421229d",
+  "name": "Kohinoor Ranip metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I North-South Corridor. Layout: Elevated. Opened: 2022-09-30. Listed as 'Ranip' on Wikipedia. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": "Ranip",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:8ddb7887ed58e281",
+  "name": "AEC metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I North-South Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:d68c038843e29549",
+  "name": "Sabarmati metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I North-South Corridor. Layout: Elevated. Opened: 2022-09-30. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": "Sabarmati",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:01dfa087b09d121c",
+  "name": "Fortune Motera Stadium metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I North-South Corridor. Layout: Elevated. Opened: 2022-09-30. Listed as 'Motera Stadium' on Wikipedia; junction with Phase-II. Per-station opening date 2022-09-30 from Wikipedia list; GMRC states the 32.1 km Phase-I stretch was inaugurated 2022-09-30 and became operational Oct 2022.",
+  "locality": "Motera",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "phase_opening"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:9329bd59c95143dd",
+  "name": "Sabarmati Railway Station metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-I North-South Corridor. Layout: Elevated. Opened: 2026-11-28. Final remaining Phase-I station; provides metro access to Sabarmati Railway Station.",
+  "locality": "Sabarmati",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/11/27/ahmedabad-metro-sabarmati-railway-metro-station-to-open-on-nov-28/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/",
+    "name": "GMRC Ahmedabad Metro passenger portal (station selector)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:fb875af3ce7a9898",
+  "name": "GNLU metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2024-09-16 inaugurated; commercial services from 2024-09-17. Junction of Corridor 1 and GNLU-GIFT City spur.",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://themetrorailguy.com/2024/09/16/ahmedabad-metros-phase-2-to-gandhinagar-inaugurated/",
+    "name": "The Metro Rail Guy",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date",
+     "station_list"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:1fa999b633b48d7a",
+  "name": "Raysan metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2024-09-16 inaugurated; commercial services from 2024-09-17.",
+  "locality": "Raysan",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://themetrorailguy.com/2024/09/16/ahmedabad-metros-phase-2-to-gandhinagar-inaugurated/",
+    "name": "The Metro Rail Guy",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date",
+     "station_list"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:beff9080547015cf",
+  "name": "Randesan metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2024-09-16 inaugurated; commercial services from 2024-09-17.",
+  "locality": "Randesan",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://themetrorailguy.com/2024/09/16/ahmedabad-metros-phase-2-to-gandhinagar-inaugurated/",
+    "name": "The Metro Rail Guy",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date",
+     "station_list"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:56f90a2236875b3a",
+  "name": "Dholakuva Circle metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2024-09-16 inaugurated; commercial services from 2024-09-17.",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://themetrorailguy.com/2024/09/16/ahmedabad-metros-phase-2-to-gandhinagar-inaugurated/",
+    "name": "The Metro Rail Guy",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date",
+     "station_list"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:6fc33761c5cad939",
+  "name": "Infocity metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2024-09-16 inaugurated; commercial services from 2024-09-17.",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://themetrorailguy.com/2024/09/16/ahmedabad-metros-phase-2-to-gandhinagar-inaugurated/",
+    "name": "The Metro Rail Guy",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date",
+     "station_list"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:312757ea54484729",
+  "name": "Sector-1 metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2024-09-16 inaugurated; commercial services from 2024-09-17.",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://themetrorailguy.com/2024/09/16/ahmedabad-metros-phase-2-to-gandhinagar-inaugurated/",
+    "name": "The Metro Rail Guy",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date",
+     "station_list"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:527fc32667806025",
+  "name": "PDEU metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 2 (GNLU-GIFT City). Layout: Elevated. Opened: 2024-09-16 inaugurated; commercial services from 2024-09-17. The Metro Rail Guy refers to PDEU as 'PDPU'.",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://themetrorailguy.com/2024/09/16/ahmedabad-metros-phase-2-to-gandhinagar-inaugurated/",
+    "name": "The Metro Rail Guy",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date",
+     "station_list"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:a4ff0001c8e54e6b",
+  "name": "GIFT City metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 2 (GNLU-GIFT City). Layout: Elevated. Opened: 2024-09-16 inaugurated; commercial services from 2024-09-17. The Metro Rail Guy refers to PDEU as 'PDPU'.",
+  "locality": "GIFT City",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://themetrorailguy.com/2024/09/16/ahmedabad-metros-phase-2-to-gandhinagar-inaugurated/",
+    "name": "The Metro Rail Guy",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date",
+     "station_list"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:448c49e9ff55e94f",
+  "name": "Koteshwar Road metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2025-04-27. Route built 2024 but halt postponed; became operational 2025-04-27 per GMRC announcement (DeshGujarat). Also the origin of Phase-2A airport corridor.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2025/04/25/opening-of-7-new-metro-stations-metro-rail-upto-sachivayala-from-april-27-gmrc/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://indianinfrastructure.com/2026/01/13/sector-10a-mahatma-mandir-stretch-under-ahmedabad-metro-rail-phase-ii-project-inaugurated/",
+    "name": "Indian Infrastructure",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "operational_since_april_2025"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:53e0bf61185e683d",
+  "name": "Vishwakarma College metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2025-04-27. Route built 2024 but halt postponed; became operational 2025-04-27 per GMRC announcement (DeshGujarat).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2025/04/25/opening-of-7-new-metro-stations-metro-rail-upto-sachivayala-from-april-27-gmrc/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://indianinfrastructure.com/2026/01/13/sector-10a-mahatma-mandir-stretch-under-ahmedabad-metro-rail-phase-ii-project-inaugurated/",
+    "name": "Indian Infrastructure",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "operational_since_april_2025"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:55039585a44b603b",
+  "name": "Tapovan Circle metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2025-04-27. Route built 2024 but halt postponed; became operational 2025-04-27 per GMRC announcement (DeshGujarat).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2025/04/25/opening-of-7-new-metro-stations-metro-rail-upto-sachivayala-from-april-27-gmrc/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://indianinfrastructure.com/2026/01/13/sector-10a-mahatma-mandir-stretch-under-ahmedabad-metro-rail-phase-ii-project-inaugurated/",
+    "name": "Indian Infrastructure",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "operational_since_april_2025"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:5b6460c31861e15e",
+  "name": "Narmada Canal metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2025-04-27. Route built 2024 but halt postponed; became operational 2025-04-27 per GMRC announcement (DeshGujarat).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2025/04/25/opening-of-7-new-metro-stations-metro-rail-upto-sachivayala-from-april-27-gmrc/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://indianinfrastructure.com/2026/01/13/sector-10a-mahatma-mandir-stretch-under-ahmedabad-metro-rail-phase-ii-project-inaugurated/",
+    "name": "Indian Infrastructure",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "operational_since_april_2025"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:d83fcbb3136da39e",
+  "name": "Koba Circle metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2025-04-27. Route built 2024 but halt postponed; became operational 2025-04-27 per GMRC announcement (DeshGujarat).",
+  "locality": "Koba",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2025/04/25/opening-of-7-new-metro-stations-metro-rail-upto-sachivayala-from-april-27-gmrc/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://indianinfrastructure.com/2026/01/13/sector-10a-mahatma-mandir-stretch-under-ahmedabad-metro-rail-phase-ii-project-inaugurated/",
+    "name": "Indian Infrastructure",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "operational_since_april_2025"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:4a4b674495dab003",
+  "name": "Sector-10A metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2025-04-27. Route built 2024 but halt postponed; became operational 2025-04-27 per GMRC announcement (DeshGujarat).",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2025/04/25/opening-of-7-new-metro-stations-metro-rail-upto-sachivayala-from-april-27-gmrc/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://indianinfrastructure.com/2026/01/13/sector-10a-mahatma-mandir-stretch-under-ahmedabad-metro-rail-phase-ii-project-inaugurated/",
+    "name": "Indian Infrastructure",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "operational_since_april_2025"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:1acc045a000da146",
+  "name": "Sachivalaya metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2025-04-27. Route built 2024 but halt postponed; became operational 2025-04-27 per GMRC announcement (DeshGujarat).",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2025/04/25/opening-of-7-new-metro-stations-metro-rail-upto-sachivayala-from-april-27-gmrc/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://indianinfrastructure.com/2026/01/13/sector-10a-mahatma-mandir-stretch-under-ahmedabad-metro-rail-phase-ii-project-inaugurated/",
+    "name": "Indian Infrastructure",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "operational_since_april_2025"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:d01d9890bc390906",
+  "name": "Juna Koba metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2025-09-28. Opening announced by DeshGujarat 2025-09-27 ('starting tomorrow').",
+  "locality": "Koba",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2025/09/27/koba-gam-juna-koba-metro-stations-open-tomorrow-key-destinations-at-walking-distance/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:1d4a740d155da32c",
+  "name": "Koba Gaam metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2025-09-28. Opening announced by DeshGujarat 2025-09-27 ('starting tomorrow').",
+  "locality": "Koba",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2025/09/27/koba-gam-juna-koba-metro-stations-open-tomorrow-key-destinations-at-walking-distance/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:c409fbc6151771d4",
+  "name": "Akshardham metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2026-01-11. Final Phase-II section (Sector 10A/Sachivalaya - Mahatma Mandir) inaugurated by PM on 2026-01-11 (GMRC).",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/milestones2/",
+    "name": "GMRC Milestones",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:b4e396f3b9c6e5db",
+  "name": "Juna Sachivalaya metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2026-01-11. Final Phase-II section (Sector 10A/Sachivalaya - Mahatma Mandir) inaugurated by PM on 2026-01-11 (GMRC).",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/milestones2/",
+    "name": "GMRC Milestones",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:c34750a88f4cc55d",
+  "name": "Sector-16 metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2026-01-11. Final Phase-II section (Sector 10A/Sachivalaya - Mahatma Mandir) inaugurated by PM on 2026-01-11 (GMRC).",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/milestones2/",
+    "name": "GMRC Milestones",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:58b127974135ca6a",
+  "name": "Sector-24 metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2026-01-11. Final Phase-II section (Sector 10A/Sachivalaya - Mahatma Mandir) inaugurated by PM on 2026-01-11 (GMRC).",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/milestones2/",
+    "name": "GMRC Milestones",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:29138bcbf192fa49",
+  "name": "Mahatma Mandir metro station",
+  "kind": "metro_station",
+  "status": "operational",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-II Corridor 1 (Motera-Mahatma Mandir). Layout: Elevated. Opened: 2026-01-11. Final Phase-II section (Sector 10A/Sachivalaya - Mahatma Mandir) inaugurated by PM on 2026-01-11 (GMRC).",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/information-of-entry-exit-gate-at-entrance/",
+    "name": "GMRC Ahmedabad Metro - Entry/Exit gate information",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "line",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/milestones2/",
+    "name": "GMRC Milestones",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Ahmedabad_Metro_stations",
+    "name": "Wikipedia - List of Ahmedabad Metro stations",
+    "type": "other",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:9a2a41f6619e9135",
+  "name": "Ashram Road metro station",
+  "kind": "metro_station",
+  "status": "under_construction",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-2A (Koteshwar Road - Airport). Station named in Union Cabinet approval of 2026-06-10; GMRC portal marks it 'WORK IN PROGRESS'. Corridor has 4 elevated + 1 underground stations (which one is underground not stated in sources read).",
+  "locality": "Ashram Road",
+  "sources": [
+   {
+    "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-ahmedabad-metro-rail-project-phase-2a-koteshwar-road-to-airport-corridor/",
+    "name": "PM India (Cabinet decision)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "station_name",
+     "line"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/",
+    "name": "GMRC Ahmedabad Metro passenger portal (station selector)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:a571bffb0f6e2321",
+  "name": "Koteshwar Prachin Mandir metro station",
+  "kind": "metro_station",
+  "status": "under_construction",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-2A (Koteshwar Road - Airport). Station named in Union Cabinet approval of 2026-06-10; GMRC portal marks it 'WORK IN PROGRESS'. Corridor has 4 elevated + 1 underground stations (which one is underground not stated in sources read).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-ahmedabad-metro-rail-project-phase-2a-koteshwar-road-to-airport-corridor/",
+    "name": "PM India (Cabinet decision)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "station_name",
+     "line"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/",
+    "name": "GMRC Ahmedabad Metro passenger portal (station selector)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:6debb21d6a449020",
+  "name": "Sabarmati River metro station",
+  "kind": "metro_station",
+  "status": "under_construction",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-2A (Koteshwar Road - Airport). Station named in Union Cabinet approval of 2026-06-10; GMRC portal marks it 'WORK IN PROGRESS'. Corridor has 4 elevated + 1 underground stations (which one is underground not stated in sources read).",
+  "locality": "Sabarmati",
+  "sources": [
+   {
+    "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-ahmedabad-metro-rail-project-phase-2a-koteshwar-road-to-airport-corridor/",
+    "name": "PM India (Cabinet decision)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "station_name",
+     "line"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/",
+    "name": "GMRC Ahmedabad Metro passenger portal (station selector)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:d753826b866f3af6",
+  "name": "Sardar Nagar metro station",
+  "kind": "metro_station",
+  "status": "under_construction",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-2A (Koteshwar Road - Airport). Station named in Union Cabinet approval of 2026-06-10; GMRC portal marks it 'WORK IN PROGRESS'. Corridor has 4 elevated + 1 underground stations (which one is underground not stated in sources read).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-ahmedabad-metro-rail-project-phase-2a-koteshwar-road-to-airport-corridor/",
+    "name": "PM India (Cabinet decision)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "station_name",
+     "line"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/",
+    "name": "GMRC Ahmedabad Metro passenger portal (station selector)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:33de4e5189b0cd0a",
+  "name": "Airport metro station",
+  "kind": "metro_station",
+  "status": "under_construction",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-2A (Koteshwar Road - Airport). Station named in Union Cabinet approval of 2026-06-10; GMRC portal marks it 'WORK IN PROGRESS'. Corridor has 4 elevated + 1 underground stations (which one is underground not stated in sources read).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-ahmedabad-metro-rail-project-phase-2a-koteshwar-road-to-airport-corridor/",
+    "name": "PM India (Cabinet decision)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "station_name",
+     "line"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/",
+    "name": "GMRC Ahmedabad Metro passenger portal (station selector)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:ccce105a927e9b7a",
+  "name": "GIFT City House metro station",
+  "kind": "metro_station",
+  "status": "under_construction",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-2B (GIFT City - Shahpur) [line inferred: GMRC lists these 3 as WIP; Phase-2B has 3 elevated stations ending at Shahpur]. Layout: Elevated (per Cabinet: all 3 Phase-2B stations elevated). GMRC portal marks it 'WORK IN PROGRESS'.",
+  "locality": "GIFT City",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/",
+    "name": "GMRC Ahmedabad Metro passenger portal (station selector)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "station_name",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-extension-of-existing-north-south-corridor-from-gift-city-to-shahpur-of-gujarat-metro-rail-corporation-limited-gmrc/",
+    "name": "PM India (Cabinet decision)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "corridor",
+     "station_count",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "corridor"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:b69f95f7008c62c1",
+  "name": "Gujarat Biotechnology University metro station",
+  "kind": "metro_station",
+  "status": "under_construction",
+  "status_as_of": "2026-12-10",
+  "details": "Line: Phase-2B (GIFT City - Shahpur) [line inferred: GMRC lists these 3 as WIP; Phase-2B has 3 elevated stations ending at Shahpur]. Layout: Elevated (per Cabinet: all 3 Phase-2B stations elevated). GMRC portal marks it 'WORK IN PROGRESS'.",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://www.gujaratmetrorail.com/ahmedabad/",
+    "name": "GMRC Ahmedabad Metro passenger portal (station selector)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "station_name",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-extension-of-existing-north-south-corridor-from-gift-city-to-shahpur-of-gujarat-metro-rail-corporation-limited-gmrc/",
+    "name": "PM India (Cabinet decision)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "corridor",
+     "station_count",
+     "layout"
+    ]
+   },
+   {
+    "url": "https://www.gujaratmetrorail.com/project-overview2/",
+    "name": "GMRC Project Overview",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "corridor"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:65176d48afccf011",
+  "name": "Mumbai-Ahmedabad High Speed Rail (bullet train) corridor",
+  "kind": "rail",
+  "status": "under_construction",
+  "status_as_of": "2026-08-16",
+  "details": "508 km, 12 stations incl. Ahmedabad and Sabarmati (PIB 2026-02-11). Entire land (1389.5 ha) acquired. Gujarat progress as of Feb 2026: foundation 352 km, piers 352 km, girder launching 331 km. Business Today (2026-08-16): first high-speed service expected on Surat-Vapi section in August 2027; completion date for full corridor not yet determinable per Railway Ministry. Sabarmati river bridge substructure complete, superstructure begun (Business Today). Sabarmati depot works 'in full swing' (PIB Feb 2026).",
+  "locality": "Sabarmati",
+  "sources": [
+   {
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226523",
+    "name": "PIB (Ministry of Railways)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "length",
+     "stations",
+     "land",
+     "progress"
+    ]
+   },
+   {
+    "url": "https://www.businesstoday.in/latest/trends/photo/when-will-indias-first-bullet-train-run-latest-construction-figures-august-2027-target-and-timeline-caveats-549323-2026-08-16",
+    "name": "Business Today",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "target_date",
+     "station_progress",
+     "river_bridge"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:1609723cdcf6ac82",
+  "name": "Ahmedabad bullet train (HSR) station, Kalupur",
+  "kind": "rail",
+  "status": "under_construction",
+  "status_as_of": "2026-09-25",
+  "details": "Being built over the existing Western Railway Ahmedabad (Kalupur) station; ~38,000 sq m; two platforms; linked to Ahmedabad railway station via FOBs and to underground Kalupur Metro station. Foundation work completed (PIB Feb 2026). Business Today (Aug 2026) says structural works complete with finishing underway; Swarajya (2026-09-25, citing NHSRCL) reports roof steel structural work taking shape.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://swarajyamag.com/infrastructure/mumbai-ahmedabad-bullet-train-roof-steel-structural-work-advances-at-ahmedabad-station",
+    "name": "Swarajya",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "location",
+     "area",
+     "platforms",
+     "progress"
+    ]
+   },
+   {
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226523",
+    "name": "PIB (Ministry of Railways)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "foundation_complete"
+    ]
+   },
+   {
+    "url": "https://www.businesstoday.in/latest/trends/photo/when-will-indias-first-bullet-train-run-latest-construction-figures-august-2027-target-and-timeline-caveats-549323-2026-08-16",
+    "name": "Business Today",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "progress"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:46adeb7d793a86c8",
+  "name": "Sabarmati bullet train (HSR) station",
+  "kind": "rail",
+  "status": "under_construction",
+  "status_as_of": "2026-08-16",
+  "details": "Terminal station of MAHSR. Foundation work complete; platform, roof-structure and finishing work continuing (Business Today, 2026-08-16). Foundation completion also stated by PIB (2026-02-11).",
+  "locality": "Sabarmati",
+  "sources": [
+   {
+    "url": "https://www.businesstoday.in/latest/trends/photo/when-will-indias-first-bullet-train-run-latest-construction-figures-august-2027-target-and-timeline-caveats-549323-2026-08-16",
+    "name": "Business Today",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "progress"
+    ]
+   },
+   {
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2226523",
+    "name": "PIB (Ministry of Railways)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "station_list",
+     "foundation_complete"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,26 @@
+name: Data refresh
+on:
+  schedule:
+    - cron: '0 3 * * 1'        # weekly source checks + pipeline (UTC)
+    - cron: '0 4 1 1,4,7,10 *' # quarterly full sweep
+  workflow_dispatch: {}
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      DATABASE_URL_OWNER: ${{ secrets.DATABASE_URL_OWNER }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --ignore-scripts
+      - name: Pipeline (normalize → geocode → load)
+        run: node scripts/ingest/run.mjs
+      - name: Source freshness check
+        run: node scripts/ingest/check-sources.mjs --limit ${{ github.event.schedule == '0 4 1 1,4,7,10 *' && '2000' || '400' }}
+      - name: Commit refreshed caches
+        run: |
+          git config user.name "atlas-bot"; git config user.email "atlas-bot@users.noreply.github.com"
+          git add data/real/cache data/real/normalized data/real/state.json || true
+          git diff --cached --quiet || (git commit -m "data: refresh pipeline outputs" && git push)

@@ -46,8 +46,7 @@ export function ExplorePanel() {
         <Btn size="sm" variant="ghost" onClick={() => exp('geojson')}>GeoJSON</Btn>
         <Btn size="sm" variant="ghost" onClick={() => exp('kml')}>KML</Btn>
       </div>
-      <Toggle on={filters.includeDemo !== false} onChange={(v) => setFilters({ includeDemo: v })} label="Show demo records" sub="Synthetic projects used to exercise the interface. Turn off to see only real records." />
-      {demo > 0 && <Callout tone="demo">{demo} of {inView.length} records in view are <b>DEMO</b> data with synthetic values. No verified project records have been imported yet — see Data sources.</Callout>}
+      {demo > 0 && <Callout tone="demo">{demo} of {inView.length} records in view are <b>DEMO</b> data with synthetic values.</Callout>}
       <div className="-mx-1 space-y-1" data-testid="results-list">
         {sorted.slice(0, 300).map((f: any) => {
           const p = f.properties; const st = STATUS_STYLE[p.status] ?? STATUS_STYLE.unknown; const inCmp = compare.some((c) => c.id === p.id);
@@ -63,6 +62,7 @@ export function ExplorePanel() {
                       <span style={{ color: p.color }}>{(p.status === 'delayed' || p.status === 'stalled') && !p.status_verified ? `${p.status === 'delayed' ? 'Delayed' : 'Stalled'} (unverified)` : st.label.split(' /')[0]}</span>
                       <span className="font-mono text-ink-200" title={p.asking_basis ? AREA_BASIS[p.asking_basis] : ''}>{p.asking_rate ? `${inr(p.asking_rate, { compact: false })}/sq ft` : 'Rate n/a'}{p.asking_basis && p.asking_rate ? <span className="text-ink-500"> {p.asking_basis === 'super_builtup' ? 'SBA' : p.asking_basis}</span> : null}</span>
                       {p.available_units != null && <span className="text-ink-400">{num(p.available_units)} avail.</span>}
+                      {p.geo === 'locality' && <span className="text-ink-500" title="Exact site not yet known — shown at the locality reference point">≈ area-level location</span>}
                       {p.configurations?.length > 0 && <span className="text-ink-400">{p.configurations.join(', ')}</span>}
                     </div>
                   </div>

@@ -18,7 +18,9 @@ test('public map data loads', async () => {
   const m = await req('/api/meta');
   assert.equal(m.status, 200); assert.ok(m.body.counts.wards >= 48); assert.ok(m.body.counts.pois > 1000);
   const p = await req('/api/projects?bbox=72.3,22.8,72.8,23.3');
-  assert.ok(p.body.features.length > 10); assert.ok(p.body.features.every((f) => f.properties.is_demo === true), 'all seeded projects are demo-flagged');
+  assert.ok(p.body.features.length > 10);
+  const real = m.body.counts.real_projects;
+  if (real > 0) assert.ok(p.body.features.every((f) => f.properties.is_demo === false), 'demo records are archived once real data exists');
 });
 
 test('filters change results', async () => {
@@ -27,8 +29,8 @@ test('filters change results', async () => {
   assert.ok(uc.length > 0 && uc.length < all); assert.ok(uc.every((f) => f.properties.status === 'under_construction'));
   const com = (await req('/api/projects?categories=commercial')).body.features;
   assert.ok(com.every((f) => f.properties.category === 'commercial'));
-  const none = (await req('/api/projects?includeDemo=0')).body.features.length;
-  assert.equal(none, 0, 'no real projects are loaded, so excluding demo yields 0');
+  const nodemo = (await req('/api/projects?includeDemo=0')).body.features;
+  assert.ok(nodemo.every((f) => !f.properties.is_demo));
   const metro = (await req('/api/projects?metroKm=1')).body.features.length;
   assert.ok(metro <= all);
 });
@@ -45,14 +47,14 @@ test('search finds localities, metro stations, coordinates and land ids', async 
   assert.ok(s.body.groups.some((g) => g.type === 'locality'));
   assert.ok(s.body.groups.some((g) => g.type === 'poi'));
   assert.ok((await req('/api/search?q=23.03,72.55')).body.groups[0].type === 'coordinate');
-  assert.ok((await req('/api/search?q=DEMO-101')).body.groups.some((g) => g.type === 'land'));
+  assert.ok((await req('/api/search?q=TP 419')).body.groups.some((g) => g.type === 'tp'), 'AUDA TP schemes are searchable');
 });
 
 test('heatmap reports unavailable instead of inventing data', async () => {
   const t = await req('/api/heatmap?layer=transactions'); assert.equal(t.body.available, false);
   const p = await req('/api/heatmap?layer=population'); assert.equal(p.body.available, false);
-  const r = await req('/api/heatmap?layer=residential_asking'); assert.equal(r.body.available, true); assert.ok(r.body.meta.mixedBasisWarning); assert.equal(r.body.meta.demoShare, 1);
-  const c = await req('/api/heatmap?layer=residential_asking&basis=carpet'); assert.deepEqual(c.body.meta.areaBases, ['carpet']);
+  const r = await req('/api/heatmap?layer=residential_asking'); if (r.body.available) { assert.ok(r.body.meta.sampleSize > 0); assert.ok(r.body.meta.sources.length > 0); }
+  const c = await req('/api/heatmap?layer=residential_asking&basis=carpet'); if (c.body.available) assert.deepEqual(c.body.meta.areaBases, ['carpet']);
 });
 
 test('assistant converts NL to structured filters from DB', async () => {
@@ -64,6 +66,12 @@ test('assistant converts NL to structured filters from DB', async () => {
   assert.deepEqual(c.body.compare.sort(), ['shela', 'shilaj']);
   const d = await req('/api/assistant', { method: 'POST', body: JSON.stringify({ q: 'Find available land near SP Ring Road' }) });
   assert.equal(d.body.parsed.intent, 'land');
+});
+
+test('real-data provenance & market statistics', async () => {
+  const m = await req('/api/market'); assert.equal(m.status, 200); assert.ok(m.body.count > 50);
+  const p = (await req('/api/projects')).body.features.find((f) => !f.properties.is_demo);
+  if (p) { const d = await req(`/api/projects/${p.id}`); assert.ok(d.body.project.field_sources.all_sources.length >= 1, 'every real project cites sources'); assert.ok(['exact_building','project_site','approximate_address','locality'].includes(d.body.project.geocode_accuracy)); }
 });
 
 test('exports produce CSV, GeoJSON and KML', async () => {

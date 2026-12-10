@@ -1,0 +1,17 @@
+import { chromium } from 'playwright';
+const B = 'http://localhost:3000';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--no-sandbox'] });
+const ctx = await b.newContext({ viewport: { width: 1600, height: 940 } });
+await ctx.addInitScript(() => { try { localStorage.setItem('atlas_welcome_v1', '1'); } catch {} });
+const p = await ctx.newPage(); const errs = []; p.on('pageerror', (e) => errs.push(e.message));
+await p.goto(`${B}/?v=23.04,72.53,11.3,45,-10`); await p.waitForTimeout(9000); await p.screenshot({ path: 'docs/screenshots/20-real-overview.png' });
+const all = (await (await fetch(`${B}/api/projects`)).json()).features;
+const site = all.find((f) => f.properties.name === 'Shilp Aperia') ?? all.find((f) => f.properties.geo === 'project_site');
+await p.goto(`${B}/?sel=project:${site.id}`); await p.waitForTimeout(9000); await p.screenshot({ path: 'docs/screenshots/21-real-project.png' });
+await p.evaluate(() => document.querySelector('[data-testid=detail-panel]')?.scrollTo(0, 99999)); await p.waitForTimeout(800); await p.screenshot({ path: 'docs/screenshots/22-real-project-sources.png' });
+const loc = all.find((f) => f.properties.geo === 'locality');
+await p.goto(`${B}/?sel=project:${loc.id}`); await p.waitForTimeout(7000); await p.screenshot({ path: 'docs/screenshots/23-area-level-project.png' });
+await p.goto(`${B}/`); await p.waitForTimeout(4000); await p.click('[aria-label="Market analytics"]'); await p.waitForTimeout(2500);
+await p.click('[data-testid=market-history] button >> nth=0'); await p.waitForTimeout(1500); await p.screenshot({ path: 'docs/screenshots/24-market-history.png' });
+console.log('errors', errs, 'total', all.length);
+await b.close();

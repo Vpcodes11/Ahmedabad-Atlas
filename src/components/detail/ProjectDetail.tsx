@@ -37,6 +37,8 @@ export default function ProjectDetail({ d }: { d: any }) {
       </div>
       {p.is_demo && <div className="mt-2"><Callout tone="demo">This is a <b>synthetic demo record</b>. Its name, RERA number, prices, inventory and towers are fabricated for interface testing and do not describe any real development.</Callout></div>}
 
+      {!p.is_demo && <LocationNote p={p} />}
+
       <div className="mt-3 flex flex-wrap gap-1.5">
         <Btn size="sm" variant="outline" onClick={() => addCompare({ type: 'project', id: p.id, name: p.name })}><GitCompare size={12} />{compare.some((c) => c.id === p.id) ? 'Comparing' : 'Compare'}</Btn>
         <SaveButton type="project" id={p.id} /><ShareButton param={`project:${p.id}`} />
@@ -46,7 +48,7 @@ export default function ProjectDetail({ d }: { d: any }) {
       </div>
 
       <div className="mt-3 grid grid-cols-3 gap-1.5">
-        <Stat label="Asking rate" value={latestAsk?.rate ? inr(latestAsk.rate, { compact: false }) : null} sub={latestAsk ? `/sq ft · ${AREA_BASIS[latestAsk.area_basis]}` : 'no observation'} accent="#67e8f9" />
+        <Stat label={latestAsk?.rate ? 'Asking rate' : 'Asking price'} value={latestAsk?.rate ? inr(latestAsk.rate, { compact: false }) : latestAsk?.amount_min ? inr(latestAsk.amount_min) : null} sub={latestAsk ? (latestAsk.rate ? `/sq ft · ${AREA_BASIS[latestAsk.area_basis]}` : 'starting price') : 'not published'} accent="#67e8f9" />
         <Stat label="Units" value={p.total_units != null ? num(p.total_units) : null} sub={inv ? `${num(inv.available_units)} available` : 'inventory n/a'} />
         <Stat label="Sold / booked" value={pctSold != null ? `${pctSold}%` : null} sub={inv ? INV_LABEL[inv.inventory_kind] : undefined} accent="#6ee7b7" />
       </div>
@@ -54,7 +56,10 @@ export default function ProjectDetail({ d }: { d: any }) {
       {floorMode && <div className="mt-2"><Callout>Floor mode: transparent slabs at an assumed 3.2 m floor height. Click a slab to select a floor.{d.floor ? <> Selected <b>{d.floor.tower} · floor {d.floor.level}</b> — unit-level inventory is unavailable for this floor.</> : null}{!is3D && ' Switch to 3D to see floors.'}</Callout></div>}
 
       <SectionTitle>Pricing</SectionTitle>
+      {latestAsk && isStale(latestAsk.observed_on) && <div className="mb-2"><Callout tone="warn">Price observed {fmtDate(latestAsk.observed_on)} — potentially outdated. Check the source for current pricing.</Callout></div>}
       {latestAsk ? <>
+        <KV k="Observed on / source" v={<>{fmtDate(latestAsk.observed_on)} · {latestAsk.source_url ? <a href={latestAsk.source_url} target="_blank" rel="noreferrer" className="text-cyan-300 hover:underline">{latestAsk.source_name ?? latestAsk.source_org ?? 'source'}</a> : latestAsk.source_org}</>} />
+        {latestAsk.original_text && <KV k="As published" v={latestAsk.original_text} />}
         <KV k="Advertised unit price range" v={latestAsk.amount_min ? `${inr(latestAsk.amount_min)} – ${inr(latestAsk.amount_max)}` : null} mono />
         <KV k="Asking rate" v={latestAsk.rate ? `${inr(latestAsk.rate, { compact: false })}/sq ft · ${inr(latestAsk.rate * 9, { compact: false })}/sq yd` : null} mono />
         <KV k="Area basis" v={AREA_BASIS[latestAsk.area_basis]} />
@@ -109,20 +114,44 @@ export default function ProjectDetail({ d }: { d: any }) {
       {d.competitors.length === 0 && <p className="text-[12px] text-ink-400">None mapped.</p>}
       {d.competitors.map((c: any) => <button key={c.id} onClick={() => select({ type: 'project', id: c.id })} className="flex w-full items-center justify-between gap-2 border-b border-white/[0.04] py-1.5 text-left text-[12px] hover:text-cyan-200">
         <span className="flex min-w-0 items-center gap-1.5"><span className="h-2 w-2 shrink-0 rounded-full" style={{ background: c.color }} /><span className="truncate">{c.name}</span>{c.is_demo && <DemoBadge />}</span>
-        <span className="shrink-0 font-mono text-ink-400">{c.asking_rate ? `${inr(c.asking_rate, { compact: false })}${c.asking_basis === 'super_builtup' ? ' SBA' : c.asking_basis === 'carpet' ? ' carpet' : ''} · ` : ''}{(c.meters / 1000).toFixed(1)} km</span></button>)}
+        <span className="shrink-0 font-mono text-ink-400">{c.asking_rate ? `${inr(c.asking_rate, { compact: false })}${c.asking_basis === 'super_builtup' ? ' SBA' : c.asking_basis === 'carpet' ? ' carpet' : ''} · ` : ''}{c.geo === 'locality' ? '≈' : ''}{(c.meters / 1000).toFixed(1)} km</span></button>)}
 
       <SectionTitle>Documents & media</SectionTitle>
       {d.documents.length === 0 ? <p className="text-[12px] text-ink-400">No brochures, plans or photographs uploaded.</p>
         : d.documents.map((doc: any) => <a key={doc.id} href={doc.url} target="_blank" rel="noreferrer" className="flex items-center gap-2 py-1 text-[12px] text-cyan-300 hover:underline"><FileText size={12} />{doc.title} <span className="text-2xs text-ink-500">{doc.kind}</span></a>)}
 
       <SectionTitle>Sources & provenance</SectionTitle>
-      <Provenance rows={[
-        { label: 'Project record', org: p.source_org, url: p.source_url, date: p.retrieved_on ?? p.updated_at, v: p.verification },
-        ...(latestAsk ? [{ label: 'Latest asking price', org: latestAsk.source_org, url: latestAsk.source_url, date: latestAsk.observed_on }] : []),
-        ...(inv ? [{ label: 'Latest inventory', org: inv.source_org, url: inv.source_url, date: inv.observed_on }] : []),
-        { label: 'Amenities & connectivity', org: 'OpenStreetMap contributors (ODbL)', date: '2026-12-10' },
-      ]} />
+      {p.is_demo ? <Provenance rows={[{ label: 'Project record', org: p.source_org, date: p.updated_at }]} /> : <FieldSources p={p} />}
+      {p.description && !p.is_demo && <p className="mt-2 text-2xs leading-relaxed text-ink-400">{p.description}</p>}
       {p.rera_number && !p.is_demo && <a href="https://gujrera.gujarat.gov.in" target="_blank" rel="noreferrer" className="mt-2 inline-block text-[12px] text-cyan-300 hover:underline">Verify registration on GujRERA ↗</a>}
     </div>
   );
 }
+
+const isStale = (d?: string | null) => !!d && Date.now() - new Date(d).getTime() > 180 * 864e5;
+const GEO_LABEL: Record<string, [string, string]> = {
+  exact_building: ['Exact building', 'Matched to a named building in OpenStreetMap.'],
+  project_site: ['Project site', 'Position from a developer-published map pin, a Plus Code in the published address, or a named site in OpenStreetMap.'],
+  approximate_address: ['Approximate address', 'Address matched to a nearby street/feature; the site may be a few hundred metres away.'],
+  locality: ['Area-level only', 'The exact site is not yet known. The marker sits at the locality reference point and does not show the project’s real position.'],
+  unverified: ['Unverified', 'No reliable location.'],
+};
+function LocationNote({ p }: { p: any }) {
+  const [label, text] = GEO_LABEL[p.geocode_accuracy] ?? GEO_LABEL.unverified;
+  const weak = ['locality', 'unverified'].includes(p.geocode_accuracy);
+  return <div className="mt-2"><Callout tone={weak ? 'warn' : 'info'}><b>Location: {label}.</b> {text}{p.geocode_note && !weak ? <span className="block break-all text-[10.5px] opacity-75">{String(p.geocode_note).slice(0, 160)}</span> : null}</Callout></div>;
+}
+const FIELD_LABEL: Record<string, string> = { name: 'Name', developer: 'Developer', rera_number: 'RERA number', status: 'Status', address: 'Address', locality: 'Locality', category: 'Type', configurations: 'Configurations', total_units: 'Units', towers: 'Towers', floors: 'Floors', possession_date: 'Possession', expected_completion: 'Completion', launch_date: 'Launch', price_min_inr: 'Price', price_per_sqft: 'Rate / sq ft', amenities: 'Amenities', coords: 'Map location', website: 'Website', phone: 'Phone' };
+function FieldSources({ p }: { p: any }) {
+  const fs = p.field_sources ?? {};
+  const all: any[] = fs.all_sources ?? [];
+  const fields = Object.entries(fs).filter(([k]) => k !== 'all_sources' && FIELD_LABEL[k]) as [string, any][];
+  return <div className="space-y-2 text-[11.5px]">
+    {fields.length > 0 && <table className="w-full"><tbody>{fields.map(([k, v]) => <tr key={k} className="border-b border-white/[0.04]"><td className="py-1 text-ink-400">{FIELD_LABEL[k]}</td>
+      <td className="py-1 text-right"><a href={v.url} target="_blank" rel="noreferrer" className="text-cyan-300 hover:underline">{v.name ?? 'source'}</a> <span className="text-ink-500">· {v.type} · {v.retrieved}</span></td></tr>)}</tbody></table>}
+    {p.conflicts?.length > 0 && <Callout tone="warn"><b>Sources disagree on {p.conflicts.length} field(s):</b>{p.conflicts.map((c: any, i: number) => <span key={i} className="block">{FIELD_LABEL[c.field] ?? c.field}: shown “{fmtVal(c.chosen)}”; also reported {c.others.map((o: any) => `“${fmtVal(o.value)}” (${o.type})`).join(', ')}.</span>)}</Callout>}
+    {all.length > 0 && <div><div className="mb-1 text-2xs uppercase tracking-wider text-ink-500">All sources ({all.length})</div>{all.map((s, i) => <a key={i} href={s.url} target="_blank" rel="noreferrer" className="block truncate text-cyan-300 hover:underline">{s.name} <span className="text-ink-500">({s.type}, {s.retrieved})</span></a>)}</div>}
+    <p className="text-2xs text-ink-500">Record class: {p.verification?.replace(/_/g, ' ')} · confidence {p.confidence}. Values are as published by the cited sources and may change; verify before relying on them.</p>
+  </div>;
+}
+const fmtVal = (v: any) => (v?.date ? v.original ?? v.date : Array.isArray(v) ? v.join(', ') : typeof v === 'object' && v ? JSON.stringify(v) : String(v));

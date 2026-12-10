@@ -4,7 +4,7 @@ import { withDb } from '@/lib/db';
 const LATEST_ASK = (cats: string, basis: string | null) => `
   SELECT DISTINCT ON (po.subject_id) ST_X(p.geom) lon, ST_Y(p.geom) lat, po.rate::float v, po.observed_on d, po.is_demo, po.area_basis, s.organization src
   FROM price_observations po JOIN projects p ON p.id::text = po.subject_id LEFT JOIN data_sources s ON s.id=po.source_id
-  WHERE po.subject_type='project' AND po.price_kind='asking' AND po.rate_unit='per_sqft' AND p.visibility<>'archived'
+  WHERE po.subject_type='project' AND po.price_kind='asking' AND po.rate_unit='per_sqft' AND (p.visibility = 'public' OR app_is_staff())
     AND p.category IN (${cats}) ${basis ? `AND po.area_basis='${basis}'` : ''} AND ($1::boolean OR NOT po.is_demo)
   ORDER BY po.subject_id, po.observed_on DESC`;
 
@@ -13,7 +13,7 @@ const LAYERS: Record<string, { label: string; unit: string; sql: (basis: string 
   commercial_asking: { label: 'Commercial asking rate', unit: '₹ / sq ft', sql: (b) => LATEST_ASK(`'commercial'`, b) },
   land_asking: { label: 'Land asking rate', unit: '₹ / sq yd', sql: () => `SELECT ST_X(lp.centroid) lon, ST_Y(lp.centroid) lat, ll.rate::float v, ll.listed_on d, ll.is_demo, 'plot' area_basis, s.organization src
       FROM land_listings ll JOIN land_parcels lp ON lp.id=ll.parcel_id LEFT JOIN data_sources s ON s.id=ll.source_id
-      WHERE ll.rate_unit='per_sqyd' AND lp.visibility<>'archived' AND ($1::boolean OR NOT ll.is_demo)` },
+      WHERE ll.rate_unit='per_sqyd' AND (lp.visibility = 'public' OR app_is_staff()) AND ($1::boolean OR NOT ll.is_demo)` },
   rental: { label: 'Residential rent (mid-point)', unit: '₹ / month', sql: () => `SELECT ST_X(p.geom) lon, ST_Y(p.geom) lat, ((po.amount_min+po.amount_max)/2)::float v, po.observed_on d, po.is_demo, po.area_basis, s.organization src
       FROM price_observations po JOIN projects p ON p.id::text=po.subject_id LEFT JOIN data_sources s ON s.id=po.source_id
       WHERE po.price_kind='rental' AND ($1::boolean OR NOT po.is_demo)` },
@@ -28,7 +28,7 @@ const LAYERS: Record<string, { label: string; unit: string; sql: (basis: string 
       FROM inventory_observations io JOIN projects p ON p.id=io.project_id LEFT JOIN data_sources s ON s.id=io.source_id
       WHERE io.available_units IS NOT NULL AND ($1::boolean OR NOT io.is_demo) ORDER BY io.project_id, io.observed_on DESC` },
   construction: { label: 'Construction activity (under-construction projects)', unit: 'projects', sql: () => `SELECT ST_X(geom) lon, ST_Y(geom) lat, 1::float v, updated_at::date d, is_demo, null area_basis, 'projects' src
-      FROM projects WHERE status='under_construction' AND visibility<>'archived' AND ($1::boolean OR NOT is_demo)` },
+      FROM projects WHERE status='under_construction' AND (visibility = 'public' OR app_is_staff()) AND ($1::boolean OR NOT is_demo)` },
   development_density: { label: 'Mapped building footprints (OSM coverage)', unit: 'buildings / 0.25 km² cell', note: 'Reflects OpenStreetMap mapping coverage, which is incomplete in Ahmedabad — not true built density.',
     sql: () => `SELECT ST_X(ST_Centroid(cell)) lon, ST_Y(ST_Centroid(cell)) lat, value::float v, retrieved_on d, false is_demo, null area_basis, 'OpenStreetMap contributors' src
       FROM analytics_cells WHERE layer='osm_building_coverage' AND $1::boolean IS NOT NULL` },

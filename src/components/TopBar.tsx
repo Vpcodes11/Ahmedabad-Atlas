@@ -43,6 +43,7 @@ export default function TopBar() {
     else if (type === 'developer') { useAtlas.getState().setFilters({ developer: it.id }); select({ type: 'developer', id: it.id }); }
     else if (type === 'land') { select({ type: 'land', id: it.id }); }
     else if (type === 'poi') { select({ type: 'poi', id: String(it.id), data: { name: it.title, category: it.subtitle, lon: it.lon, lat: it.lat } }); fly(it.lon, it.lat, 16); }
+    else if (type === 'tp') { if (it.document_url) window.open(it.document_url, '_blank', 'noopener'); if (it.lon != null) fly(it.lon, it.lat, 13.5); }
     else if (it.lon != null) fly(it.lon, it.lat, type === 'ward' ? 13.5 : 16);
   }
 

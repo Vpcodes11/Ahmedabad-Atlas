@@ -28,3 +28,5 @@ const seeded = Number((await c2.query('SELECT count(*) FROM cities')).rows[0].co
 await c2.end();
 if (!seeded) run(['scripts/seed.mjs', ...(process.env.SEED_DEMO === 'false' ? ['--no-demo'] : [])]);
 else console.log('Database already seeded — skipping seed.');
+// Genuine research data (idempotent; skipped when the dataset hash is unchanged)
+run(['scripts/ingest/load.mjs']);

@@ -1,0 +1,29 @@
+{
+ "generated": "2026-12-10T10:44:40.752Z",
+ "raw_records": 895,
+ "rejected": 0,
+ "rejected_detail": [],
+ "projects": 371,
+ "project_candidates": 381,
+ "merged_duplicates": 10,
+ "with_rera": 220,
+ "with_coords": 71,
+ "with_price": 69,
+ "with_locality": 369,
+ "with_conflicts": 8,
+ "multi_source": 143,
+ "developers": 226,
+ "land": 161,
+ "market_obs": 273,
+ "infra": 70,
+ "by_file": {
+  "commercial.jsonl": 72,
+  "devs_a.jsonl": 46,
+  "devs_b.jsonl": 105,
+  "infra.jsonl": 71,
+  "land.jsonl": 161,
+  "market.jsonl": 277,
+  "north_east.jsonl": 140,
+  "west.jsonl": 23
+ }
+}

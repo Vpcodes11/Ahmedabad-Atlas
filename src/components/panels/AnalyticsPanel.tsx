@@ -4,6 +4,7 @@ import { useAtlas, useData } from '@/lib/store';
 import { api } from '@/lib/fetcher';
 import { num, inr } from '@/lib/shared/vocab';
 import { SectionTitle, Callout, Select, Spinner, Btn, cx } from '../ui';
+import { MarketHistory } from './MarketHistory';
 
 const HEAT: [string, string][] = [
   ['residential_asking', 'Residential asking prices'], ['transactions', 'Registered transaction prices'], ['commercial_asking', 'Commercial asking prices'],
@@ -51,7 +52,9 @@ export function AnalyticsPanel() {
         {m.note && <Callout tone="warn">{m.note}</Callout>}
         <p className="text-2xs text-ink-500">Surface is a kernel-density visual interpolation between observed points (marked as estimated); exact observed values appear as dots from zoom 12.5.</p>
       </div>}
-      <SectionTitle>History</SectionTitle>
+      <SectionTitle>Market history (published reports)</SectionTitle>
+      <MarketHistory />
+      <SectionTitle>Project timeline</SectionTitle>
       <Btn size="sm" variant="outline" onClick={() => set({ timelineOpen: true })}>Open historical timeline</Btn>
     </div>
   );

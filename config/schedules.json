@@ -1,0 +1,14 @@
+{
+  "note": "Cadences respect source limits. Web research (new project discovery from developer sites/press) is performed by research agents or editors and lands in data/real/research/*.jsonl; everything after that is automated.",
+  "jobs": [
+    { "id": "check_sources", "cadence": "weekly", "cron": "0 3 * * 1", "commands": ["scripts/ingest/check-sources.mjs --limit 400"], "purpose": "Detect changed source pages (prices, availability, status) and queue affected records for re-verification" },
+    { "id": "pipeline", "cadence": "on research update / weekly", "cron": "30 3 * * 1", "commands": ["scripts/ingest/run.mjs"], "purpose": "Normalise, dedupe, geocode (cached, 1 req/s) and upsert new research; demo data stays archived" },
+    { "id": "rera_quarterly", "cadence": "quarterly", "cron": "0 4 1 1,4,7,10 *", "commands": ["scripts/ingest/check-sources.mjs --limit 2000"], "purpose": "Full sweep after RERA quarterly disclosure deadlines" }
+  ],
+  "planned_connectors": [
+    { "source": "Gujarat RERA", "status": "blocked", "note": "Portal unreachable from automation and search is login/CAPTCHA-gated; add a connector if an official export/API becomes available" },
+    { "source": "AUDA TP scheme list", "status": "working", "note": "CSV extracted from the official list; re-download monthly" },
+    { "source": "GIFT City occupancy API", "status": "working", "note": "Public JSON behind giftgujarat.in occupancy page" },
+    { "source": "GMRC station status", "status": "working", "note": "Official station selector & milestones pages" }
+  ]
+}

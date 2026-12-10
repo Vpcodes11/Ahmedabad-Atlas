@@ -30,7 +30,7 @@ export const GET = route(async (req, { session }) => {
           ll.status listing_status, ll.asking_price, ll.rate, ll.rate_unit, lp.verification, lp.confidence, lp.boundary_kind,
           ST_AsGeoJSON(coalesce(lp.geom, lp.centroid))::json geometry, ST_X(lp.centroid) lon, ST_Y(lp.centroid) lat
         FROM land_parcels lp LEFT JOIN localities l ON l.id=lp.locality_id LEFT JOIN LATERAL (SELECT * FROM land_listings WHERE parcel_id=lp.id ORDER BY created_at DESC LIMIT 1) ll ON true
-        WHERE lp.visibility<>'archived' ${ids?.length ? 'AND lp.id = ANY($1::uuid[])' : ''} LIMIT 10000`, ids?.length ? [ids] : [])).rows;
+        WHERE (lp.visibility = 'public' OR app_is_staff()) ${ids?.length ? 'AND lp.id = ANY($1::uuid[])' : ''} LIMIT 10000`, ids?.length ? [ids] : [])).rows;
     }
     if (type === 'localities') {
       return (await c.query(`SELECT slug, name, kind, jurisdiction, jurisdiction_note, verification, confidence, boundary_kind, ST_X(centroid) lon, ST_Y(centroid) lat, ST_AsGeoJSON(coalesce(boundary, centroid))::json geometry FROM localities ORDER BY name`)).rows;

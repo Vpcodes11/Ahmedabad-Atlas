@@ -6,7 +6,7 @@ export default async function Dev({ params }: { params: Promise<{ slug: string }
   const { slug } = await params;
   const r = await withDb(await getSession(), async (c) => {
     const d = (await c.query('SELECT * FROM developers WHERE slug=$1', [slug])).rows[0]; if (!d) return null;
-    const ps = (await c.query(`SELECT p.slug, p.name, p.status, p.launch_date, l.name loc FROM projects p LEFT JOIN localities l ON l.id=p.locality_id WHERE developer_id=$1 AND visibility<>'archived' ORDER BY launch_date`, [d.id])).rows;
+    const ps = (await c.query(`SELECT p.slug, p.name, p.status, p.launch_date, l.name loc FROM projects p LEFT JOIN localities l ON l.id=p.locality_id WHERE developer_id=$1 AND (visibility = 'public' OR app_is_staff()) ORDER BY launch_date`, [d.id])).rows;
     return { d, ps };
   });
   if (!r) notFound();

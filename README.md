@@ -2,7 +2,9 @@
 
 A 3D geographic real estate intelligence platform and digital twin for Ahmedabad, built so that every figure can be traced to its source.
 
-> **Data status at delivery.** The city model is real open data: map geography, 3D OSM building footprints, roads, metro and rail, flyovers, BRTS, amenities, AMC ward polygons and locality points. **Every project, developer, price, inventory and land-listing record currently loaded is a synthetic DEMO record.** These are flagged `is_demo=true`, drawn as hollow markers and labelled DEMO everywhere. No verified project data could be obtained in the build environment (see *Data-access limitations*). Load real records through **Admin → Import**.
+> **Data status (updated).** Genuine project, developer, land, market and infrastructure data has been collected through a documented pipeline (see `docs/DATA_ACQUISITION.md` and `docs/COVERAGE_REPORT.md`); demo records are archived. The note below describes the first release.
+>
+> **Data status at first delivery.** The city model is real open data: map geography, 3D OSM building footprints, roads, metro and rail, flyovers, BRTS, amenities, AMC ward polygons and locality points. **Every project, developer, price, inventory and land-listing record currently loaded is a synthetic DEMO record.** These are flagged `is_demo=true`, drawn as hollow markers and labelled DEMO everywhere. No verified project data could be obtained in the build environment (see *Data-access limitations*). Load real records through **Admin → Import**.
 
 ![overview](docs/screenshots/01-overview-3d.png)
 

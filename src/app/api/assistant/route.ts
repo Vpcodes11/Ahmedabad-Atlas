@@ -21,7 +21,7 @@ export const POST = route(async (req, { session }) => {
     }
     if (parsed.intent === 'land') {
       const params: unknown[] = [includeDemo !== false];
-      let w = `lp.visibility<>'archived' AND ($1 OR NOT lp.is_demo)`;
+      let w = `(lp.visibility = 'public' OR app_is_staff()) AND ($1 OR NOT lp.is_demo)`;
       if (parsed.localities.length) { params.push(parsed.localities); w += ` AND (l.slug = ANY($2) OR EXISTS (SELECT 1 FROM localities x WHERE x.slug = ANY($2) AND ST_DWithin(x.centroid::geography, lp.centroid::geography, 4000)))`; }
       if (/ring road/.test(q.toLowerCase())) w += ` AND EXISTS (SELECT 1 FROM infrastructure i WHERE i.kind='highway' AND ST_DWithin(i.geom::geography, lp.centroid::geography, 2000))`;
       const rows = (await c.query(`SELECT lp.id, lp.survey_no, lp.is_demo, l.name locality, ll.rate, ll.rate_unit, ll.status, lp.area_sqm, ST_X(lp.centroid) lon, ST_Y(lp.centroid) lat

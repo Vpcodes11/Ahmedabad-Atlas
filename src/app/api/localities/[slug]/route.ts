@@ -16,11 +16,11 @@ export const GET = route(async (req, { session, params }) => withDb(session, asy
 
   const projects = (await c.query(`SELECT p.status, p.category, p.is_demo, count(*) n, sum(inv.available_units) available
     FROM projects p LEFT JOIN LATERAL (SELECT available_units FROM inventory_observations WHERE project_id=p.id ORDER BY observed_on DESC LIMIT 1) inv ON true
-    WHERE p.visibility <> 'archived' AND (${inArea('p.geom')} OR p.locality_id=$1) GROUP BY 1,2,3`, [l.id])).rows;
+    WHERE (p.visibility = 'public' OR app_is_staff()) AND (${inArea('p.geom')} OR p.locality_id=$1) GROUP BY 1,2,3`, [l.id])).rows;
 
   const rates = (await c.query(`WITH latest AS (
       SELECT DISTINCT ON (po.subject_id) po.*, p.category, p.is_demo AS p_demo FROM price_observations po JOIN projects p ON p.id::text=po.subject_id
-      WHERE po.subject_type='project' AND po.price_kind='asking' AND p.visibility<>'archived' AND (${inArea('p.geom')} OR p.locality_id=$1)
+      WHERE po.subject_type='project' AND po.price_kind='asking' AND (p.visibility = 'public' OR app_is_staff()) AND (${inArea('p.geom')} OR p.locality_id=$1)
       ORDER BY po.subject_id, po.observed_on DESC)
     SELECT CASE WHEN category IN ('commercial') THEN 'commercial' ELSE 'residential' END AS segment, area_basis, rate_unit,
       count(*) n, round(avg(rate)) avg, round(percentile_cont(0.5) WITHIN GROUP (ORDER BY rate)::numeric) median, min(rate) min, max(rate) max,
@@ -38,7 +38,7 @@ export const GET = route(async (req, { session, params }) => withDb(session, asy
 
   const transactions = (await c.query(`SELECT count(*) n FROM transaction_observations t WHERE ${inArea('t.geom')}`)).rows[0];
   const developers = (await c.query(`SELECT d.slug, d.name, d.is_demo, count(*) n FROM projects p JOIN developers d ON d.id=p.developer_id
-    WHERE p.visibility<>'archived' AND (${inArea('p.geom')} OR p.locality_id=$1) GROUP BY 1,2,3 ORDER BY n DESC LIMIT 8`, [l.id])).rows;
+    WHERE (p.visibility = 'public' OR app_is_staff()) AND (${inArea('p.geom')} OR p.locality_id=$1) GROUP BY 1,2,3 ORDER BY n DESC LIMIT 8`, [l.id])).rows;
   const poiLists = (await c.query(`SELECT category, json_agg(json_build_object('name',name,'meters',meters) ORDER BY meters) FILTER (WHERE rn<=6) items, count(*) total FROM (
       SELECT category, name, round(ST_Distance(geom::geography, ST_SetSRID(ST_MakePoint($1,$2),4326)::geography)) meters,
         row_number() OVER (PARTITION BY category ORDER BY geom::geography <-> ST_SetSRID(ST_MakePoint($1,$2),4326)::geography) rn

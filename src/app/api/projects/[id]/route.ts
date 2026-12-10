@@ -26,9 +26,15 @@ export const GET = route(async (_req, { session, params }) => {
     ]);
     const cparams: unknown[] = [p.lon, p.lat, id, p.category];
     const competitors = (await c.query(`${PROJECT_LIST_SQL}, LATERAL (SELECT round(ST_Distance(p.geom::geography, ST_SetSRID(ST_MakePoint($1,$2),4326)::geography)) AS meters) dist
-      WHERE p.id <> $3 AND p.visibility <> 'archived' AND ST_DWithin(p.geom::geography, ST_SetSRID(ST_MakePoint($1,$2),4326)::geography, 5000)
-      ORDER BY (p.category = $4) DESC, dist.meters LIMIT 8`, cparams)).rows.map((r) => ({ ...projectFeature(r).properties, meters: Number(r.meters) }));
+      WHERE p.id <> $3 AND (p.visibility = 'public' OR app_is_staff()) AND ST_DWithin(p.geom::geography, ST_SetSRID(ST_MakePoint($1,$2),4326)::geography, 5000)
+      ORDER BY (p.category = $4) DESC, dist.meters LIMIT 8`, cparams)).rows.map((r) => ({ ...projectFeature(r).properties, meters: haversine(Number(p.lat), Number(p.lon), Number(r.lat), Number(r.lon)), geo: r.geocode_accuracy }));
     const nearby = await nearbySummary(c, Number(p.lon), Number(p.lat));
     return { project: p, towers: towers.rows, statusHistory: statusHistory.rows, inventory: inventory.rows, prices: prices.rows, documents: documents.rows, transactions: transactions.rows, competitors, nearby };
   });
 });
+
+function haversine(lat1: number, lon1: number, lat2: number, lon2: number) {
+  const R = 6371000, toR = Math.PI / 180, dLat = (lat2 - lat1) * toR, dLon = (lon2 - lon1) * toR;
+  const a = Math.sin(dLat / 2) ** 2 + Math.cos(lat1 * toR) * Math.cos(lat2 * toR) * Math.sin(dLon / 2) ** 2;
+  return Math.round(2 * R * Math.asin(Math.sqrt(a)));
+}

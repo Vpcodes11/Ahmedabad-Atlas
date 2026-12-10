@@ -5,7 +5,7 @@ export const GET = route(async (req, { session }) => {
   const sp = req.nextUrl.searchParams;
   const bbox = parseBbox(sp.get('bbox'));
   const params: unknown[] = [];
-  const w = ["lp.visibility <> 'archived'"];
+  const w = ["(lp.visibility = 'public' OR app_is_staff())"];
   if (bbox) { params.push(...bbox); w.push('lp.centroid && ST_MakeEnvelope($1,$2,$3,$4,4326)'); }
   if (sp.get('includeDemo') === '0') w.push('NOT lp.is_demo');
   if (sp.get('landUse')) { params.push(sp.get('landUse')!.split(',')); w.push(`lp.land_use = ANY($${params.length})`); }

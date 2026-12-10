@@ -4,7 +4,7 @@ import { api } from '@/lib/fetcher';
 import { Btn, Input, Select, Field, Callout, DemoBadge, VerBadge, cx } from '@/components/ui';
 import { VERIFICATION } from '@/lib/shared/vocab';
 
-const TABS = ['Dashboard', 'Projects', 'Land', 'Developers', 'Import', 'Review queue', 'Users', 'Audit log'] as const;
+const TABS = ['Dashboard', 'Data coverage', 'Projects', 'Land', 'Developers', 'Import', 'Review queue', 'Users', 'Audit log'] as const;
 type T = (typeof TABS)[number];
 
 export default function Admin() {
@@ -24,6 +24,7 @@ export default function Admin() {
           <button key={t} onClick={() => setTab(t)} className={cx('mb-0.5 block w-full rounded-md px-3 py-1.5 text-left text-[13px]', tab === t ? 'bg-white/[0.08] text-white' : 'text-ink-300 hover:bg-white/[0.04]')} data-testid={`admin-tab-${t}`}>{t}</button>)}</nav>
         <section className="min-w-0 flex-1 p-6">
           {tab === 'Dashboard' && <Dashboard />}
+          {tab === 'Data coverage' && <Coverage />}
           {tab === 'Projects' && <Projects canEdit={!!canEdit} />}
           {tab === 'Land' && <Land canEdit={!!canEdit} />}
           {tab === 'Developers' && <Developers canEdit={!!canEdit} />}
@@ -292,4 +293,37 @@ function Audit() {
   const [rows, setRows] = useState<any[]>([]); useEffect(() => { api('/api/admin/audit').then(setRows); }, []);
   return <div><h1 className="text-xl font-semibold text-white">Audit log</h1><p className="mt-1 text-xs text-ink-400">Append-only at the database level.</p>
     <table className="mt-4 w-full text-xs"><tbody>{rows.map((a) => <tr key={a.id} className="border-t border-white/[0.05]"><td className="py-1.5 font-mono text-ink-400">{new Date(a.at).toLocaleString('en-IN')}</td><td>{a.email ?? 'anonymous'}</td><td className="text-cyan-200">{a.action}</td><td className="text-ink-300">{a.subject_type} {a.subject_id?.slice(0, 12)}</td><td className="max-w-md truncate text-ink-500">{JSON.stringify(a.detail)}</td><td className="text-ink-500">{a.ip}</td></tr>)}</tbody></table></div>;
+}
+
+function Coverage() {
+  const [d, setD] = useState<any>(null);
+  useEffect(() => { api('/api/admin/coverage').then(setD); }, []);
+  if (!d) return <p className="text-sm text-ink-400">Loading…</p>;
+  const t = d.totals; const n = Number(d.fields.n) || 1;
+  const Box = ({ k, v, sub }: { k: string; v: any; sub?: string }) => <div className="rounded-lg border border-white/[0.06] bg-white/[0.02] p-3"><div className="text-2xs uppercase tracking-wider text-ink-400">{k}</div><div className="mt-1 font-mono text-xl text-white">{v ?? '—'}</div>{sub && <div className="text-2xs text-ink-500">{sub}</div>}</div>;
+  return <div className="space-y-6" data-testid="coverage">
+    <h1 className="text-xl font-semibold text-white">Data coverage</h1>
+    <div className="grid grid-cols-2 gap-3 md:grid-cols-5">
+      <Box k="Genuine projects" v={t.genuine_projects} sub={`${t.published_projects} published`} />
+      <Box k="Site-level location" v={t.site_geocoded} sub={`${t.address_geocoded} address · ${t.locality_only} area-only · ${t.ungeocoded} none`} />
+      <Box k="With RERA no." v={t.with_rera} sub={`${t.officially_verified} officially verified`} />
+      <Box k="With pricing" v={t.projects_with_price} /><Box k="With inventory" v={t.projects_with_inventory} />
+      <Box k="Developers" v={t.developers} /><Box k="Land records" v={t.land_records} /><Box k="Market statistics" v={t.market_observations} sub={`${t.market_from ?? '—'} → ${t.market_to ?? '—'}`} />
+      <Box k="TP schemes / polygons" v={`${t.tp_schemes} / ${t.boundary_polygons}`} /><Box k="Localities" v={t.localities} />
+      <Box k="Pending review" v={t.pending_review} /><Box k="Conflicting fields" v={t.with_conflicts} /><Box k="Possible duplicates" v={t.possible_duplicate_groups} />
+      <Box k="Last successful load" v={t.last_successful_run ? new Date(t.last_successful_run).toLocaleString('en-IN') : 'never'} /><Box k="Demo still visible" v={t.demo_visible} />
+    </div>
+    <div className="grid gap-6 lg:grid-cols-2">
+      <div><h2 className="mb-2 font-semibold text-white">Field completeness (genuine projects)</h2>
+        {Object.entries(d.fields).filter(([k]) => k !== 'n').map(([k, v]: any) => <div key={k} className="mb-1 flex items-center gap-2 text-xs"><span className="w-36 text-ink-300">{k.replace(/_/g, ' ')}</span><div className="h-2 flex-1 rounded bg-white/10"><div className="h-2 rounded bg-emerald-400" style={{ width: `${(v / n) * 100}%` }} /></div><span className="w-16 text-right font-mono">{Math.round((v / n) * 100)}%</span></div>)}</div>
+      <div><h2 className="mb-2 font-semibold text-white">Locality coverage</h2>
+        <div className="max-h-80 overflow-y-auto"><table className="w-full text-xs"><thead><tr className="text-left text-ink-500"><th>Locality</th><th>Projects</th><th>Site-located</th><th>RERA</th></tr></thead><tbody>
+          {d.localities.map((l: any) => <tr key={l.name} className="border-t border-white/[0.05]"><td className="py-1">{l.name}</td><td className="font-mono">{l.projects}</td><td className="font-mono">{l.site_located}</td><td className="font-mono">{l.with_rera}</td></tr>)}</tbody></table></div></div>
+      <div><h2 className="mb-2 font-semibold text-white">Source coverage</h2><table className="w-full text-xs"><tbody>{d.sources.map((s: any) => <tr key={s.code} className="border-t border-white/[0.05]"><td className="py-1">{s.name}</td><td className="text-right font-mono">{s.projects}</td></tr>)}</tbody></table>
+        <h2 className="mb-2 mt-4 font-semibold text-white">Data freshness (retrieval month)</h2><table className="w-full text-xs"><tbody>{d.freshness.map((f: any) => <tr key={f.month} className="border-t border-white/[0.05]"><td className="py-1">{String(f.month).slice(0, 7)}</td><td className="text-right font-mono">{f.n}</td></tr>)}</tbody></table></div>
+      <div><h2 className="mb-2 font-semibold text-white">Source integrations</h2><table className="w-full text-xs"><tbody>{d.integrations.map((s: any) => <tr key={s.code} className="border-t border-white/[0.05]"><td className="py-1">{s.name}</td><td className={s.status === 'working' ? 'text-emerald-300' : s.status === 'partial' ? 'text-amber-200' : 'text-red-300'}>{s.status}</td><td className="text-ink-400">{s.detail}</td></tr>)}</tbody></table>
+        <h2 className="mb-2 mt-4 font-semibold text-white">Unavailable / manual sources</h2><ul className="space-y-1 text-xs text-ink-300">{d.unavailable.map((u: any) => <li key={u.name}><b className="text-ink-100">{u.name}</b> ({u.status}) — {u.terms_notes}</li>)}</ul></div>
+    </div>
+    <div><h2 className="mb-2 font-semibold text-white">Collection runs</h2><table className="w-full text-xs"><tbody>{d.runs.map((r: any) => <tr key={r.id} className="border-t border-white/[0.05]"><td className="py-1 font-mono">#{r.id}</td><td>{r.job}</td><td className={r.status === 'succeeded' ? 'text-emerald-300' : 'text-red-300'}>{r.status}</td><td>{new Date(r.started_at).toLocaleString('en-IN')}</td><td className="max-w-xl truncate text-ink-400">{r.error ?? JSON.stringify(r.stats)}</td></tr>)}</tbody></table></div>
+  </div>;
 }

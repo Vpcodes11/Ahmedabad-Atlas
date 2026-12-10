@@ -5,7 +5,7 @@ import { projectColor } from './shared/vocab';
 
 export const PROJECT_LIST_SQL = `
 SELECT p.id, p.slug, p.name, p.category, p.status, p.status_verified, p.is_demo, p.verification, p.confidence, p.rera_number,
-  p.total_units, p.configurations, p.launch_date, p.expected_completion, p.possession_date, p.updated_at, p.visibility,
+  p.total_units, p.configurations, p.launch_date, p.geocode_accuracy, p.expected_completion, p.possession_date, p.updated_at, p.visibility,
   ST_X(p.geom) AS lon, ST_Y(p.geom) AS lat,
   d.name AS developer_name, d.slug AS developer_slug, l.name AS locality_name, l.slug AS locality_slug,
   a.rate AS asking_rate, a.rate_unit AS asking_rate_unit, a.area_basis AS asking_basis, a.amount_min, a.amount_max, a.observed_on AS asking_on, a.verification AS asking_verification,
@@ -17,7 +17,7 @@ LEFT JOIN LATERAL (SELECT * FROM price_observations po WHERE po.subject_type='pr
 LEFT JOIN LATERAL (SELECT * FROM inventory_observations io WHERE io.project_id=p.id ORDER BY observed_on DESC LIMIT 1) inv ON true`;
 
 export function projectWhere(f: Filters, bbox: number[] | null, params: unknown[]) {
-  const w: string[] = ["p.visibility <> 'archived'"];
+  const w: string[] = ["(p.visibility = 'public' OR app_is_staff())"];
   const add = (v: unknown) => { params.push(v); return `$${params.length}`; };
   if (bbox) w.push(`p.geom && ST_MakeEnvelope(${add(bbox[0])},${add(bbox[1])},${add(bbox[2])},${add(bbox[3])},4326)`);
   if (f.q) { const v = add(`%${f.q}%`); w.push(`(p.name ILIKE ${v} OR d.name ILIKE ${v} OR p.rera_number ILIKE ${v} OR l.name ILIKE ${v})`); }
@@ -57,7 +57,7 @@ export function projectFeature(r: any) {
       amount_min: r.amount_min != null ? Number(r.amount_min) : null, amount_max: r.amount_max != null ? Number(r.amount_max) : null,
       available_units: r.available_units, inventory_kind: r.inventory_kind,
       launch_year: r.launch_date ? new Date(r.launch_date).getFullYear() : null,
-      completion: r.expected_completion, visibility: r.visibility,
+      completion: r.expected_completion, visibility: r.visibility, geo: r.geocode_accuracy,
     },
   };
 }
