@@ -223,5 +223,14 @@
   "osm": "way/141607162",
   "category": "natural/water",
   "existing": true
+ },
+ {
+  "name": "Hebatpur",
+  "slug": "hebatpur",
+  "lon": 72.1004929,
+  "lat": 22.1398631,
+  "osm": "node/3277002749",
+  "category": "place/village",
+  "existing": false
  }
 ]

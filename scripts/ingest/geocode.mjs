@@ -87,7 +87,9 @@ for (const p of projects) {
   p.locality_slug = L?.slug ?? null;
   let g = null;
   if (p.coords) {
-    g = { lat: p.coords.lat, lon: p.coords.lon, accuracy: 'project_site', source: p.coords.method === 'official_map' ? 'official_map' : 'developer_map_link', note: p.coords.evidence };
+    g = p.coords.method === 'listing_map'
+      ? { lat: p.coords.lat, lon: p.coords.lon, accuracy: 'approximate_address', source: 'listing_map_pin', note: `Map pin from a listing portal (not independently verified)${p.coords.evidence ? ' · ' + p.coords.evidence : ''}` }
+      : { lat: p.coords.lat, lon: p.coords.lon, accuracy: 'project_site', source: p.coords.method === 'official_map' ? 'official_map' : 'developer_map_link', note: p.coords.evidence };
   }
   if (!g) {
     const m = `${p.address ?? ''} ${p.sales_office_address ?? ''}`.match(PLUS_RE);

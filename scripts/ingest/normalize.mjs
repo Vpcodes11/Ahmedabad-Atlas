@@ -65,6 +65,14 @@ for (const o of raw) {
   candidates.push({ v, sources, alt: (o.alt_names || []).map(cleanStr).filter(Boolean), file: o.__file, notes: cleanStr(o.notes) });
 }
 
+// ---------- distrust RERA numbers that appear on clearly different projects (developer sites sometimes copy them)
+const reraNames = new Map();
+for (const c of candidates) if (c.v.rera_number) { const k = reraKey(c.v.rera_number); (reraNames.get(k) ?? reraNames.set(k, []).get(k)).push(c.v.name); }
+const ambiguousRera = new Set([...reraNames].filter(([, names]) => names.some((a) => names.some((b) => similarity(a, b) < 0.5))).map(([k]) => k));
+for (const c of candidates) if (c.v.rera_number && ambiguousRera.has(reraKey(c.v.rera_number))) {
+  c.sharedRera = c.v.rera_number; c.v.rera_number = null;
+}
+
 // ---------- dedupe projects: RERA first, then name+developer, then name+locality fuzzy
 const groups = [];
 const byRera = new Map(); const byNameDev = new Map();
@@ -104,6 +112,8 @@ for (const g of groups) {
     if (f === 'configurations' || f === 'amenities') merged[f] = [...new Set(obs.flatMap((o) => o.val))].slice(0, 30);
     if (obs.some((o) => o.val?.original)) original_values[f] = obs.map((o) => o.val.original).filter(Boolean);
   }
+  const shared = [...new Set(g.items.map((i) => i.sharedRera).filter(Boolean))];
+  if (shared.length) conflicts.push({ field: 'rera_number', chosen: null, others: shared.map((r) => ({ value: r, type: 'developer page' })), reason: 'the same RERA number is shown on another, differently named project; not trusted until verified on GujRERA' });
   const allSources = []; for (const it of g.items) for (const s of it.sources) if (!allSources.some((x) => x.url === s.url)) allSources.push(s);
   const topType = allSources.map((s) => s.type).sort((a, b) => (srcRank({ type: b }) - srcRank({ type: a })))[0];
   const verification = merged.rera_number && field_sources.rera_number?.type === 'regulator' ? 'officially_verified'
@@ -171,7 +181,7 @@ const report = {
   generated: new Date().toISOString(), raw_records: raw.length, rejected: bad.length, rejected_detail: bad.slice(0, 200),
   projects: projects.length, project_candidates: candidates.length, merged_duplicates: candidates.length - projects.length,
   with_rera: projects.filter((p) => p.rera_number).length, with_coords: projects.filter((p) => p.coords).length, with_price: projects.filter((p) => p.price_min_inr || p.price_per_sqft).length,
-  with_locality: projects.filter((p) => p.locality).length, with_conflicts: projects.filter((p) => p.conflicts.length).length, multi_source: projects.filter((p) => p.independent_sources >= 2).length,
+  with_locality: projects.filter((p) => p.locality).length, with_conflicts: projects.filter((p) => p.conflicts.length).length, ambiguous_rera_numbers: ambiguousRera.size, multi_source: projects.filter((p) => p.independent_sources >= 2).length,
   developers: developers.length, land: land.length, market_obs: market.length, infra: infra.length,
   by_file: Object.fromEntries([...new Set(raw.map((r) => r.__file))].map((f) => [f, raw.filter((r) => r.__file === f).length])),
 };

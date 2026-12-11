@@ -1,11 +1,92 @@
 [
- {"code":"gujrera_portal","name":"Gujarat RERA portal","url":"https://gujrera.gujarat.gov.in","status":"blocked","method":"none","last_attempt":"2026-12-10","detail":"robots.txt unreachable / connection refused from automation; project search reported to need login + CAPTCHA. RERA numbers taken from developer pages instead."},
- {"code":"gift_city_api","name":"GIFT City building occupancy (public JSON behind the official page)","url":"https://www.giftgujarat.in/occupancy-details","status":"working","method":"official JSON","last_attempt":"2026-12-10","detail":"Buildings, developers, status"},
- {"code":"gmrc","name":"Gujarat Metro Rail Corporation","url":"https://www.gujaratmetrorail.com","status":"working","method":"official pages","last_attempt":"2026-12-10","detail":"Line/station status and opening dates"},
- {"code":"auda_tp_list","name":"AUDA town planning scheme list","url":"https://www.auda.org.in","status":"working","method":"official list → CSV","last_attempt":"2026-12-10","detail":"94 schemes with sanction dates and F-form PDFs; no GIS boundaries"},
- {"code":"developer_sites","name":"Developer websites & project pages","url":null,"status":"partial","method":"individual research","last_attempt":"2026-12-10","detail":"Some developers expose public JSON (e.g. Shilp); others block fetching"},
- {"code":"listing_portals","name":"99acres / MagicBricks / Housing.com / SquareYards","url":null,"status":"partial","method":"individual factual lookups only","last_attempt":"2026-12-10","detail":"Terms restrict bulk collection; used only as secondary references"},
- {"code":"amc_gis","name":"AMC open GIS / building permissions","url":"https://ahmedabadcity.gov.in","status":"blocked","method":"none","last_attempt":"2026-12-10","detail":"Not reachable from automation"},
- {"code":"anyror","name":"AnyROR land records","url":"https://anyror.gujarat.gov.in","status":"manual","method":"none (CAPTCHA)","last_attempt":"2026-12-10","detail":"Not automated by design"},
- {"code":"igr_garvi","name":"IGR Gujarat (Garvi) registrations","url":"https://garvi.gujarat.gov.in","status":"blocked","method":"none","last_attempt":"2026-12-10","detail":"No bulk/API access; transaction layers stay unavailable"}
+ {
+  "code": "gujrera_portal",
+  "name": "Gujarat RERA portal",
+  "url": "https://gujrera.gujarat.gov.in",
+  "status": "blocked",
+  "method": "none",
+  "last_attempt": "2026-12-10",
+  "detail": "Blocked from this cloud environment (connections reset; likely geo/cloud filtering). Public project search reportedly needs no login (DeshGujarat, 2026-11-25) \u2014 retest from an Indian network; no API or bulk export found. Request an official extract/RTI for bulk data rather than crawling."
+ },
+ {
+  "code": "gift_city_api",
+  "name": "GIFT City building occupancy (public JSON behind the official page)",
+  "url": "https://www.giftgujarat.in/occupancy-details",
+  "status": "working",
+  "method": "official JSON",
+  "last_attempt": "2026-12-10",
+  "detail": "Buildings, developers, status"
+ },
+ {
+  "code": "gmrc",
+  "name": "Gujarat Metro Rail Corporation",
+  "url": "https://www.gujaratmetrorail.com",
+  "status": "working",
+  "method": "official pages",
+  "last_attempt": "2026-12-10",
+  "detail": "Line/station status and opening dates"
+ },
+ {
+  "code": "auda_tp_list",
+  "name": "AUDA town planning scheme list",
+  "url": "https://www.auda.org.in",
+  "status": "working",
+  "method": "official list \u2192 CSV",
+  "last_attempt": "2026-12-10",
+  "detail": "94 sanctioned schemes with dates (latest 2022 \u2014 list appears stale) + 45 schemes under preparation on a separate page; F-form PDFs contain owner names (personal data, not ingested); DP-2021 map only as an ungeoreferenced image"
+ },
+ {
+  "code": "developer_sites",
+  "name": "Developer websites & project pages",
+  "url": null,
+  "status": "partial",
+  "method": "individual research",
+  "last_attempt": "2026-12-10",
+  "detail": "Some developers expose public JSON (e.g. Shilp); others block fetching"
+ },
+ {
+  "code": "listing_portals",
+  "name": "99acres / MagicBricks / Housing.com / SquareYards",
+  "url": null,
+  "status": "partial",
+  "method": "individual factual lookups only",
+  "last_attempt": "2026-12-10",
+  "detail": "Terms restrict bulk collection; used only as secondary references"
+ },
+ {
+  "code": "amc_gis",
+  "name": "AMC open GIS / building permissions",
+  "url": "https://ahmedabadcity.gov.in",
+  "status": "blocked",
+  "method": "none",
+  "last_attempt": "2026-12-10",
+  "detail": "No public GIS; AMC approved a citywide GIS system on 2026-08-29 (not yet published). Not reachable from automation."
+ },
+ {
+  "code": "anyror",
+  "name": "AnyROR land records",
+  "url": "https://anyror.gujarat.gov.in",
+  "status": "manual",
+  "method": "none (CAPTCHA)",
+  "last_attempt": "2026-12-10",
+  "detail": "Not automated by design"
+ },
+ {
+  "code": "igr_garvi",
+  "name": "IGR Gujarat (Garvi) registrations",
+  "url": "https://garvi.gujarat.gov.in",
+  "status": "blocked",
+  "method": "none",
+  "last_attempt": "2026-12-10",
+  "detail": "No bulk/API access; transaction layers stay unavailable"
+ },
+ {
+  "code": "data_gov_in",
+  "name": "data.gov.in / MoHUA RERA data",
+  "url": "https://data.gov.in",
+  "status": "not_found",
+  "method": "none",
+  "last_attempt": "2026-12-11",
+  "detail": "Only state-level RERA counts; no project-level data"
+ }
 ]

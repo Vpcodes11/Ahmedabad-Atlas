@@ -692,12 +692,14 @@
  {
   "ingest_key": "dev:bakeri",
   "key": "bakeri",
-  "name": "BAKERI SPACES LLP",
-  "alt_names": [],
-  "website": null,
-  "phone": null,
-  "email": null,
-  "office_address": null,
+  "name": "Bakeri Group",
+  "alt_names": [
+   "BAKERI SPACES LLP"
+  ],
+  "website": "https://www.bakeri.com",
+  "phone": "079-4000-1300; +91-9898577877",
+  "email": "sales@bakeri.com",
+  "office_address": "'SANSKRUT' 1st floor, Off Old High Court Road, Ashram Road, Ahmedabad – 380009",
   "sources": [
    {
     "url": "https://www.giftgujarat.in/occupancy-details",
@@ -723,6 +725,99 @@
      "status",
      "category",
      "address"
+    ]
+   },
+   {
+    "url": "https://www.bakeri.com/contact/",
+    "name": "Bakeri Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "phone",
+     "email",
+     "office_address"
+    ]
+   },
+   {
+    "url": "https://www.bakeri.com/sakar-ix/",
+    "name": "Bakeri Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "configurations",
+     "rera_number"
+    ]
+   },
+   {
+    "url": "https://www.bakeri.com/samasta/",
+    "name": "Bakeri Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "configurations",
+     "rera_number"
+    ]
+   },
+   {
+    "url": "https://www.bakeri.com/sansita/",
+    "name": "Bakeri Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "configurations",
+     "rera_number"
+    ]
+   },
+   {
+    "url": "https://www.bakeri.com/sarovar/",
+    "name": "Bakeri Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "configurations"
+    ]
+   },
+   {
+    "url": "https://www.bakeri.com/sarvesh-residential/",
+    "name": "Bakeri Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "configurations",
+     "rera_number"
+    ]
+   },
+   {
+    "url": "https://www.bakeri.com/sujal-residential/",
+    "name": "Bakeri Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "configurations",
+     "rera_number"
+    ]
+   },
+   {
+    "url": "https://www.bakeri.com/serenity-meadows/",
+    "name": "Bakeri Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "configurations"
     ]
    }
   ]
@@ -3121,22 +3216,17 @@
     ]
    },
    {
-    "url": "https://goyalco.com/project/residential/orchid-blues/",
-    "name": "Goyal & Co",
+    "url": "https://www.hnsafal.com/property/olive-greens/",
+    "name": "HN Safal",
     "type": "developer",
     "retrieved": "2026-12-10",
     "fields": [
-     "name",
-     "status",
-     "address",
-     "rera_number",
-     "lat",
-     "lon",
-     "configurations"
+     "status_as_stated",
+     "notes"
     ]
    },
    {
-    "url": "https://goyalco.com/project/residential/orchid-exotica/",
+    "url": "https://goyalco.com/project/residential/orchid-blues/",
     "name": "Goyal & Co",
     "type": "developer",
     "retrieved": "2026-12-10",
@@ -3156,11 +3246,13 @@
   "ingest_key": "dev:hn safal",
   "key": "hn safal",
   "name": "HN Safal",
-  "alt_names": [],
-  "website": null,
-  "phone": null,
-  "email": null,
-  "office_address": null,
+  "alt_names": [
+   "HN Safal Builders"
+  ],
+  "website": "https://www.hnsafal.com",
+  "phone": "+91 79 40 800 800",
+  "email": "sales@hnsafal.com",
+  "office_address": "HN Safal House, Sarkhej-Gandhinagar Highway, Beside Circle P complex, Prahladnagar, Ahmedabad, Gujarat – 380015",
   "sources": [
    {
     "url": "https://www.hnsafal.com/property/jai-hind/",
@@ -3877,6 +3969,797 @@
      "registration_date",
      "expected_completion",
      "land_area_text"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:b safal",
+  "key": "b safal",
+  "name": "B Safal",
+  "alt_names": [],
+  "website": "https://bsafal.com",
+  "phone": "+91 79 6190 0900",
+  "email": "info@bsafal.com",
+  "office_address": "B Safal House, B/h. Mirch Masala Restaurant, Off SG Highway, Ahmedabad, Gujarat, India",
+  "sources": [
+   {
+    "url": "https://bsafal.com/contact/",
+    "name": "B Safal",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "phone",
+     "email",
+     "office_address"
+    ]
+   },
+   {
+    "url": "https://bsafal.com/paarijat-eros/",
+    "name": "B Safal",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "status",
+     "rera_number"
+    ]
+   },
+   {
+    "url": "https://bsafal.com/privilon-ahmedabad/",
+    "name": "B Safal",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "status",
+     "rera_number"
+    ]
+   },
+   {
+    "url": "https://bsafal.com/project-paarijat-eclat/",
+    "name": "B Safal",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "status",
+     "rera_number"
+    ]
+   },
+   {
+    "url": "https://bsafal.com/project-seventy/",
+    "name": "B Safal",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "status",
+     "rera_number"
+    ]
+   },
+   {
+    "url": "https://bsafal.com/project-glade-one/",
+    "name": "B Safal",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "status"
+    ]
+   },
+   {
+    "url": "https://bsafal.com/project-palladium/",
+    "name": "B Safal",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "status"
+    ]
+   },
+   {
+    "url": "https://bsafal.com/rethal-greens-2-0/",
+    "name": "B Safal",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "status"
+    ]
+   },
+   {
+    "url": "https://bsafal.com/sanctuary-at-rethal-greens/",
+    "name": "B Safal",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "status"
+    ]
+   },
+   {
+    "url": "https://bsafal.com/sarovan-safal/",
+    "name": "B Safal",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address",
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:pacifica companies",
+  "key": "pacifica companies",
+  "name": "Pacifica Companies",
+  "alt_names": [],
+  "website": "https://pacificacompanies.co.in",
+  "phone": "079-40027783/84; 079-48078888; +91 89800 51111",
+  "email": null,
+  "office_address": "Pacifica House 4, 5 Sigma - l Behind Rajpath Rangoli Road, Near Mann Party Plot, Bodakdev, Ahmedabad, Gujarat 380059",
+  "sources": [
+   {
+    "url": "https://pacificacompanies.co.in/residential-ahmedabad/",
+    "name": "Pacifica Companies",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "phone",
+     "office_address"
+    ]
+   },
+   {
+    "url": "https://pacificacompanies.co.in/project/zenith/",
+    "name": "Pacifica Companies",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "configurations",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://pacificacompanies.co.in/project/allure/",
+    "name": "Pacifica Companies",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "configurations",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://pacificacompanies.co.in/project/pacifica-forest-trails/",
+    "name": "Pacifica Companies",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "configurations",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://pacificacompanies.co.in/project/pacifica-amara/",
+    "name": "Pacifica Companies",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "configurations",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://pacificacompanies.co.in/project/north-enclave/",
+    "name": "Pacifica Companies",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "configurations",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://pacificacompanies.co.in/project/the-meadows/",
+    "name": "Pacifica Companies",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "configurations",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://pacificacompanies.co.in/project/reflections/",
+    "name": "Pacifica Companies",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "configurations",
+     "rera_number",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://pacificacompanies.co.in/project/westridge/",
+    "name": "Pacifica Companies",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "configurations",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://pacificacompanies.co.in/project/green-acres/",
+    "name": "Pacifica Companies",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "configurations"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:arvind smartspaces",
+  "key": "arvind smartspaces",
+  "name": "Arvind SmartSpaces",
+  "alt_names": [],
+  "website": "https://www.arvindsmartspaces.com",
+  "phone": "+91 7971367022",
+  "email": null,
+  "office_address": "24, Government Servant's Society, Behind Nike Showroom, C.G. Road, Ahmedabad – 380009",
+  "sources": [
+   {
+    "url": "https://www.arvindsmartspaces.com/projects/arvind-aavishkaar/",
+    "name": "Arvind SmartSpaces",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "address",
+     "land_area_text",
+     "price_text",
+     "rera_number",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.arvindsmartspaces.com/",
+    "name": "Arvind SmartSpaces",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "configurations"
+    ]
+   },
+   {
+    "url": "https://www.arvindsmartspaces.com/projects/arvind-alcove/",
+    "name": "Arvind SmartSpaces",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "address",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.arvindsmartspaces.com/projects/arvind-aqua-city/",
+    "name": "Arvind SmartSpaces",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "address",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.arvindsmartspaces.com/contact/",
+    "name": "Arvind SmartSpaces",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "address",
+     "pin_code"
+    ]
+   },
+   {
+    "url": "https://www.arvindsmartspaces.com/projects/arvind-citadel/",
+    "name": "Arvind SmartSpaces",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "address",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.arvindsmartspaces.com/projects/arvind-everland/",
+    "name": "Arvind SmartSpaces",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "address",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.arvindsmartspaces.com/projects/arvind-forreste/",
+    "name": "Arvind SmartSpaces",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "address",
+     "land_area_text",
+     "price_text",
+     "rera_number",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.arvindsmartspaces.com/projects/arvind-fruits-of-life/",
+    "name": "Arvind SmartSpaces",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "address",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.arvindsmartspaces.com/projects/arvind-highgrove/",
+    "name": "Arvind SmartSpaces",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "address",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:savvy",
+  "key": "savvy",
+  "name": "Savvy Group",
+  "alt_names": [],
+  "website": "https://savvygroup.in",
+  "phone": "+91-79-4000 2900",
+  "email": "info@savvygroup.in",
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://savvygroup.in/",
+    "name": "Savvy Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "phone",
+     "email"
+    ]
+   },
+   {
+    "url": "https://savvygroup.in/savvy-marina/",
+    "name": "Savvy Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "rera_number",
+     "address"
+    ]
+   },
+   {
+    "url": "https://savvygroup.in/our-projects/",
+    "name": "Savvy Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "status"
+    ]
+   },
+   {
+    "url": "https://savvykensville.com/",
+    "name": "Savvy Kensville",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "address",
+     "land_area_text",
+     "configurations"
+    ]
+   },
+   {
+    "url": "https://www.medercialone.com/",
+    "name": "Medercial One",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "address",
+     "notes"
+    ]
+   },
+   {
+    "url": "https://flexonegiftcity.com/",
+    "name": "Flex One",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "floors",
+     "land_area_text"
+    ]
+   },
+   {
+    "url": "https://www.savvygroup.in/pragya-accelerator/index.html",
+    "name": "Savvy Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "address"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:ganesh housing",
+  "key": "ganesh housing",
+  "name": "Ganesh Housing",
+  "alt_names": [],
+  "website": "https://ganeshhousing.com",
+  "phone": "+91-79-6160 8888",
+  "email": "ganesh@ganeshhousing.com",
+  "office_address": "GANESH CORPORATE HOUSE, 100 FT. Hebatpur- Thaltej Road, Nr. Sola Bridge, Ahmedabad (Registered Office; remainder of address not captured)",
+  "sources": [
+   {
+    "url": "https://ganeshhousing.com/malabar_retreat",
+    "name": "Ganesh Housing",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "configurations",
+     "address",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://ganeshhousing.com/",
+    "name": "Ganesh Housing",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "status",
+     "total_units"
+    ]
+   },
+   {
+    "url": "https://ganeshhousing.com/millionmindstechcity",
+    "name": "Ganesh Housing",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "configurations",
+     "address"
+    ]
+   },
+   {
+    "url": "https://ganeshhousing.com/malabar_exotica",
+    "name": "Ganesh Housing",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "configurations",
+     "address",
+     "lat",
+     "lon",
+     "rera_number"
+    ]
+   },
+   {
+    "url": "https://ganeshhousing.com/malabar_county_3",
+    "name": "Ganesh Housing",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "configurations",
+     "address",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://ganeshhousing.com/malabar_county_2",
+    "name": "Ganesh Housing",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "configurations",
+     "address",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://ganeshhousing.com/malabar_county_1",
+    "name": "Ganesh Housing",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "configurations",
+     "address",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://ganeshhousing.com/maple_trade_centre",
+    "name": "Ganesh Housing",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "configurations",
+     "address",
+     "lat",
+     "lon",
+     "rera_number"
+    ]
+   },
+   {
+    "url": "https://ganeshhousing.com/maple_tree_garden_homes",
+    "name": "Ganesh Housing",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "configurations",
+     "address",
+     "lat",
+     "lon",
+     "rera_number"
+    ]
+   },
+   {
+    "url": "https://ganeshhousing.com/magnet_corporate_park",
+    "name": "Ganesh Housing",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "configurations",
+     "address",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:ratna",
+  "key": "ratna",
+  "name": "Ratna Group",
+  "alt_names": [],
+  "website": "https://ratnacorp.com",
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://ratnacorp.com/rosedale/",
+    "name": "Ratna Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "possession_date",
+     "towers",
+     "total_units",
+     "configurations"
+    ]
+   },
+   {
+    "url": "https://ratnacorp.com/residential-properties.html",
+    "name": "Ratna Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "locality",
+     "status"
+    ]
+   },
+   {
+    "url": "https://ratnacorp.com/re45/",
+    "name": "Ratna Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "possession_date",
+     "towers",
+     "total_units",
+     "configurations",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://ratnacorp.com/trident-experia/",
+    "name": "Ratna Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "possession_date",
+     "towers",
+     "total_units",
+     "configurations",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://ratnacorp.com/montrose/",
+    "name": "Ratna Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "possession_date",
+     "towers",
+     "total_units",
+     "configurations",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://ratnacorp.com/glamouere/",
+    "name": "Ratna Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "possession_date",
+     "towers",
+     "total_units",
+     "configurations",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://ratnacorp.com/turquoise-greenz/",
+    "name": "Ratna Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "possession_date",
+     "towers",
+     "total_units",
+     "configurations",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://ratnacorp.com/turquoise-grandeure/",
+    "name": "Ratna Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "possession_date",
+     "towers",
+     "total_units",
+     "configurations",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://ratnacorp.com/leasing-opportunities.html",
+    "name": "Ratna Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://ratnacorp.com/commercial-properties.html",
+    "name": "Ratna Group",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "status",
+     "locality"
     ]
    }
   ]
@@ -4808,7 +5691,9 @@
   "ingest_key": "dev:shivay",
   "key": "shivay",
   "name": "SHIVAY CORPORATION",
-  "alt_names": [],
+  "alt_names": [
+   "Shivay Corporation"
+  ],
   "website": null,
   "phone": null,
   "email": null,
@@ -4847,6 +5732,30 @@
      "configurations",
      "price_text",
      "possession_date"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/shivay-corporation/shivay-swam-residencia-145467",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
     ]
    }
   ]
@@ -8057,7 +8966,9 @@
   "ingest_key": "dev:grace",
   "key": "grace",
   "name": "GRACE REALTY",
-  "alt_names": [],
+  "alt_names": [
+   "Grace Developers"
+  ],
   "website": null,
   "phone": null,
   "email": null,
@@ -8096,6 +9007,30 @@
      "configurations",
      "price_text",
      "possession_date"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/grace-developers/sudarshan-grace-10125",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
     ]
    }
   ]
@@ -8246,7 +9181,8 @@
   "key": "shiv",
   "name": "SHIV INFRACON",
   "alt_names": [
-   "SHIV DEVELOPERS"
+   "SHIV DEVELOPERS",
+   "Shiv Infrastructure"
   ],
   "website": null,
   "phone": null,
@@ -8321,6 +9257,26 @@
      "configurations",
      "price_text",
      "possession_date"
+    ]
+   },
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/shiv-green/249758/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
     ]
    }
   ]
@@ -10059,7 +11015,9 @@
   "ingest_key": "dev:maruti buildcon",
   "key": "maruti buildcon",
   "name": "MARUTI BUILDCON",
-  "alt_names": [],
+  "alt_names": [
+   "Maruti Buildcon Ahmedabad"
+  ],
   "website": null,
   "phone": null,
   "email": null,
@@ -10132,6 +11090,27 @@
      "rera_number",
      "configurations",
      "price_text",
+     "possession_date"
+    ]
+   },
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/maruti-aatman/247512/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
      "possession_date"
     ]
    }
@@ -10893,7 +11872,9 @@
   "ingest_key": "dev:akshar",
   "key": "akshar",
   "name": "AKSHAR INFRACON",
-  "alt_names": [],
+  "alt_names": [
+   "Akshar Group"
+  ],
   "website": null,
   "phone": null,
   "email": null,
@@ -10932,6 +11913,30 @@
      "configurations",
      "price_text",
      "possession_date"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/akshar-group/akshar-the-empress-153955",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
     ]
    }
   ]
@@ -12725,7 +13730,9 @@
   "ingest_key": "dev:deep",
   "key": "deep",
   "name": "DEEP BUILDERS",
-  "alt_names": [],
+  "alt_names": [
+   "Deep Group"
+  ],
   "website": null,
   "phone": null,
   "email": null,
@@ -12764,6 +13771,30 @@
      "configurations",
      "price_text",
      "possession_date"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/deep-group/deep-indraprasth-abode-123214",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
     ]
    }
   ]
@@ -13100,8 +14131,10 @@
  {
   "ingest_key": "dev:a shridhar",
   "key": "a shridhar",
-  "name": "A SHRIDHAR INFRACON LLP",
-  "alt_names": [],
+  "name": "A Shridhar Group",
+  "alt_names": [
+   "A SHRIDHAR INFRACON LLP"
+  ],
   "website": null,
   "phone": null,
   "email": null,
@@ -13140,6 +14173,54 @@
      "configurations",
      "price_text",
      "possession_date"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/a-shridhar-group/shridhar-anantara-imperial-7735",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/a-shridhar-group/shridhar-anantara-alora-131113",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
     ]
    }
   ]
@@ -13289,7 +14370,9 @@
   "ingest_key": "dev:rudram",
   "key": "rudram",
   "name": "RUDRAM INFRASTRUCTURE",
-  "alt_names": [],
+  "alt_names": [
+   "Rudram Infrastructure"
+  ],
   "website": null,
   "phone": null,
   "email": null,
@@ -13382,11 +14465,13 @@
  {
   "ingest_key": "dev:aasthaa",
   "key": "aasthaa",
-  "name": "AASTHAA REALTY",
-  "alt_names": [],
-  "website": null,
-  "phone": null,
-  "email": null,
+  "name": "Aasthaa Group",
+  "alt_names": [
+   "AASTHAA REALTY"
+  ],
+  "website": "https://aasthaagroup.com/",
+  "phone": "+91 70415 75493; +91 90901 05656",
+  "email": "info@aasthaagroup.com",
   "office_address": null,
   "sources": [
    {
@@ -13422,6 +14507,86 @@
      "configurations",
      "price_text",
      "possession_date"
+    ]
+   },
+   {
+    "url": "https://aasthaagroup.com/projects/aasthaa-magnolia/",
+    "name": "Aasthaa Group (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "address"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/aasthaa-group/aasthaa-magnolia-157145",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://aasthaagroup.com/projects/aasthaa-skyrise/",
+    "name": "Aasthaa Group (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "rera_number",
+     "address"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/aasthaa-group/aasthaa-skyrise-159062",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://aasthaagroup.com/",
+    "name": "Aasthaa Group (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "website",
+     "phone",
+     "email"
     ]
    }
   ]
@@ -18491,7 +19656,9 @@
   "ingest_key": "dev:dev",
   "key": "dev",
   "name": "DEV DEVELOPERS",
-  "alt_names": [],
+  "alt_names": [
+   "Dev Group"
+  ],
   "website": null,
   "phone": null,
   "email": null,
@@ -18530,6 +19697,30 @@
      "configurations",
      "price_text",
      "possession_date"
+    ]
+   },
+   {
+    "url": "https://houssed.com/commercial/ahmedabad/dev-group/commercial-dev-atelier-163136",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
     ]
    }
   ]
@@ -19056,7 +20247,8 @@
   "key": "satvam",
   "name": "SATVAM INFRA",
   "alt_names": [
-   "Satvam Infra LLP"
+   "Satvam Infra LLP",
+   "Satvam Builders"
   ],
   "website": null,
   "phone": null,
@@ -19103,6 +20295,27 @@
     "name": "Square Yards",
     "type": "listing",
     "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   },
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/satvam-viburnum/247086/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
     "fields": [
      "name",
      "developer",
@@ -19501,7 +20714,9 @@
   "ingest_key": "dev:aditya",
   "key": "aditya",
   "name": "ADITYA INFRA",
-  "alt_names": [],
+  "alt_names": [
+   "Aditya Corporation"
+  ],
   "website": null,
   "phone": null,
   "email": null,
@@ -19540,6 +20755,30 @@
      "configurations",
      "price_text",
      "possession_date"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/aditya-corporation/aditya-heights-157160",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
     ]
    }
   ]
@@ -21784,7 +23023,9 @@
   "ingest_key": "dev:rashmi",
   "key": "rashmi",
   "name": "RASHMI DEVELOPERS",
-  "alt_names": [],
+  "alt_names": [
+   "Rashmi Group"
+  ],
   "website": null,
   "phone": null,
   "email": null,
@@ -21823,6 +23064,28 @@
      "configurations",
      "price_text",
      "possession_date"
+    ]
+   },
+   {
+    "url": "https://housiey.com/projects/rashmi-ambli",
+    "name": "Housiey",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "expected_completion",
+     "towers",
+     "floors",
+     "configurations",
+     "land_area_text",
+     "amenities",
+     "price"
     ]
    }
   ]
@@ -22523,14 +23786,14 @@
  {
   "ingest_key": "dev:triveni infrabuild",
   "key": "triveni infrabuild",
-  "name": "TRIVENI INFRABUILD PRIVATE LIMITED",
+  "name": "Triveni Infrabuild",
   "alt_names": [
-   "Triveni Infrabuild"
+   "TRIVENI INFRABUILD PRIVATE LIMITED"
   ],
-  "website": null,
-  "phone": null,
-  "email": null,
-  "office_address": null,
+  "website": "https://www.triveniinfrabuild.com/",
+  "phone": "+91 9825065648",
+  "email": "info@triveniinfrabuild.com",
+  "office_address": "1013 Aaron Spectra, Nr. Rajpath Club Parking, Rajpath Club Road, Off S G Highway, Ahmedabad 380054",
   "sources": [
    {
     "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/triveni-1seven/17837",
@@ -22589,6 +23852,18 @@
      "price_text",
      "lat",
      "lon"
+    ]
+   },
+   {
+    "url": "https://www.triveniinfrabuild.com/",
+    "name": "Triveni Infra Build Pvt. Ltd. (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "website",
+     "phone",
+     "email",
+     "office_address"
     ]
    }
   ]
@@ -23765,6 +25040,26 @@
      "price_text",
      "possession_date"
     ]
+   },
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/vernis-villa/719",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
    }
   ]
  },
@@ -24010,10 +25305,10 @@
   "alt_names": [
    "Rashmi Engicon Group"
   ],
-  "website": null,
-  "phone": null,
-  "email": null,
-  "office_address": null,
+  "website": "https://rashmiengicon.com/",
+  "phone": "+91-98794 11164",
+  "email": "info@rashmiengicon.com",
+  "office_address": "Rashmi Engicon Private Limited, 722, 723 Shilp Epitom, Rajpath Rangoli Road, Opp. Sun Orbit, Nr. Infostech, Ahmedabad 380054",
   "sources": [
    {
     "url": "https://housiey.com/projects/rashmi-riesen",
@@ -24043,20 +25338,19 @@
     "type": "listing",
     "retrieved": "2026-12-10",
     "fields": [
+     "alt_names"
+    ]
+   },
+   {
+    "url": "https://rashmiengicon.com/project/skyscape/",
+    "name": "Rashmi Engicon (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
      "name",
-     "developer",
-     "rera_number",
-     "address",
-     "locality",
-     "status",
-     "possession_date",
-     "expected_completion",
-     "towers",
-     "floors",
      "configurations",
-     "land_area_text",
-     "amenities",
-     "price"
+     "total_units",
+     "rera_number"
     ]
    },
    {
@@ -24082,6 +25376,81 @@
      "lat",
      "lon"
     ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/rashmi-engicon-group/rashmi-ombre-131088",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://rashmiengicon.com/project/rashmi-connect/",
+    "name": "Rashmi Engicon (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "category",
+     "address",
+     "total_units",
+     "notes"
+    ]
+   },
+   {
+    "url": "https://rashmiengicon.com/project/rashmi-prime/",
+    "name": "Rashmi Engicon (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "category",
+     "address",
+     "total_units",
+     "notes"
+    ]
+   },
+   {
+    "url": "https://rashmiengicon.com/project/rashmi-melliore/",
+    "name": "Rashmi Engicon (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "category",
+     "address",
+     "total_units",
+     "notes"
+    ]
+   },
+   {
+    "url": "https://rashmiengicon.com/",
+    "name": "Rashmi Engicon (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "website",
+     "phone",
+     "email",
+     "office_address"
+    ]
    }
   ]
  },
@@ -24089,12 +25458,25 @@
   "ingest_key": "dev:sheladia",
   "key": "sheladia",
   "name": "Sheladia Group",
-  "alt_names": [],
+  "alt_names": [
+   "SHELADIA CONSTRUCTION",
+   "SHELADIA REALTY LLP"
+  ],
   "website": null,
   "phone": null,
   "email": null,
   "office_address": null,
   "sources": [
+   {
+    "url": "https://sheladia.xyz/sheladia_trinary/index.html",
+    "name": "Sheladia (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "rera_number"
+    ]
+   },
    {
     "url": "https://housiey.com/projects/sheladia-trinary",
     "name": "Housiey",
@@ -24115,6 +25497,66 @@
      "land_area_text",
      "amenities",
      "price"
+    ]
+   },
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/sheladia-sarva/10038",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/sheladia-manor/17722",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/sheladia-artefino/249696/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
     ]
    }
   ]
@@ -24412,11 +25854,21 @@
   "key": "sheladia projects",
   "name": "Sheladia Projects",
   "alt_names": [],
-  "website": null,
-  "phone": null,
-  "email": null,
+  "website": "https://sheladia.xyz/",
+  "phone": "+91 99099 73232",
+  "email": "info@sheladia.xyz",
   "office_address": null,
   "sources": [
+   {
+    "url": "https://sheladia.xyz/sheladia_divine/index.html",
+    "name": "Sheladia (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "rera_number"
+    ]
+   },
    {
     "url": "https://www.squareyards.com/ahmedabad-residential-property/sheladia-divine/250245/project",
     "name": "Square Yards",
@@ -24436,6 +25888,16 @@
      "lat",
      "lon",
      "possession_date"
+    ]
+   },
+   {
+    "url": "https://sheladia.xyz/Treetop/index.html",
+    "name": "Sheladia (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "configurations"
     ]
    },
    {
@@ -24460,6 +25922,17 @@
      "price_text",
      "lat",
      "lon"
+    ]
+   },
+   {
+    "url": "https://sheladia.xyz/",
+    "name": "Sheladia (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "website",
+     "phone",
+     "email"
     ]
    }
   ]
@@ -24729,6 +26202,30 @@
      "lat",
      "lon"
     ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/happy-group/happy-skyside-9801",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
    }
   ]
  },
@@ -24771,11 +26268,24 @@
   "key": "rajyash",
   "name": "Rajyash Group",
   "alt_names": [],
-  "website": null,
-  "phone": null,
-  "email": null,
-  "office_address": null,
+  "website": "https://rajyashgroup.com/",
+  "phone": "+91 99 0990 7373 / 7272",
+  "email": "info@rajyashgroup.com",
+  "office_address": "Mauryansh Elanza, 305 - 405, Shyamal Cross Rd, nr. Parekh's Hospital, Shyamal, Ahmedabad, Gujarat 380015",
   "sources": [
+   {
+    "url": "http://regius.rajyashgroup.com/",
+    "name": "Rajyash Group (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "rera_number",
+     "configurations",
+     "lat",
+     "lon"
+    ]
+   },
    {
     "url": "https://housiey.com/projects/rajyash-regius",
     "name": "Housiey",
@@ -24796,6 +26306,59 @@
      "land_area_text",
      "amenities",
      "price"
+    ]
+   },
+   {
+    "url": "https://rajyashgroup.com/projects/",
+    "name": "Rajyash Group (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/rajyash-group/rajyash-royce-one-130529",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://rajyashgroup.com/",
+    "name": "Rajyash Group (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "website",
+     "phone",
+     "office_address"
+    ]
+   },
+   {
+    "url": "https://royceone.rajyashgroup.com/",
+    "name": "Rajyash Group (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "email"
     ]
    }
   ]
@@ -24860,7 +26423,9 @@
   "ingest_key": "dev:kavisha",
   "key": "kavisha",
   "name": "Kavisha Group",
-  "alt_names": [],
+  "alt_names": [
+   "Kavisha"
+  ],
   "website": null,
   "phone": null,
   "email": null,
@@ -24887,24 +26452,12 @@
      "amenities",
      "price"
     ]
-   }
-  ]
- },
- {
-  "ingest_key": "dev:ratna",
-  "key": "ratna",
-  "name": "Ratna Group",
-  "alt_names": [],
-  "website": null,
-  "phone": null,
-  "email": null,
-  "office_address": null,
-  "sources": [
+   },
    {
-    "url": "https://housiey.com/projects/turquoise-rosedale",
-    "name": "Housiey",
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/kavisha-the-portrait/246051/project",
+    "name": "Square Yards",
     "type": "listing",
-    "retrieved": "2026-12-10",
+    "retrieved": "2026-12-11",
     "fields": [
      "name",
      "developer",
@@ -24912,14 +26465,13 @@
      "address",
      "locality",
      "status",
-     "possession_date",
-     "expected_completion",
-     "towers",
-     "floors",
+     "total_units",
      "configurations",
+     "carpet_area_text",
      "land_area_text",
-     "amenities",
-     "price"
+     "lat",
+     "lon",
+     "possession_date"
     ]
    }
   ]
@@ -25011,6 +26563,78 @@
      "amenities",
      "price"
     ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/elenza-group/elenza-callista-13133",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/elenza-group/elenza-castle-157532",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/elenza-group/elenza-vibe-130684",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
    }
   ]
  },
@@ -25052,7 +26676,9 @@
   "ingest_key": "dev:green turban",
   "key": "green turban",
   "name": "Green Turban",
-  "alt_names": [],
+  "alt_names": [
+   "GREEN TURBAN BUILDERS"
+  ],
   "website": null,
   "phone": null,
   "email": null,
@@ -25077,6 +26703,26 @@
      "lat",
      "lon",
      "possession_date"
+    ]
+   },
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/green-legacy/27440",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
     ]
    }
   ]
@@ -25184,7 +26830,9 @@
   "ingest_key": "dev:murlidhar",
   "key": "murlidhar",
   "name": "MURLIDHAR INFRA",
-  "alt_names": [],
+  "alt_names": [
+   "Murlidhar Infracon"
+  ],
   "website": null,
   "phone": null,
   "email": null,
@@ -25208,6 +26856,30 @@
      "land_area_text",
      "category",
      "status"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/murlidhar-infracon/murlidhar-greens-9831",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
     ]
    }
   ]
@@ -25415,11 +27087,24 @@
   "key": "constera",
   "name": "Constera Realty",
   "alt_names": [],
-  "website": null,
-  "phone": null,
-  "email": null,
-  "office_address": null,
+  "website": "https://consterarealty.com/",
+  "phone": "079 4897 6016",
+  "email": "contact@consterarealty.com",
+  "office_address": "Constera Realty Private Limited, 6 Aryan Corporate Park, Nr Shilaj Railway Xing, Thaltej, Ahmedabad 380059",
   "sources": [
+   {
+    "url": "https://consterarealty.com/projects/anurita",
+    "name": "Constera Realty (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "rera_number",
+     "phone",
+     "email",
+     "category"
+    ]
+   },
    {
     "url": "https://www.squareyards.com/ahmedabad-residential-property/constera-anurita/251955/project",
     "name": "Square Yards",
@@ -25439,6 +27124,67 @@
      "lat",
      "lon",
      "possession_date"
+    ]
+   },
+   {
+    "url": "https://consterarealty.com/projects/anamika-highpoint",
+    "name": "Constera Realty (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "rera_number",
+     "email"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/constera-realty/constera-anamika-high-point-7338",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://consterarealty.com/projects/inceptum",
+    "name": "Constera Realty (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "category",
+     "rera_number",
+     "address",
+     "phone",
+     "email"
+    ]
+   },
+   {
+    "url": "https://consterarealty.com/",
+    "name": "Constera Realty (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "website",
+     "phone",
+     "email",
+     "office_address"
     ]
    }
   ]
@@ -25484,9 +27230,9 @@
   "key": "sharanya",
   "name": "Sharanya Group",
   "alt_names": [],
-  "website": null,
-  "phone": null,
-  "email": null,
+  "website": "https://sharanyagroup.com/",
+  "phone": "+91 63563 63232; +91 90995 00188",
+  "email": "info@sharanyagroup.in",
   "office_address": null,
   "sources": [
    {
@@ -25511,6 +27257,41 @@
      "price_text",
      "lat",
      "lon"
+    ]
+   },
+   {
+    "url": "https://houssed.com/commercial/ahmedabad/sharanya-group/commercial-sharanya-altura-155424",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://sharanyagroup.com/",
+    "name": "Sharanya Group (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "website",
+     "phone",
+     "email"
     ]
    }
   ]
@@ -25543,6 +27324,5808 @@
      "land_area_text",
      "lat",
      "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:aadishwar bizcon",
+  "key": "aadishwar bizcon",
+  "name": "Aadishwar Bizcon LLP",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/aadishwar-bizcon-llp/skyvue-126-151132",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:aaron",
+  "key": "aaron",
+  "name": "Aaron Infrastructures",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/aaron-infrastructures/aaron-elinor-51-157137",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:aashka",
+  "key": "aashka",
+  "name": "Aashka Infrastructures",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/aashka-infrastructures/aashka-aatman-11360",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:aatman innovations",
+  "key": "aatman innovations",
+  "name": "Aatman Innovations",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/aatman-innovations/aatman-grandeur-157156",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:ak mithaiwala two",
+  "key": "ak mithaiwala two",
+  "name": "AK Mithaiwala Two Infra",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/ak-mithaiwala-two-infra/ak-blue-ocean-158694",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:ak shree",
+  "key": "ak shree",
+  "name": "AK Shree Infra",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/ak-shree-infra/ak-shree-saffron-156159",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:akshar buildcon",
+  "key": "akshar buildcon",
+  "name": "Akshar Buildcon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/akshar-buildcon/akshar-solo-sparsh-156175",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:al fazal",
+  "key": "al fazal",
+  "name": "AL Fazal Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/al-fazal-developers/al-paradise-exotica-7465",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:al hamd",
+  "key": "al hamd",
+  "name": "Al-Hamd Developer",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/al-hamd-developer/al-hamd-49-152745",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:amg",
+  "key": "amg",
+  "name": "AMG Builder",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/amg-builder/amg-hadiya-pearl-10954",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:anamaya infrabuild",
+  "key": "anamaya infrabuild",
+  "name": "Anamaya Infrabuild",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/anamaya-infrabuild/anamaya-10135",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:anand avyam projects",
+  "key": "anand avyam projects",
+  "name": "Anand Avyam Projects LLP",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/anand-avyam-projects-llp/anand-avyam-13266",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:arbuda",
+  "key": "arbuda",
+  "name": "Arbuda Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/arbuda-developers/arbuda-arbre-156188",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:arcus lifespaces",
+  "key": "arcus lifespaces",
+  "name": "Arcus Lifespaces",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/arcus-lifespaces/arcus-samay-lakeview-137800",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:armonia",
+  "key": "armonia",
+  "name": "Armonia Homes",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/armonia-homes/armonia-sky-156190",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:ashapura infratech",
+  "key": "ashapura infratech",
+  "name": "Ashapura Infratech",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/ashapura-infratech/ashapura-samanvay-evoq-156632",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/ashapura-infratech/ashapura-overa-157742",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:ashima",
+  "key": "ashima",
+  "name": "Ashima Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/ashima-group/ashima-the-sovereign-6265",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:avis",
+  "key": "avis",
+  "name": "Avis Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/avis-developers/avis-western-greens-7340",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:ayman",
+  "key": "ayman",
+  "name": "Ayman Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/ayman-developers/ayman-heights-7424",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:balaji associates",
+  "key": "balaji associates",
+  "name": "Balaji Associates",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/balaji-associates/balaji-nityam-luxuria-150282",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:binori",
+  "key": "binori",
+  "name": "Binori Group",
+  "alt_names": [],
+  "website": "https://www.binori.in/",
+  "phone": "+91 99789 21070",
+  "email": "Binoriinquery@Binori.in",
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.binori.in/binori-aristella.html",
+    "name": "Binori (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "rera_number",
+     "address",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/binori-group/binori-aristella-13286",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.binori.in/",
+    "name": "Binori (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "website",
+     "phone",
+     "email"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:blue realestate",
+  "key": "blue realestate",
+  "name": "Blue Realestate",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/blue-realestate/blue-tanaaz-157516",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:brothers",
+  "key": "brothers",
+  "name": "Brothers Group LLP",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/brothers-group-llp/brothers-b-eminent-162742",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:captown",
+  "key": "captown",
+  "name": "Captown Infracon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/captown-infracon/captown-enver-156209",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:classic build projects",
+  "key": "classic build projects",
+  "name": "Classic Build Projects",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/classic-build-projects/classic-highland-136912",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:emberlynn buildcon",
+  "key": "emberlynn buildcon",
+  "name": "Emberlynn Buildcon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/emberlynn-buildcon/the-emberlynn-2-158863",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:empire",
+  "key": "empire",
+  "name": "Empire Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/empire-group/empire-skypark-7380",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:excel life",
+  "key": "excel life",
+  "name": "Excel Life",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/excel-life/excel-vivekanand-arise-10063",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:happy prarambh",
+  "key": "happy prarambh",
+  "name": "Happy Prarambh Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/happy-prarambh-developers/happy-sky-97-156320",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:jp iscon",
+  "key": "jp iscon",
+  "name": "JP Iscon Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/jp-iscon-group/jp-iscon-vogue-7462",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:kalav",
+  "key": "kalav",
+  "name": "Kalav Group",
+  "alt_names": [],
+  "website": "https://www.kalavgroup.com/",
+  "phone": "+91 90815 67895",
+  "email": "kalavdevelopers077@gmail.com",
+  "office_address": "Opp. Kunj Nest, Ghuma, Ahmedabad-380058",
+  "sources": [
+   {
+    "url": "https://www.kalavgroup.com/kalav-twins.php",
+    "name": "Kalav Group (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "configurations",
+     "address",
+     "phone"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/kalav-group/kalav-twins-151068",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.kalavgroup.com/",
+    "name": "Kalav Group (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "website",
+     "phone",
+     "email",
+     "office_address"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:kamnath",
+  "key": "kamnath",
+  "name": "Kamnath Infrastructure",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/kamnath-infrastructure/kamnath-maruti-360-9181",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:madhav",
+  "key": "madhav",
+  "name": "Madhav Group",
+  "alt_names": [],
+  "website": "https://www.madhavgroupindia.com/",
+  "phone": "+91 7433800800",
+  "email": "info@madhavgroupindia.com",
+  "office_address": "Sindhubhavan Road, PRL Colony, Bodakdev, Ahmedabad",
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/madhav-group/madhav-oeuvre-9214",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.madhavgroupindia.com/projects/oeuvre-iconic",
+    "name": "Madhav Associate (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "rera_number",
+     "configurations",
+     "towers",
+     "floors",
+     "total_units",
+     "carpet_area_text",
+     "land_area_text",
+     "possession_date",
+     "status"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/madhav-group/madhav-oeuvre-iconic-131494",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.madhavgroupindia.com/projects/oeuvre-3",
+    "name": "Madhav Associate (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "rera_number",
+     "configurations",
+     "towers",
+     "floors",
+     "total_units",
+     "status"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/madhav-group/madhav-oeuvre-3-6233",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.madhavgroupindia.com/projects/oeuvre-iconic-2",
+    "name": "Madhav Associate (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "rera_number",
+     "locality",
+     "configurations",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.madhavgroupindia.com/",
+    "name": "Madhav Associate (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "website",
+     "phone",
+     "email"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:myco",
+  "key": "myco",
+  "name": "Myco Infra",
+  "alt_names": [],
+  "website": "https://www.mycoinfra.com/",
+  "phone": null,
+  "email": "mycoinfra@gmail.com",
+  "office_address": "100ft, Lokhandwala Rd, next to Akibah Heights, Arshad Park, TP 85, Sarkhej-Okaf, Ahmedabad, Gujarat 380055",
+  "sources": [
+   {
+    "url": "https://www.mycoinfra.com/akira-45.html",
+    "name": "Myco Infra (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/myco-infra/myco-akira-45-163137",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.mycoinfra.com/akira-60.html",
+    "name": "Myco Infra (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/myco-infra/myco-akira-60-159717",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.mycoinfra.com/akira-44.html",
+    "name": "Myco Infra (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "rera_number",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.mycoinfra.com/",
+    "name": "Myco Infra (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "website",
+     "email",
+     "office_address"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:nb",
+  "key": "nb",
+  "name": "NB Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/nb-group/nb-palm-152905",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:palak",
+  "key": "palak",
+  "name": "Palak Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/palak-developers/palak-the-bellagio-8185",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:pratham",
+  "key": "pratham",
+  "name": "Pratham Realty",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/pratham-realty/pratham-benison-156479",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:prayasam",
+  "key": "prayasam",
+  "name": "Prayasam Infra",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/prayasam-infra/prayasam-green-150011",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:r sheladia",
+  "key": "r sheladia",
+  "name": "R Sheladia Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/r-sheladia-developers/r-sheladia-parisar-80-9590",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:resset",
+  "key": "resset",
+  "name": "Resset",
+  "alt_names": [
+   "Resset Group"
+  ],
+  "website": "https://www.resset.in/",
+  "phone": null,
+  "email": "hello@resset.in",
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.resset.in/good-earth",
+    "name": "Resset (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "website",
+     "rera_number",
+     "lat",
+     "lon",
+     "configurations",
+     "towers",
+     "price_text"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/resset-group/resset-good-earth-103471",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.resset.in/evara",
+    "name": "Resset (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "rera_number",
+     "configurations",
+     "price_text",
+     "possession_date",
+     "lat",
+     "lon",
+     "website"
+    ]
+   },
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/evara/26835",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.tribuneindia.com/news/business/resset-launches-rera-approved-project-evara-an-uber-luxury-residential-landmark-in-south-bopal",
+    "name": "The Tribune (ANI/PNN press release)",
+    "type": "news",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "website",
+     "configurations"
+    ]
+   },
+   {
+    "url": "https://www.resset.in/samruddhi",
+    "name": "Resset (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "status",
+     "possession_date",
+     "configurations",
+     "carpet_area_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.resset.in/",
+    "name": "Resset (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "total_units",
+     "category"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:riona",
+  "key": "riona",
+  "name": "Riona Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/riona-developers/riona-binori-belmont-13296",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:rj parikh",
+  "key": "rj parikh",
+  "name": "RJ Parikh Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/rj-parikh-developers/rj-madhuban-kadamb-158425",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:sahajanand spacecon",
+  "key": "sahajanand spacecon",
+  "name": "Sahajanand Spacecon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/sahajanand-spacecon/sahajanand-skyros-10084",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:sahastra",
+  "key": "sahastra",
+  "name": "Sahastra Group",
+  "alt_names": [],
+  "website": "https://www.sahastragroup.in/",
+  "phone": "+91 7285083239; +91 95103 12447",
+  "email": "admin@sahastragroup.in",
+  "office_address": "Sahastra Group, Splendora 2, Behind Swaminarayan Temple, Bopal, Gujarat 380058",
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/sahastra-group/sahastra-splendora-2-163810",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.housiey.com/projects/splendora-1",
+    "name": "Housiey",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "expected_completion",
+     "towers",
+     "floors",
+     "configurations",
+     "land_area_text",
+     "amenities",
+     "price"
+    ]
+   },
+   {
+    "url": "https://www.sahastragroup.in/",
+    "name": "Sahastra Group (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "website",
+     "phone",
+     "email",
+     "office_address"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:sanghavi",
+  "key": "sanghavi",
+  "name": "Sanghavi Realty",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/sanghavi-realty/sanghavi-manor-ananda-10538",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:saraswati",
+  "key": "saraswati",
+  "name": "Saraswati Procon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/saraswati-procon/saraswati-aaditya-two-123280",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:satsang krupa buildcon",
+  "key": "satsang krupa buildcon",
+  "name": "Satsang Krupa Buildcon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/satsang-krupa-buildcon/satsang-skyline-158457",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:satyamev",
+  "key": "satyamev",
+  "name": "Satyamev Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/satyamev-developers/satyamev-luxor-8208",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:seventh",
+  "key": "seventh",
+  "name": "Seventh Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/seventh-group/seventh-stark-torre-9233",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shaligram",
+  "key": "shaligram",
+  "name": "Shaligram Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/shaligram-group/shaligram-prestige-154846",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/shaligram-group/shaligram-sky-13303",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shannon projects",
+  "key": "shannon projects",
+  "name": "Shannon Projects LLP",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/shannon-projects-llp/shannon-sierra-10248",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shiv buildcon",
+  "key": "shiv buildcon",
+  "name": "Shiv Buildcon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/shiv-buildcon/shiv-shivmani-lake-view-157996",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shivanka projects",
+  "key": "shivanka projects",
+  "name": "Shivanka Projects",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/shivanka-projects/shivanka-anuvrat-157902",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shree ram",
+  "key": "shree ram",
+  "name": "Shree Ram Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.kalavgroup.com/kalav-skyline.php",
+    "name": "Kalav Group (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "configurations",
+     "address",
+     "phone"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/shree-ram-developers/shree-kalav-skyline-13360",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:siddhipriya",
+  "key": "siddhipriya",
+  "name": "Siddhipriya Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/siddhipriya-group/siddhipriya-gracia-122368",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:smj",
+  "key": "smj",
+  "name": "SMJ Corporation",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/smj-corporation/smj-muktajeevan-ecstasy-101434",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:tapovan",
+  "key": "tapovan",
+  "name": "Tapovan Realty",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/tapovan-realty/tapovan-amour-158043",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:trinay building brilliance",
+  "key": "trinay building brilliance",
+  "name": "Trinay Building Brilliance",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/trinay-building-brilliance/trinay-anagh-151136",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:vatsal buildspace",
+  "key": "vatsal buildspace",
+  "name": "Vatsal Buildspace",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/vatsal-buildspace/vatsal-northview-158048",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:zaveri",
+  "key": "zaveri",
+  "name": "Zaveri Realty",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/zaveri-realty/zaveri-palash-homes-149977",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:sheladia buildspace",
+  "key": "sheladia buildspace",
+  "name": "SHELADIA BUILDSPACE LLP",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://sheladia.xyz/sheladia_luxuria/index.html",
+    "name": "Sheladia (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "rera_number"
+    ]
+   },
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/sheladia-luxuria/12966",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:tra realasset",
+  "key": "tra realasset",
+  "name": "TRA REALASSET INDIA LLP",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/aalay/22551",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:zeel organisers",
+  "key": "zeel organisers",
+  "name": "ZEEL ORGANISERS LLP",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/sheladia-eris/12140",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:gamara buildcon",
+  "key": "gamara buildcon",
+  "name": "GAMARA BUILDCON PRIVATE LIMITED",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/gamara-hills/16986",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:airan",
+  "key": "airan",
+  "name": "AIRAN DEVELOPER",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/airan-shela-24/13250",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:ivan smartspaces",
+  "key": "ivan smartspaces",
+  "name": "IVAN SMARTSPACES LLP",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/ivan-elara/29046",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:municipal",
+  "key": "municipal",
+  "name": "AHMEDABAD MUNICIPAL CORPORATION",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/multilevel-parking-and-commercial-complex-at-sindhu-bhavan/19109",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
+   },
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/multilevel-parking-and-commercial-complex-at-prahladnagar/22030",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:aaravi",
+  "key": "aaravi",
+  "name": "Aaravi Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/commercial/ahmedabad/aaravi-developers/aaravi-arete-159594",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:madhav highstreet",
+  "key": "madhav highstreet",
+  "name": "MADHAV HIGHSTREET LLP",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/madhav-highstreet/29461",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:ratnabhumi",
+  "key": "ratnabhumi",
+  "name": "RATNABHUMI DEVELOPERS LIMITED",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/turquoise-dreamz/13391",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shreenathji",
+  "key": "shreenathji",
+  "name": "Shreenathji Infra Space",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/commercial/ahmedabad/shreenathji-infra-space/shreenathji-times-square-grand-142590",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:emberlynn",
+  "key": "emberlynn",
+  "name": "Emberlynn Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://housiey.com/projects/the-emberlynn",
+    "name": "Housiey",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "expected_completion",
+     "towers",
+     "floors",
+     "configurations",
+     "land_area_text",
+     "amenities",
+     "price"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:devshrushti",
+  "key": "devshrushti",
+  "name": "Devshrushti Builders LLP",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/devshrushti-sanctum/249814/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:aaryan",
+  "key": "aaryan",
+  "name": "Aaryan Group",
+  "alt_names": [
+   "Aaryan Builders"
+  ],
+  "website": "https://aaryangroup.com/",
+  "phone": "+91-80100-32031",
+  "email": "corporate@aaryangroup.com",
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/aaryan-embassy/246304/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/aaryan-group/aaryan-the-one-139721",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://aaryangroup.com/",
+    "name": "Aaryan Group (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "website",
+     "phone",
+     "email"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:times square arcade",
+  "key": "times square arcade",
+  "name": "Times Square Arcade Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://housiey.com/projects/times-40",
+    "name": "Housiey",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "expected_completion",
+     "towers",
+     "floors",
+     "configurations",
+     "land_area_text",
+     "amenities",
+     "price"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shree ami",
+  "key": "shree ami",
+  "name": "Shree AMI Infrastructure",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/shri-rewa/249658/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shreeji infraspace",
+  "key": "shreeji infraspace",
+  "name": "Shreeji Infraspace Realty",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/shreeji-infraspace-realty/shreeji-sharv-shubh-156730",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:ravi",
+  "key": "ravi",
+  "name": "Ravi Infracon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/ravi-infracon/ravi-pragatya-siddhi-158444",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:aashray",
+  "key": "aashray",
+  "name": "Aashray Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/aashray-group/aashray-anantam-146095",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:aaryan projects",
+  "key": "aaryan projects",
+  "name": "Aaryan Projects",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/aaryan-projects/aaryan-amara-157141",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:rk project",
+  "key": "rk project",
+  "name": "RK Project",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/rk-project/rk-rewa-pearl-158342",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:saar projects",
+  "key": "saar projects",
+  "name": "Saar Projects",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/saar-projects/saar-saayam-146028",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shatranj",
+  "key": "shatranj",
+  "name": "Shatranj Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/shatranj-group/shatranj-brookstone-146122",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shree hari buildcon",
+  "key": "shree hari buildcon",
+  "name": "Shree Hari Buildcon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/shree-hari-buildcon/shree-hari-sunsetu-sky-156949",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:status buildcon",
+  "key": "status buildcon",
+  "name": "Status Buildcon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/status-buildcon/status-altezza-157987",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:param",
+  "key": "param",
+  "name": "Param Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/param-group/param-nest-151062",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:divine",
+  "key": "divine",
+  "name": "Divine Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/divine-group/divine-skyline-155420",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:gajraj",
+  "key": "gajraj",
+  "name": "Gajraj Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/gajraj-developers/gajraj-sanidhya-parv-10794",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:kv",
+  "key": "kv",
+  "name": "KV Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/kv-developers/kv-avani-amrut-10471",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:laxminarayan buildcon",
+  "key": "laxminarayan buildcon",
+  "name": "Laxminarayan Buildcon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/laxminarayan-buildcon/laxminarayan-rhythm-gladeview-157709",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:mahadev",
+  "key": "mahadev",
+  "name": "Mahadev Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/mahadev-group/shiv-mahadev-glory-155416",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:map",
+  "key": "map",
+  "name": "Map Realty",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/map-realty/map-celebration-13336",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:resset 360 projects",
+  "key": "resset 360 projects",
+  "name": "Resset 360 Projects",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.resset.in/thepark",
+    "name": "Resset (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "website",
+     "rera_number",
+     "lat",
+     "lon",
+     "configurations",
+     "towers",
+     "total_units",
+     "price_text"
+    ]
+   },
+   {
+    "url": "https://houssed.com/ahmedabad/resset-360-projects/resset-the-park-157049",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:sagal",
+  "key": "sagal",
+  "name": "Sagal Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/sagal-group/sagal-senor-150246",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:sanvicasa",
+  "key": "sanvicasa",
+  "name": "Sanvicasa",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/sanvicasa/sanvicasa-saharsh-154852",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:savera shristi",
+  "key": "savera shristi",
+  "name": "Savera Shristi",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/savera-shristi/savera-shristi-157887",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:siddhi",
+  "key": "siddhi",
+  "name": "Siddhi Developer",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/siddhi-developer/siddhi-arohi-avinya-7386",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:skymac",
+  "key": "skymac",
+  "name": "Skymac Infra",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/skymac-infra/skymac-soryn-ora-156775",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:swastik",
+  "key": "swastik",
+  "name": "Swastik Developers",
+  "alt_names": [
+   "Swastik Developers Ahmedabad"
+  ],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/ahmedabad/swastik-developers/swastik-clairmont-153423",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   },
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/swastik-satsang-heights/249830/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:9 yards",
+  "key": "9 yards",
+  "name": "9 Yards",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/9-yards-central/249126/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:saffron creation",
+  "key": "saffron creation",
+  "name": "Saffron Creation",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/west-urbana/5755/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:regalia",
+  "key": "regalia",
+  "name": "Regalia Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://houssed.com/commercial/ahmedabad/regalia-group/commercial-regalia-inara-156495",
+    "name": "Houssed",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "possession_date",
+     "towers",
+     "floors",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "price_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:aaryabhumi",
+  "key": "aaryabhumi",
+  "name": "AARYABHUMI DEVELOPERS LLP",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/aaryabhumi/8299",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:magnolia",
+  "key": "magnolia",
+  "name": "MAGNOLIA INFRA",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.aurumproptech.in/pulse/rera/gujarat/ahmedabad/magnolia-residency/491",
+    "name": "PropTech Pulse (Aurum) RERA data mirror",
+    "type": "directory",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "pin_code",
+     "registration_date",
+     "expected_completion",
+     "total_units",
+     "towers",
+     "land_area_text",
+     "category",
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:sukirti",
+  "key": "sukirti",
+  "name": "Sukirti Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/sukirti-54/233203/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:sarvada buildcon",
+  "key": "sarvada buildcon",
+  "name": "Sarvada Buildcon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/sarvada-solo-bliss/246750/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:rhythm",
+  "key": "rhythm",
+  "name": "Rhythm Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/rhythm-aura/247144/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:united brothers creation",
+  "key": "united brothers creation",
+  "name": "United Brothers Creation Infra",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/united-b-ethics/250249/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:ralsi",
+  "key": "ralsi",
+  "name": "Ralsi Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/ralsi-130/246264/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   },
+   {
+    "url": "https://www.kalavgroup.com/kalav140.php",
+    "name": "Kalav Group (developer)",
+    "type": "developer",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "address",
+     "configurations",
+     "phone"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shilaj infrabuild",
+  "key": "shilaj infrabuild",
+  "name": "Shilaj Infrabuild LLP",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/shilaj-vaikunth/247032/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:elevate",
+  "key": "elevate",
+  "name": "ELevate Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/elevate-the-empyrean/250284/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:nyalkaran",
+  "key": "nyalkaran",
+  "name": "Nyalkaran Infra",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/nyalkaran-north-view-symphony/249744/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:everest buildcon",
+  "key": "everest buildcon",
+  "name": "Everest Buildcon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/everest-aastha-grandeur/250167/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:sn",
+  "key": "sn",
+  "name": "SN Infrastructure",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/sn-nandan-residency/250160/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:weathercraft landmark",
+  "key": "weathercraft landmark",
+  "name": "Weathercraft Landmark Ltd",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/weathercraft-the-whitecraft/250118/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:padmavati",
+  "key": "padmavati",
+  "name": "Padmavati Infracon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/padmavati-99/250384/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:nilesh n patel others",
+  "key": "nilesh n patel others",
+  "name": "Nilesh N Patel And Others",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/siddhi-222/244910/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:saiyamm",
+  "key": "saiyamm",
+  "name": "Saiyamm Realty",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/saiyamm-apricus/246163/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:visat",
+  "key": "visat",
+  "name": "Visat Infra",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/visat-aradhana-7-storey/248050/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:dream buildcon",
+  "key": "dream buildcon",
+  "name": "Dream Buildcon Ahmedabad",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/dream-i-home/247023/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:vasupujya",
+  "key": "vasupujya",
+  "name": "Vasupujya Infra",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/vasupujya-vishranti-apartment/249897/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:vishnudhara paradise",
+  "key": "vishnudhara paradise",
+  "name": "Vishnudhara Paradise LLP",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/shree-vishnudhara-essence/250231/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:sahaj",
+  "key": "sahaj",
+  "name": "Sahaj Infrastructure",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/sahaj-one/249684/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:vinayak",
+  "key": "vinayak",
+  "name": "Vinayak Infracon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/vinayak-elysium/248038/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:unity",
+  "key": "unity",
+  "name": "Unity Infra Space",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/unity-vrundavan-14/249588/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shivanta",
+  "key": "shivanta",
+  "name": "Shivanta Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/shivanta-shagun-infinity/248315/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:swam",
+  "key": "swam",
+  "name": "Swam Corporation",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/swam-symphony/248538/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:sparkle buildcon",
+  "key": "sparkle buildcon",
+  "name": "Sparkle Buildcon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/the-sparkle/307519/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:dream",
+  "key": "dream",
+  "name": "Dream Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/dream-vianna/247564/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:b devasya design buildcon",
+  "key": "b devasya design buildcon",
+  "name": "B Devasya Design And Buildcon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/b-devasya-rudra-elegance/249947/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shree satyanarayan prabhu chsl",
+  "key": "shree satyanarayan prabhu chsl",
+  "name": "Shree Satyanarayan Prabhu CHSL",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/shree-kameshwar-elite-140/233088/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:hnd projects",
+  "key": "hnd projects",
+  "name": "HND Projects Pvt Ltd",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/hnd-kushal-apartment/249593/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:keshav narayan",
+  "key": "keshav narayan",
+  "name": "Keshav Narayan Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/keshav-gauravi-apartment/249813/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:r ratilal brothers",
+  "key": "r ratilal brothers",
+  "name": "R Ratilal And Brothers Builder",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/r-paramhans-apartment/250150/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:millenium",
+  "key": "millenium",
+  "name": "Millenium Realty",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/millenium-bagh-e-kausar-residency/244841/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:br buildcon",
+  "key": "br buildcon",
+  "name": "BR Buildcon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/br-shree-ranga-residency/247732/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:seebaat",
+  "key": "seebaat",
+  "name": "Seebaat Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/seebaat-the-eight-bunglows/250253/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:best",
+  "key": "best",
+  "name": "Best Realty",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/best-qalb/249787/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:raabee",
+  "key": "raabee",
+  "name": "Raabee Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/raabee-sakina-orchid/249905/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:fyb",
+  "key": "fyb",
+  "name": "FYB Corporation",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/fyb-baag-e-rehmat/250385/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:hadi",
+  "key": "hadi",
+  "name": "Hadi Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/hadi-al-hamd/250237/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:kausar",
+  "key": "kausar",
+  "name": "Kausar Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/kausar-al-hamd-42/249058/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:kp",
+  "key": "kp",
+  "name": "KP Infra Ahmedabad",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/kp-aura-nine/250256/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:lotus",
+  "key": "lotus",
+  "name": "Lotus Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/lotus-24-karat/250065/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shrinivas organisors",
+  "key": "shrinivas organisors",
+  "name": "Shrinivas Organisors Pvt Ltd",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/shrinivas-supercity-l3/249132/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:prayasam land",
+  "key": "prayasam land",
+  "name": "Prayasam Land Developers",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/prayasam-residency/249071/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:vrundavan buildcon",
+  "key": "vrundavan buildcon",
+  "name": "Vrundavan Buildcon",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/vrundavan-10/250192/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shakti",
+  "key": "shakti",
+  "name": "Shakti Developers Ahmedabad",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/shakti-aalay/250345/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:shree krishna reality",
+  "key": "shree krishna reality",
+  "name": "Shree Krishna Reality Ahmedabad",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/shree-sun-premium/247024/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:sindur cn",
+  "key": "sindur cn",
+  "name": "Sindur CN Group",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/cn-sindur-saamarthya/307702/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:ayaan abode",
+  "key": "ayaan abode",
+  "name": "Ayaan Abode LLP",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/ayaan-essence-171/247703/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:ark",
+  "key": "ark",
+  "name": "ARK Infra",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/ark-solitaire-arise/248757/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "dev:good value",
+  "key": "good value",
+  "name": "Good Value Properties India LLP",
+  "alt_names": [],
+  "website": null,
+  "phone": null,
+  "email": null,
+  "office_address": null,
+  "sources": [
+   {
+    "url": "https://www.squareyards.com/ahmedabad-residential-property/good-westlands/247837/project",
+    "name": "Square Yards",
+    "type": "listing",
+    "retrieved": "2026-12-11",
+    "fields": [
+     "name",
+     "developer",
+     "rera_number",
+     "address",
+     "locality",
+     "status",
+     "total_units",
+     "configurations",
+     "carpet_area_text",
+     "land_area_text",
+     "lat",
+     "lon",
+     "possession_date"
     ]
    }
   ]

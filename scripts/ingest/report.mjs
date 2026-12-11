@@ -42,7 +42,7 @@ Genuine data only. Synthetic demo records are archived and excluded from public 
 | Infrastructure with dated status | ${o.infra_status} | — | GMRC metro stations etc. |
 | Localities | ${o.localities} | 100+ | |
 
-**Why targets were not reached:** the research run was cut short by the account's usage limit (resumable), Gujarat RERA's portal is unreachable from automation and its search requires login/CAPTCHA, AMC GIS is unreachable, listing portals restrict bulk collection, and many developer sites expose only current marketing projects.
+**Why targets were not reached:** Gujarat RERA (17,000+ registrations statewide) is the only complete source, and its portal refuses connections from this cloud environment (likely geo/cloud filtering; no bulk export or API exists) — an official extract/RTI or lookups from an Indian network would close most of the project gap. Four research workstreams finished (developer group A, western suburbs, market reports, infrastructure); developer group B, north/east/central, commercial and land stopped early at the account usage limit and can be resumed. Listing portals restrict bulk collection, so they are used only for individual lookups. Land target: official auctions publish few plots per year and listing portals cannot be bulk-collected.
 
 ## Projects by category
 ${tbl(cats, ['Category', 'Projects'])}
