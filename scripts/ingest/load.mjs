@@ -15,7 +15,7 @@ const read = (f) => JSON.parse(fs.readFileSync(`${N}/${f}`, 'utf8'));
 const projects = read('projects.geo.json'), developers = read('developers.json'), land = read('land.geo.json'), market = read('market.json'), infra = read('infra.json');
 const newLocs = fs.existsSync(`${N}/localities.new.json`) ? read('localities.new.json') : [];
 const integrations = fs.existsSync('data/real/integrations.json') ? JSON.parse(fs.readFileSync('data/real/integrations.json', 'utf8')) : [];
-const datasetHash = crypto.createHash('sha1').update(need.map((f) => fs.readFileSync(`${N}/${f}`)).join('')).update(JSON.stringify(integrations)).digest('hex');
+const datasetHash = crypto.createHash('sha1').update(need.map((f) => fs.readFileSync(`${N}/${f}`)).join('')).update(JSON.stringify(newLocs)).update(JSON.stringify(integrations)).digest('hex');
 
 const ownerUrl = process.env.DATABASE_URL_OWNER || process.env.DATABASE_URL;
 const db = new pg.Client({ connectionString: ownerUrl, ssl: /sslmode=require|render\.com|neon\.tech|supabase/.test(ownerUrl ?? '') ? { rejectUnauthorized: false } : undefined });
@@ -80,6 +80,7 @@ try {
   async function slugTaken(slug, key) { return (await q('SELECT 1 FROM developers WHERE slug=$1 AND coalesce(ingest_key,\'\') <> $2', [slug, key])).rowCount > 0; }
 
   // projects
+  await q('SELECT 1'); // (locality ids are resolved below after any additions)
   const locId = new Map((await q('SELECT slug, id FROM localities')).rows.map((r) => [r.slug, r.id]));
   for (const p of projects) {
     const geo = p.geo ?? { accuracy: 'unverified' };

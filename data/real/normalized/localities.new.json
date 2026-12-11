@@ -1,21 +1,129 @@
 [
  {
-  "name": "Shahibaug",
-  "slug": "shahibaug",
-  "lon": 72.5965538,
-  "lat": 23.0556364,
-  "osm": "node/3335579004",
-  "category": "place/suburb",
-  "existing": false
+  "name": "Bapunagar",
+  "slug": "bapunagar",
+  "lon": 72.6392784,
+  "lat": 23.0326239,
+  "osm": "node/13324639917",
+  "category": "highway/bus_stop",
+  "existing": true
  },
  {
-  "name": "Ashram Road",
-  "slug": "ashram-road",
-  "lon": 72.5682748,
-  "lat": 23.0182638,
-  "osm": "way/1258102000",
-  "category": "highway/primary",
-  "existing": false
+  "name": "Memnagar",
+  "slug": "memnagar",
+  "lon": 72.535169,
+  "lat": 23.0516973,
+  "osm": "node/3415661205",
+  "category": "place/suburb",
+  "existing": true
+ },
+ {
+  "name": "Iscon",
+  "slug": "iscon",
+  "lon": 72.4764319,
+  "lat": 23.0309719,
+  "osm": "way/991963705",
+  "category": "landuse/residential",
+  "existing": true
+ },
+ {
+  "name": "Changodar",
+  "slug": "changodar",
+  "lon": 72.4567127,
+  "lat": 22.9402206,
+  "osm": "node/4488285392",
+  "category": "amenity/place_of_worship",
+  "existing": true
+ },
+ {
+  "name": "Sarkhej",
+  "slug": "sarkhej",
+  "lon": 72.5007203,
+  "lat": 22.983483,
+  "osm": "node/1545721827",
+  "category": "place/town",
+  "existing": true
+ },
+ {
+  "name": "Ranip",
+  "slug": "ranip",
+  "lon": 72.5764197,
+  "lat": 23.0766234,
+  "osm": "node/4486401683",
+  "category": "place/suburb",
+  "existing": true
+ },
+ {
+  "name": "New Ranip",
+  "slug": "new-ranip",
+  "lon": 72.561323,
+  "lat": 23.092529,
+  "osm": "node/4487915096",
+  "category": "place/suburb",
+  "existing": true
+ },
+ {
+  "name": "Chandlodiya",
+  "slug": "chandlodiya",
+  "lon": 72.5440359,
+  "lat": 23.0751633,
+  "osm": "node/5725638703",
+  "category": "railway/station",
+  "existing": true
+ },
+ {
+  "name": "Ghatlodiya",
+  "slug": "ghatlodiya",
+  "lon": 72.549728,
+  "lat": 23.075569,
+  "osm": "node/4487915290",
+  "category": "place/suburb",
+  "existing": true
+ },
+ {
+  "name": "Isanpur",
+  "slug": "isanpur",
+  "lon": 72.6012948,
+  "lat": 22.9811295,
+  "osm": "node/4486828735",
+  "category": "place/suburb",
+  "existing": true
+ },
+ {
+  "name": "Bavla",
+  "slug": "bavla",
+  "lon": 72.3684741,
+  "lat": 22.8278859,
+  "osm": "node/245710005",
+  "category": "place/town",
+  "existing": true
+ },
+ {
+  "name": "Narol",
+  "slug": "narol",
+  "lon": 72.5977854,
+  "lat": 22.9483926,
+  "osm": "node/4488625363",
+  "category": "place/suburb",
+  "existing": true
+ },
+ {
+  "name": "Kathwada",
+  "slug": "kathwada",
+  "lon": 72.6830623,
+  "lat": 23.0329173,
+  "osm": "way/244328439",
+  "category": "landuse/industrial",
+  "existing": true
+ },
+ {
+  "name": "Mumatpura",
+  "slug": "mumatpura",
+  "lon": 72.495454,
+  "lat": 23.018494,
+  "osm": "node/4486247794",
+  "category": "place/suburb",
+  "existing": true
  },
  {
   "name": "Randesan",
@@ -24,7 +132,43 @@
   "lat": 23.1791128,
   "osm": "way/1317807977",
   "category": "building/train_station",
-  "existing": false
+  "existing": true
+ },
+ {
+  "name": "Bhat",
+  "slug": "bhat",
+  "lon": 72.6329349,
+  "lat": 23.1026771,
+  "osm": "node/4486353734",
+  "category": "place/suburb",
+  "existing": true
+ },
+ {
+  "name": "Sargasan",
+  "slug": "sargasan",
+  "lon": 72.6156802,
+  "lat": 23.1842801,
+  "osm": "way/339747755",
+  "category": "place/suburb",
+  "existing": true
+ },
+ {
+  "name": "Shahibaug",
+  "slug": "shahibaug",
+  "lon": 72.5965538,
+  "lat": 23.0556364,
+  "osm": "node/3335579004",
+  "category": "place/suburb",
+  "existing": true
+ },
+ {
+  "name": "Ashram Road",
+  "slug": "ashram-road",
+  "lon": 72.5682748,
+  "lat": 23.0182638,
+  "osm": "way/1258102000",
+  "category": "highway/primary",
+  "existing": true
  },
  {
   "name": "Ambawadi",
@@ -33,7 +177,7 @@
   "lat": 23.0226117,
   "osm": "node/4487963613",
   "category": "place/suburb",
-  "existing": false
+  "existing": true
  },
  {
   "name": "Vejalpur",
@@ -42,7 +186,7 @@
   "lat": 23.0069372,
   "osm": "node/4485345489",
   "category": "place/suburb",
-  "existing": false
+  "existing": true
  },
  {
   "name": "Usmanpura",
@@ -51,7 +195,7 @@
   "lat": 23.0494863,
   "osm": "node/4486254296",
   "category": "place/suburb",
-  "existing": false
+  "existing": true
  },
  {
   "name": "Ellisbridge",
@@ -60,7 +204,7 @@
   "lat": 23.0231657,
   "osm": "way/1408264482",
   "category": "club/social",
-  "existing": false
+  "existing": true
  },
  {
   "name": "Kudasan",
@@ -69,7 +213,7 @@
   "lat": 23.1704419,
   "osm": "node/9522559521",
   "category": "place/suburb",
-  "existing": false
+  "existing": true
  },
  {
   "name": "Vavol",
@@ -78,6 +222,6 @@
   "lat": 23.2276443,
   "osm": "way/141607162",
   "category": "natural/water",
-  "existing": false
+  "existing": true
  }
 ]
