@@ -2582,135 +2582,6 @@
   "notes": "EMD Rs 81,65,300. Registration/EMD 28/01/2025-15/02/2025 on e-auction.nprocure.com. Coordinates as printed in notice ('Search in Google map'). Outcome not found in this source."
  },
  {
-  "ingest_key": "land:0742396f3a34d8b5",
-  "title": "AUDA Commercial plot in Chandkheda TPS 22 FP 278, nr. Nirmal Signature, opp. Achal Residency Part-1",
-  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
-  "village": "Chandkheda",
-  "locality": "Chandkheda",
-  "tp_scheme": "22",
-  "final_plot_no": "278",
-  "original_plot_no": null,
-  "survey_no": null,
-  "block_no": null,
-  "area_sqm": 1778,
-  "area_original": "1778 sqm",
-  "land_use": "commercial",
-  "price_value": 95100,
-  "price_unit": "per_sqm",
-  "price_kind": "upset_price",
-  "status": "unknown",
-  "event_date": "2025-02-24",
-  "lat": 23.112774,
-  "lon": 72.587397,
-  "geo_method": "official_map",
-  "sources": [
-   {
-    "url": "https://auda.org.in/uploads/Tender/85.pdf",
-    "name": "AUDA e-auction notice (official PDF)",
-    "type": "regulator",
-    "retrieved": "2026-12-10",
-    "fields": [
-     "tp_scheme",
-     "final_plot_no",
-     "area_value",
-     "price_value",
-     "event_date",
-     "lat",
-     "lon",
-     "land_use",
-     "locality"
-    ]
-   }
-  ],
-  "notes": "EMD Rs 16,90,878. Registration/EMD 28/01/2025-15/02/2025 on e-auction.nprocure.com. Coordinates as printed in notice ('Search in Google map'). Outcome not found in this source."
- },
- {
-  "ingest_key": "land:6ca3bab4adcf178d",
-  "title": "AUDA Commercial plot in Chandkheda TPS 22 FP 292, beside Nilkanth Bunglows",
-  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
-  "village": "Chandkheda",
-  "locality": "Chandkheda",
-  "tp_scheme": "22",
-  "final_plot_no": "292",
-  "original_plot_no": null,
-  "survey_no": null,
-  "block_no": null,
-  "area_sqm": 1023,
-  "area_original": "1023 sqm",
-  "land_use": "commercial",
-  "price_value": 111300,
-  "price_unit": "per_sqm",
-  "price_kind": "upset_price",
-  "status": "unknown",
-  "event_date": "2025-02-24",
-  "lat": 23.111033,
-  "lon": 72.59331,
-  "geo_method": "official_map",
-  "sources": [
-   {
-    "url": "https://auda.org.in/uploads/Tender/85.pdf",
-    "name": "AUDA e-auction notice (official PDF)",
-    "type": "regulator",
-    "retrieved": "2026-12-10",
-    "fields": [
-     "tp_scheme",
-     "final_plot_no",
-     "area_value",
-     "price_value",
-     "event_date",
-     "lat",
-     "lon",
-     "land_use",
-     "locality"
-    ]
-   }
-  ],
-  "notes": "EMD Rs 11,38,599. Registration/EMD 28/01/2025-15/02/2025 on e-auction.nprocure.com. Coordinates as printed in notice ('Search in Google map'). Outcome not found in this source."
- },
- {
-  "ingest_key": "land:60bddbc7089910af",
-  "title": "AUDA Commercial plot in Chandkheda TPS 22 FP 296, beside Shitiratna Bunglows, New C.G. Road",
-  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
-  "village": "Chandkheda",
-  "locality": "Chandkheda",
-  "tp_scheme": "22",
-  "final_plot_no": "296",
-  "original_plot_no": null,
-  "survey_no": null,
-  "block_no": null,
-  "area_sqm": 3982,
-  "area_original": "3982 sqm",
-  "land_use": "commercial",
-  "price_value": 106000,
-  "price_unit": "per_sqm",
-  "price_kind": "upset_price",
-  "status": "unknown",
-  "event_date": "2025-02-24",
-  "lat": 23.10947,
-  "lon": 72.59572,
-  "geo_method": "official_map",
-  "sources": [
-   {
-    "url": "https://auda.org.in/uploads/Tender/85.pdf",
-    "name": "AUDA e-auction notice (official PDF)",
-    "type": "regulator",
-    "retrieved": "2026-12-10",
-    "fields": [
-     "tp_scheme",
-     "final_plot_no",
-     "area_value",
-     "price_value",
-     "event_date",
-     "lat",
-     "lon",
-     "land_use",
-     "locality"
-    ]
-   }
-  ],
-  "notes": "EMD Rs 42,20,920. Registration/EMD 28/01/2025-15/02/2025 on e-auction.nprocure.com. Coordinates as printed in notice ('Search in Google map'). Outcome not found in this source."
- },
- {
   "ingest_key": "land:492446392b70528e",
   "title": "AUDA Commercial plot in Vejalpur TPS 4 FP 202, opp. Satyam Complex, Jodhpur",
   "issuer": "Ahmedabad Urban Development Authority (AUDA)",
@@ -5778,7 +5649,7 @@
   "price_value": 10600,
   "price_unit": "per_sqm",
   "price_kind": "upset_price",
-  "status": "unknown",
+  "status": "sold",
   "event_date": "2025-12-22",
   "lat": 23.005972,
   "lon": 72.249889,
@@ -5873,9 +5744,19 @@
      "lon",
      "land_use"
     ]
+   },
+   {
+    "url": "https://www.lokmattimes.com/national/gujarat-sanand-gidc-completes-auction-for-premium-hotel-plot-developer-allotted-land/amp",
+    "name": "Lokmat Times (ANI)",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
    }
   ],
-  "notes": "Hotel purpose (3/4/5-star depending on notice); area tentative. Base price per sq m from GIDC Ahmedabad-II Region e-auction notice, Dec 2025. Coordinates as printed in GIDC Ahmedabad-II Region e-auction notice, Dec 2025 (DMS converted to decimal where printed as DMS). Other listings of same plot no.: GIDC Ahmedabad-II Region e-auction notice (Sanand-2 & Chharodi), May/Jun 2025: base 9,700 Rs/sq m, auction 2025-06-18 11:00; GIDC Sanand-II hotel plot e-auction, Oct 2024: base 9,700 Rs/sq m, auction 2024-10-28 11:00; GIDC Sanand-II hotel plot e-auction, Sep 2024: base 9,700 Rs/sq m, auction 2024-09-27 11:00; GIDC Sanand-II hotel plot e-auction, Aug 2024: base 9,700 Rs/sq m, auction 2024-08-27 11:00; GIDC Sanand-II commercial plot e-auction, Sep 2023: base 9,700 Rs/sq m, auction 2023-10-09 11:00. Outcome not published in these notices."
+  "notes": "Hotel purpose (3/4/5-star depending on notice); area tentative. Base price per sq m from GIDC Ahmedabad-II Region e-auction notice, Dec 2025. Coordinates as printed in GIDC Ahmedabad-II Region e-auction notice, Dec 2025 (DMS converted to decimal where printed as DMS). Other listings of same plot no.: GIDC Ahmedabad-II Region e-auction notice (Sanand-2 & Chharodi), May/Jun 2025: base 9,700 Rs/sq m, auction 2025-06-18 11:00; GIDC Sanand-II hotel plot e-auction, Oct 2024: base 9,700 Rs/sq m, auction 2024-10-28 11:00; GIDC Sanand-II hotel plot e-auction, Sep 2024: base 9,700 Rs/sq m, auction 2024-09-27 11:00; GIDC Sanand-II hotel plot e-auction, Aug 2024: base 9,700 Rs/sq m, auction 2024-08-27 11:00; GIDC Sanand-II commercial plot e-auction, Sep 2023: base 9,700 Rs/sq m, auction 2023-10-09 11:00. Lokmat Times/ANI (27 Feb 2026): e-auction for the 5-acre hotel plot in Sanand-2 concluded 22 Dec 2025 and the plot was allotted to the highest bidder (developer) with a 4-year moratorium to build a 3-5 star hotel; bid amount and bidder not stated."
  },
  {
   "ingest_key": "land:ccd9e15fbcc220d8",
@@ -8084,5 +7965,2568 @@
    }
   ],
   "notes": "Non-chemical. Base price (total, Rs) from GIDC Gandhinagar Region e-auction notice, Feb 2026. Coordinates as printed in GIDC Gandhinagar Region e-auction notice, Feb 2026 (DMS converted to decimal where printed as DMS). Outcome not published in these notices."
+ },
+ {
+  "ingest_key": "land:b8a063e280c2cd25",
+  "title": "AUDA commercial plot TPS 38 FP 260, Thaltej",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Thaltej",
+  "locality": "Thaltej",
+  "tp_scheme": "38",
+  "final_plot_no": "260",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 3650,
+  "area_original": "3650 sqm",
+  "land_use": "commercial",
+  "price_value": 256000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-10-21",
+  "lat": 23.062087,
+  "lon": 72.514341,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/10/28/auda-sells-3-ahmedabad-plots-for-%e2%82%b9871-crore-bids-exceed-base-prices-by-up-to-49/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.1 in Sep 2026 RFP; Beside Shiv Ganesh Bunglows-2. EMD Rs 93,44,000. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Not among the 3 plots reported sold in the Oct 21-23, 2026 auction (DeshGujarat 28 Oct 2026; only 3 of 16 found buyers)."
+ },
+ {
+  "ingest_key": "land:39eb3fe7dba878fe",
+  "title": "AUDA commercial plot TPS 38 FP 263, Thaltej",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Thaltej",
+  "locality": "Thaltej",
+  "tp_scheme": "38",
+  "final_plot_no": "263",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 2581,
+  "area_original": "2581 sqm",
+  "land_use": "commercial",
+  "price_value": 280000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "sold",
+  "event_date": "2026-10-21",
+  "lat": 23.060009,
+  "lon": 72.519723,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/10/28/auda-sells-3-ahmedabad-plots-for-%e2%82%b9871-crore-bids-exceed-base-prices-by-up-to-49/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   },
+   {
+    "url": "https://www.aurumproptech.in/pulse/media/ahmedabad-authority-sells-three-plots-for-rs-871-2-crore",
+    "name": "Aurum PropTech Pulse",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.2 in Sep 2026 RFP; Beside Intas Corporate Office, S.G. Highway. EMD Rs 72,26,800. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Result: acquired by Intas Pharma for approx Rs 105 crore, ~Rs 4.07 lakh/sq m (DeshGujarat 28 Oct 2026; Aurum PropTech: Rs 4 lakh/sq m). Subject to AUDA board approval."
+ },
+ {
+  "ingest_key": "land:aac0c860b0415d34",
+  "title": "AUDA commercial plot TPS 38 FP 287, Thaltej",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Thaltej",
+  "locality": "Thaltej",
+  "tp_scheme": "38",
+  "final_plot_no": "287",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 5788,
+  "area_original": "5788 sqm",
+  "land_use": "commercial",
+  "price_value": 260000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-10-21",
+  "lat": 23.047925,
+  "lon": 72.515582,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/10/28/auda-sells-3-ahmedabad-plots-for-%e2%82%b9871-crore-bids-exceed-base-prices-by-up-to-49/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.3 in Sep 2026 RFP; Near Acropolis Mall, behind Landmark Honda showroom, S.G. Highway. EMD Rs 1,50,48,800. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Not among the 3 plots reported sold in the Oct 21-23, 2026 auction (DeshGujarat 28 Oct 2026; only 3 of 16 found buyers)."
+ },
+ {
+  "ingest_key": "land:707837abaa197e2c",
+  "title": "AUDA commercial plot TPS 39 FP 51, Thaltej",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Thaltej",
+  "locality": "Thaltej",
+  "tp_scheme": "39",
+  "final_plot_no": "51",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 7780,
+  "area_original": "7780 sqm",
+  "land_use": "commercial",
+  "price_value": 260000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-10-21",
+  "lat": 23.055426,
+  "lon": 72.506019,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/10/28/auda-sells-3-ahmedabad-plots-for-%e2%82%b9871-crore-bids-exceed-base-prices-by-up-to-49/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.4 in Sep 2026 RFP; Opp. Palm Beach Bunglows, nr. Shangrila Bunglows-2, Zydus Hospital Road. EMD Rs 2,02,28,000. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Not among the 3 plots reported sold in the Oct 21-23, 2026 auction (DeshGujarat 28 Oct 2026; only 3 of 16 found buyers)."
+ },
+ {
+  "ingest_key": "land:ea133d6060f8fb5d",
+  "title": "AUDA commercial plot TPS 39 FP 54, Thaltej",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Thaltej",
+  "locality": "Thaltej",
+  "tp_scheme": "39",
+  "final_plot_no": "54",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 4782,
+  "area_original": "4782 sqm",
+  "land_use": "commercial",
+  "price_value": 255000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-10-21",
+  "lat": 23.055466,
+  "lon": 72.503342,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/10/28/auda-sells-3-ahmedabad-plots-for-%e2%82%b9871-crore-bids-exceed-base-prices-by-up-to-49/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.5 in Sep 2026 RFP; Nr. Sun Villa, Zydus Hospital Road. EMD Rs 1,21,94,100. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Not among the 3 plots reported sold in the Oct 21-23, 2026 auction (DeshGujarat 28 Oct 2026; only 3 of 16 found buyers)."
+ },
+ {
+  "ingest_key": "land:4e00d1c433bad1b2",
+  "title": "AUDA commercial plot TPS 39 FP 55, Thaltej",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Thaltej",
+  "locality": "Thaltej",
+  "tp_scheme": "39",
+  "final_plot_no": "55",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 3096,
+  "area_original": "3096 sqm",
+  "land_use": "commercial",
+  "price_value": 257000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-10-21",
+  "lat": 23.057178,
+  "lon": 72.502496,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/10/28/auda-sells-3-ahmedabad-plots-for-%e2%82%b9871-crore-bids-exceed-base-prices-by-up-to-49/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.6 in Sep 2026 RFP; Behind Shree Narayan Bungalows, beside Trishla Bungalows. EMD Rs 79,56,720. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Not among the 3 plots reported sold in the Oct 21-23, 2026 auction (DeshGujarat 28 Oct 2026; only 3 of 16 found buyers)."
+ },
+ {
+  "ingest_key": "land:367f4b3769856e39",
+  "title": "AUDA commercial plot TPS 22 FP 278, Chandkheda",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Chandkheda",
+  "locality": "Chandkheda",
+  "tp_scheme": "22",
+  "final_plot_no": "278",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 1778,
+  "area_original": "1778 sqm",
+  "land_use": "commercial",
+  "price_value": 169000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-10-21",
+  "lat": 23.112792,
+  "lon": 72.58742,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://auda.org.in/uploads/Tender/85.pdf",
+    "name": "AUDA e-auction notice, Jan 2025 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.7 in Sep 2026 RFP; Opp. Achal Residency-1. EMD Rs 30,04,820. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Previously offered in AUDA Feb 2025 e-auction (auction 24/02/2025) at upset Rs 95,100/sq m. Feb 2025 address: nr. Nirmal Signature, opp. Achal Residency Part-1."
+ },
+ {
+  "ingest_key": "land:5342351d29f3a9be",
+  "title": "AUDA commercial plot TPS 22 FP 292, Chandkheda",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Chandkheda",
+  "locality": "Chandkheda",
+  "tp_scheme": "22",
+  "final_plot_no": "292",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 1023,
+  "area_original": "1023 sqm",
+  "land_use": "commercial",
+  "price_value": 180000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-10-22",
+  "lat": 23.111008,
+  "lon": 72.593302,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://auda.org.in/uploads/Tender/85.pdf",
+    "name": "AUDA e-auction notice, Jan 2025 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.8 in Sep 2026 RFP; Beside Neelkanth Bunglows, near Doon Blossom Academy. EMD Rs 18,41,400. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Previously offered in AUDA Feb 2025 e-auction (auction 24/02/2025) at upset Rs 111,300/sq m."
+ },
+ {
+  "ingest_key": "land:1efaad7463d82428",
+  "title": "AUDA commercial plot TPS 44 FP 223, Chandkheda",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Chandkheda",
+  "locality": "Chandkheda",
+  "tp_scheme": "44",
+  "final_plot_no": "223",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 5446,
+  "area_original": "5446 sqm",
+  "land_use": "commercial",
+  "price_value": 119000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-10-22",
+  "lat": 23.116997,
+  "lon": 72.599571,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/10/28/auda-sells-3-ahmedabad-plots-for-%e2%82%b9871-crore-bids-exceed-base-prices-by-up-to-49/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.9 in Sep 2026 RFP; Behind Shyam Pooja-4 Bungalows. EMD Rs 64,80,740. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Not among the 3 plots reported sold in the Oct 21-23, 2026 auction (DeshGujarat 28 Oct 2026; only 3 of 16 found buyers)."
+ },
+ {
+  "ingest_key": "land:c8e50e811f9b39e1",
+  "title": "AUDA commercial plot TPS 44 FP 225, Chandkheda",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Chandkheda",
+  "locality": "Chandkheda",
+  "tp_scheme": "44",
+  "final_plot_no": "225",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 1950,
+  "area_original": "1950 sqm",
+  "land_use": "commercial",
+  "price_value": 190000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-10-22",
+  "lat": 23.12058,
+  "lon": 72.604129,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/10/28/auda-sells-3-ahmedabad-plots-for-%e2%82%b9871-crore-bids-exceed-base-prices-by-up-to-49/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.10 in Sep 2026 RFP; Beside Indraprasth Bunglow. EMD Rs 37,05,000. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Not among the 3 plots reported sold in the Oct 21-23, 2026 auction (DeshGujarat 28 Oct 2026; only 3 of 16 found buyers)."
+ },
+ {
+  "ingest_key": "land:da5d7ebe50497827",
+  "title": "AUDA commercial plot TPS 44 FP 231, Chandkheda",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Chandkheda",
+  "locality": "Chandkheda",
+  "tp_scheme": "44",
+  "final_plot_no": "231",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 1981,
+  "area_original": "1981 sqm",
+  "land_use": "commercial",
+  "price_value": 160000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-10-22",
+  "lat": 23.118084,
+  "lon": 72.59639,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/10/28/auda-sells-3-ahmedabad-plots-for-%e2%82%b9871-crore-bids-exceed-base-prices-by-up-to-49/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.11 in Sep 2026 RFP; Behind Elysium Arise. EMD Rs 31,69,600. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Not among the 3 plots reported sold in the Oct 21-23, 2026 auction (DeshGujarat 28 Oct 2026; only 3 of 16 found buyers)."
+ },
+ {
+  "ingest_key": "land:9497ed19e20dac97",
+  "title": "AUDA commercial plot TPS 44 FP 240, Chandkheda",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Chandkheda",
+  "locality": "Chandkheda",
+  "tp_scheme": "44",
+  "final_plot_no": "240",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 1153,
+  "area_original": "1153 sqm",
+  "land_use": "commercial",
+  "price_value": 178000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-10-22",
+  "lat": 23.119835,
+  "lon": 72.596067,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/10/28/auda-sells-3-ahmedabad-plots-for-%e2%82%b9871-crore-bids-exceed-base-prices-by-up-to-49/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.12 in Sep 2026 RFP; Opp. Amrut Orchid. EMD Rs 20,52,340. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Not among the 3 plots reported sold in the Oct 21-23, 2026 auction (DeshGujarat 28 Oct 2026; only 3 of 16 found buyers)."
+ },
+ {
+  "ingest_key": "land:28599b9fc2f0b100",
+  "title": "AUDA commercial plot TPS 44 FP 254, Chandkheda",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Chandkheda",
+  "locality": "Chandkheda",
+  "tp_scheme": "44",
+  "final_plot_no": "254",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 3775,
+  "area_original": "3775 sqm",
+  "land_use": "commercial",
+  "price_value": 137000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-10-22",
+  "lat": 23.119379,
+  "lon": 72.603614,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/10/28/auda-sells-3-ahmedabad-plots-for-%e2%82%b9871-crore-bids-exceed-base-prices-by-up-to-49/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.13 in Sep 2026 RFP; Beside King Star Sports Academy, nr. Nilkanth Bunglow. EMD Rs 51,71,750. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Not among the 3 plots reported sold in the Oct 21-23, 2026 auction (DeshGujarat 28 Oct 2026; only 3 of 16 found buyers)."
+ },
+ {
+  "ingest_key": "land:ba6c106d4557cb2c",
+  "title": "AUDA commercial plot TPS 3 FP 268, Bopal",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Bopal",
+  "locality": "Bopal",
+  "tp_scheme": "3",
+  "final_plot_no": "268",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 4104,
+  "area_original": "4104 sqm",
+  "land_use": "commercial",
+  "price_value": 112300,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "sold",
+  "event_date": "2026-10-22",
+  "lat": 23.013196,
+  "lon": 72.47094,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/10/28/auda-sells-3-ahmedabad-plots-for-%e2%82%b9871-crore-bids-exceed-base-prices-by-up-to-49/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   },
+   {
+    "url": "https://www.aurumproptech.in/pulse/media/ahmedabad-authority-sells-three-plots-for-rs-871-2-crore",
+    "name": "Aurum PropTech Pulse",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.14 in Sep 2026 RFP; Opp. Sun South Street, opp. Bopal Fire Station, South Bopal. EMD Rs 46,08,792. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Result: purchased by Iscon Group for approx Rs 68.6 crore at Rs 1.67 lakh/sq m (Aurum PropTech: Rs 1,67,300/sq m). Subject to AUDA board approval."
+ },
+ {
+  "ingest_key": "land:fe6b86f3eb9ff9e4",
+  "title": "AUDA commercial plot TPS 45 FP 216, Chandlodia",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Chandlodia",
+  "locality": "Chandlodiya",
+  "tp_scheme": "45",
+  "final_plot_no": "216",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 1197,
+  "area_original": "1197 sqm",
+  "land_use": "commercial",
+  "price_value": 191000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-10-23",
+  "lat": 23.086912,
+  "lon": 72.54738,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/10/28/auda-sells-3-ahmedabad-plots-for-%e2%82%b9871-crore-bids-exceed-base-prices-by-up-to-49/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.15 in Sep 2026 RFP; Beside Sanskar Residency and Foram Apartment (TPS 45 Chandlodia-Gota). EMD Rs 22,86,270. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Not among the 3 plots reported sold in the Oct 21-23, 2026 auction (DeshGujarat 28 Oct 2026; only 3 of 16 found buyers)."
+ },
+ {
+  "ingest_key": "land:787a5a3a2a6aa3e0",
+  "title": "AUDA residential plot TPS 110 FP 92, Kathwada",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Kathwada",
+  "locality": "Kathwada",
+  "tp_scheme": "110",
+  "final_plot_no": "92",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 73428,
+  "area_original": "73428 sqm",
+  "land_use": "residential",
+  "price_value": 65000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "sold",
+  "event_date": "2026-10-23",
+  "lat": 23.058766,
+  "lon": 72.681573,
+  "geo_method": "official_map",
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/104.pdf",
+    "name": "AUDA e-auction RFP/notice, Sep 2026 (official PDF)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date",
+     "lat",
+     "lon",
+     "land_use",
+     "locality"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/10/28/auda-sells-3-ahmedabad-plots-for-%e2%82%b9871-crore-bids-exceed-base-prices-by-up-to-49/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   },
+   {
+    "url": "https://www.aurumproptech.in/pulse/media/ahmedabad-authority-sells-three-plots-for-rs-871-2-crore",
+    "name": "Aurum PropTech Pulse",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "status",
+     "notes"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/09/25/auda-to-auction-16-plots-with-combined-base-value-of-%e2%82%b91415-crore/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "notes"
+    ]
+   }
+  ],
+  "notes": "AUDA Plot No.16 in Sep 2026 RFP; TPS 110 (Nikol-Kathwada). EMD Rs 4,77,28,200. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Earmarked for township development (DeshGujarat 25 Sep 2026). Result: sold for Rs 697.5 crore at Rs 95,000/sq m to Orixien Energy (Kiri Dye-Chem Group) (DeshGujarat 28 Oct 2026). Subject to AUDA board approval."
+ },
+ {
+  "ingest_key": "land:89923975afd5f20e",
+  "title": "AUDA sub-plot B2 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot B2)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 150.03,
+  "area_original": "150.03 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:2c5021be3e8b70f9",
+  "title": "AUDA sub-plot B3 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot B3)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 150.03,
+  "area_original": "150.03 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:c22567457cc68cb9",
+  "title": "AUDA sub-plot B4 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot B4)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 150.03,
+  "area_original": "150.03 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:2d752da779142749",
+  "title": "AUDA sub-plot B6 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot B6)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 160.83,
+  "area_original": "160.83 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:c37edb792a277b0d",
+  "title": "AUDA sub-plot B9 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot B9)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 150.03,
+  "area_original": "150.03 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:19ffd3da7b83133b",
+  "title": "AUDA sub-plot B10 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot B10)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 160.44,
+  "area_original": "160.44 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:15ed25856e59426d",
+  "title": "AUDA sub-plot B11 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot B11)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 160.83,
+  "area_original": "160.83 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:911c6c819f249d0d",
+  "title": "AUDA sub-plot B12 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot B12)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 150.03,
+  "area_original": "150.03 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:f6dc597a7fd531bb",
+  "title": "AUDA sub-plot B13 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot B13)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 150.03,
+  "area_original": "150.03 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:137894db43c79db8",
+  "title": "AUDA sub-plot B14 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot B14)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 150.03,
+  "area_original": "150.03 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:b4b9f2379d5df02f",
+  "title": "AUDA sub-plot B15 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot B15)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 154.99,
+  "area_original": "154.99 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:a9782839a2777f86",
+  "title": "AUDA sub-plot C1 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C1)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 119.99,
+  "area_original": "119.99 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:c74c03910ad553de",
+  "title": "AUDA sub-plot C2 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C2)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 99.98,
+  "area_original": "99.98 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:1a861998ef7f3c72",
+  "title": "AUDA sub-plot C3 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C3)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 99.98,
+  "area_original": "99.98 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:22dcdfa54d79e876",
+  "title": "AUDA sub-plot C4 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C4)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 95.61,
+  "area_original": "95.61 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:446b805c34f81faa",
+  "title": "AUDA sub-plot C7 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C7)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 95.61,
+  "area_original": "95.61 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:5dbaa7e8b1e57b15",
+  "title": "AUDA sub-plot C8 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C8)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 99.98,
+  "area_original": "99.98 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:65583b0c4f6ce2e3",
+  "title": "AUDA sub-plot C10 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C10)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 99.98,
+  "area_original": "99.98 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:63a95b8212cf0142",
+  "title": "AUDA sub-plot C11 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C11)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 99.98,
+  "area_original": "99.98 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:66065beba2c1f301",
+  "title": "AUDA sub-plot C12 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C12)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 99.35,
+  "area_original": "99.35 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:1118c798deb8d1ec",
+  "title": "AUDA sub-plot C13 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C13)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 99.74,
+  "area_original": "99.74 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:a0540e5106b76b50",
+  "title": "AUDA sub-plot C17 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C17)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 99.98,
+  "area_original": "99.98 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:8193e052bdf70b7b",
+  "title": "AUDA sub-plot C18 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C18)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 95.61,
+  "area_original": "95.61 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:4cb13442d77cafdb",
+  "title": "AUDA sub-plot C19 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C19)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 100.05,
+  "area_original": "100.05 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:03c0ad4c87d4062e",
+  "title": "AUDA sub-plot C21 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C21)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 100.05,
+  "area_original": "100.05 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:68c73d3adcaca715",
+  "title": "AUDA sub-plot C22 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C22)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 100.05,
+  "area_original": "100.05 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:e29cae92e787af98",
+  "title": "AUDA sub-plot C23 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C23)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 95.61,
+  "area_original": "95.61 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:334bee7a9ae1af65",
+  "title": "AUDA sub-plot C26 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C26)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 116.55,
+  "area_original": "116.55 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:b39be5eba82ea167",
+  "title": "AUDA sub-plot C28 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C28)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 109.93,
+  "area_original": "109.93 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:eeecdd95bdfe5132",
+  "title": "AUDA sub-plot C30 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C30)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 108.34,
+  "area_original": "108.34 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:5a276ac43a891c68",
+  "title": "AUDA sub-plot C31 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C31)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 107.57,
+  "area_original": "107.57 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:450d50345af93830",
+  "title": "AUDA sub-plot C32 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C32)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 145.32,
+  "area_original": "145.32 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:0cc7e6a33595949b",
+  "title": "AUDA sub-plot C33 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C33)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 102.83,
+  "area_original": "102.83 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:b7a04b9f9dba6f80",
+  "title": "AUDA sub-plot C34 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C34)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 102,
+  "area_original": "102 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:90b7c125f885c098",
+  "title": "AUDA sub-plot C35 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot C35)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 129.53,
+  "area_original": "129.53 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:08d2074418c38d45",
+  "title": "AUDA sub-plot D1 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot D1)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 149.97,
+  "area_original": "149.97 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:150f9e28ab80d237",
+  "title": "AUDA sub-plot D2 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot D2)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 133.06,
+  "area_original": "133.06 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:785f021f1f5867ed",
+  "title": "AUDA sub-plot D3 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot D3)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 134.08,
+  "area_original": "134.08 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:eafbc35318369448",
+  "title": "AUDA sub-plot D4 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot D4)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 135.28,
+  "area_original": "135.28 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:681b00365f602073",
+  "title": "AUDA sub-plot D5 on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2",
+  "issuer": "Ahmedabad Urban Development Authority (AUDA)",
+  "village": "Motera / Koteshwar",
+  "locality": "Motera",
+  "tp_scheme": "47",
+  "final_plot_no": "55/1 & 55/2 (sub-plot D5)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 145.92,
+  "area_original": "145.92 sqm",
+  "land_use": "unknown",
+  "price_value": 45100,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2026-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://auda.org.in/uploads/Tender/98.pdf",
+    "name": "AUDA notice: sale of sub-plots on TPS 47 (Motera-Koteshwar) FP 55/1 & 55/2, Feb 2026 (official PDF, Gujarati)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "area_value",
+     "price_value",
+     "event_date"
+    ]
+   }
+  ],
+  "notes": "Floor price (તળિયાની કિંમત) Rs 45,100 per sq m as stated. Sub-plots developed by AUDA on FP 55/1 & 55/2 offered for sale via e-auction.nprocure.com; notice dated 02/02/2026. Sub-plot's FP (55/1 vs 55/2) and permitted use not stated in notice. Outcome not found."
+ },
+ {
+  "ingest_key": "land:6e6788cbcab60320",
+  "title": "GUDA plot e-auction, Kudasan (Gandhinagar)",
+  "issuer": "Gandhinagar Urban Development Authority (GUDA)",
+  "village": "Kudasan",
+  "locality": "Kudasan",
+  "tp_scheme": null,
+  "final_plot_no": null,
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": null,
+  "area_original": null,
+  "land_use": "unknown",
+  "price_value": 73000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2022-09-15",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/three-plots-will-be-up-for-auction-by-the-gandhinagar-development-board/35600",
+    "name": "Construction World (02 Aug 2022)",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "locality",
+     "price_value",
+     "event_date",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "Basic (base) price Rs 73,000/sq m; minimum value Rs 404.3 million. Sites fall under TP schemes 6, 7 and 13 (article does not map scheme to plot). Online registration 1-9 Sep, auction 15 Sep (year per article date 2022). Area and land use not stated. Outcome not found."
+ },
+ {
+  "ingest_key": "land:6af5cda499e554d7",
+  "title": "GUDA plot e-auction, Sargasan (Gandhinagar)",
+  "issuer": "Gandhinagar Urban Development Authority (GUDA)",
+  "village": "Sargasan",
+  "locality": "Sargasan",
+  "tp_scheme": null,
+  "final_plot_no": null,
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": null,
+  "area_original": null,
+  "land_use": "unknown",
+  "price_value": 51000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2022-09-15",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/three-plots-will-be-up-for-auction-by-the-gandhinagar-development-board/35600",
+    "name": "Construction World (02 Aug 2022)",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "locality",
+     "price_value",
+     "event_date",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "Basic (base) price Rs 51,000/sq m; minimum value Rs 108.9 million. Sites fall under TP schemes 6, 7 and 13 (article does not map scheme to plot). Online registration 1-9 Sep, auction 15 Sep (year per article date 2022). Area and land use not stated. Outcome not found."
+ },
+ {
+  "ingest_key": "land:39488fa43e96bfb0",
+  "title": "GUDA plot e-auction, Vavol (Gandhinagar)",
+  "issuer": "Gandhinagar Urban Development Authority (GUDA)",
+  "village": "Vavol",
+  "locality": "Vavol",
+  "tp_scheme": null,
+  "final_plot_no": null,
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": null,
+  "area_original": null,
+  "land_use": "unknown",
+  "price_value": 40900,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2022-09-15",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/three-plots-will-be-up-for-auction-by-the-gandhinagar-development-board/35600",
+    "name": "Construction World (02 Aug 2022)",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "locality",
+     "price_value",
+     "event_date",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "Basic (base) price Rs 40,900/sq m; minimum value Rs 111.6 million. Sites fall under TP schemes 6, 7 and 13 (article does not map scheme to plot). Online registration 1-9 Sep, auction 15 Sep (year per article date 2022). Area and land use not stated. Outcome not found."
  }
 ]

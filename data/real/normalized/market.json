@@ -1,5 +1,991 @@
 [
  {
+  "ingest_key": "mkt:de109607ed18070a",
+  "geography": "GIDC Apparel Park (Ambica Mill) estate (Ahmedabad district)",
+  "locality": null,
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 8620,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:91360748e3112040",
+  "geography": "GIDC Behrampura estate (Ahmedabad district)",
+  "locality": null,
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 10650,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:279dc37144f76b60",
+  "geography": "GIDC Bhagapura (Tentative) estate (Ahmedabad district)",
+  "locality": null,
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 5700,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:9a47fe88e18ed032",
+  "geography": "GIDC Chharodi estate (Ahmedabad district)",
+  "locality": null,
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 8240,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:6237d23dad640cd5",
+  "geography": "GIDC Dhandhuka estate (Ahmedabad district)",
+  "locality": null,
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 870,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:15819539e59ba71b",
+  "geography": "GIDC Dholka estate (Ahmedabad district)",
+  "locality": null,
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 1060,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:000908544f046670",
+  "geography": "GIDC Kathwada estate (Ahmedabad district)",
+  "locality": "Kathwada",
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 11150,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:cb533696f5e97419",
+  "geography": "GIDC Kerala estate (Ahmedabad district)",
+  "locality": null,
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 1270,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:6111383c035703b1",
+  "geography": "GIDC Khoraj (Tentative) estate (Ahmedabad district)",
+  "locality": null,
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 6210,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:8f68bb8fa30797db",
+  "geography": "GIDC Mandal (Japanese Ind. Zone) Phase - One (Tentative) estate (Ahmedabad district)",
+  "locality": null,
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 4260,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:0fc0f3c6940db8e6",
+  "geography": "GIDC Mandal (Japanese Ind. Zone) Phase - Two estate (Ahmedabad district)",
+  "locality": null,
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 4260,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:7134bdfca7fc9d9b",
+  "geography": "GIDC Mandal Phase - One (Tentative) (Only for Japanese Industrialist) estate (Ahmedabad district)",
+  "locality": null,
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 4260,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:7381b7bc4194046c",
+  "geography": "GIDC Naroda estate (Ahmedabad district)",
+  "locality": "Naroda",
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 11150,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:c1400acc54257911",
+  "geography": "GIDC Naroda (Hou.to Indus. area) estate (Ahmedabad district)",
+  "locality": "Naroda",
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 15760,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:ac30579ffe080732",
+  "geography": "GIDC Odhav estate (Ahmedabad district)",
+  "locality": "Odhav",
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 11150,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:149fa1f8eb02b178",
+  "geography": "GIDC Sanand (RIDC) estate (Ahmedabad district)",
+  "locality": "Sanand",
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 870,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:4bce1ffe4dc2baae",
+  "geography": "GIDC Sanand-II (Bol) estate (Ahmedabad district)",
+  "locality": "Sanand",
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 6070,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:ee1d99995f35a1de",
+  "geography": "GIDC Sanand-II (Bol) - MSME Park - (Tentative) estate (Ahmedabad district)",
+  "locality": "Sanand",
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 4830,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:8b9008a17dfcf6d8",
+  "geography": "GIDC Sanand-II Women Park estate (Ahmedabad district)",
+  "locality": "Sanand",
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 3370,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:806b4977ff5cd020",
+  "geography": "GIDC Vatva estate (Ahmedabad district)",
+  "locality": "Vatva",
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 11150,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:78eb4d11c2310c15",
+  "geography": "GIDC Viramgam estate (Ahmedabad district)",
+  "locality": null,
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "value": 1470,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:5c05252650d4df97",
+  "geography": "GIDC Bhat estate",
+  "locality": "Bhat",
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'GANDHINAGAR'",
+  "value": 18550,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:821d918c4b47ed97",
+  "geography": "GIDC Dehgam estate",
+  "locality": null,
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'GANDHINAGAR'",
+  "value": 1120,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:b40ddca34d106057",
+  "geography": "GIDC Gandhinagar (Elect) estate",
+  "locality": "Gandhinagar",
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'GANDHINAGAR'",
+  "value": 10690,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:e5ef0f26f12ff557",
+  "geography": "GIDC Gandhinagar (Engg) estate",
+  "locality": "Gandhinagar",
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'GANDHINAGAR'",
+  "value": 10690,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:5823bd44319794af",
+  "geography": "GIDC Gandhinagar (IT SEZ) estate",
+  "locality": "Gandhinagar",
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'GANDHINAGAR'",
+  "value": 7560,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:007b8110715a209b",
+  "geography": "GIDC Gandhinagar (SEZ) estate",
+  "locality": "Gandhinagar",
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'GANDHINAGAR'",
+  "value": 5190,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:551442e47bf23d4d",
+  "geography": "GIDC Manasa estate",
+  "locality": null,
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'GANDHINAGAR'",
+  "value": 1120,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:32143d0b7bb81979",
+  "geography": "GIDC Chhatral estate",
+  "locality": "Chhatral",
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'MEHSANA'",
+  "value": 1400,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:f69d27f39aea9ea7",
+  "geography": "GIDC Kalol (N.G.) estate",
+  "locality": null,
+  "metric": "GIDC allotment price (industrial estate)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'MEHSANA'",
+  "value": 1720,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:74b86f1d72ba5bd7",
+  "geography": "GIDC Naroda housing sector",
+  "locality": "Naroda",
+  "metric": "GIDC allotment price (housing sector)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under heading 'HOUSING SECTOR'",
+  "value": 16710,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:46ae633963eba951",
+  "geography": "GIDC Hanspura (Naroda) housing sector",
+  "locality": "Naroda",
+  "metric": "GIDC allotment price (housing sector)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under heading 'HOUSING SECTOR'",
+  "value": 18420,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:052c3a39c50837f6",
+  "geography": "GIDC Gandhinagar housing sector",
+  "locality": "Gandhinagar",
+  "metric": "GIDC allotment price (housing sector)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under heading 'HOUSING SECTOR'",
+  "value": 18130,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:dba2c55d77396058",
+  "geography": "GIDC Chhatral housing sector",
+  "locality": "Chhatral",
+  "metric": "GIDC allotment price (housing sector)",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under heading 'HOUSING SECTOR'",
+  "value": 2100,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sq m",
+  "period": "F.Y.2026-27",
+  "period_start": "2026-01-01",
+  "publisher": "Gujarat Industrial Development Corporation (GIDC)",
+  "published_on": null,
+  "source": {
+   "url": "https://gidc.gujarat.gov.in/allotmentprice",
+   "name": "GIDC Allotment Price page (official)",
+   "type": "regulator",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "geography",
+    "value",
+    "period",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
   "ingest_key": "mkt:5da750ed33895eea",
   "geography": "Ahmedabad",
   "locality": null,
@@ -7362,6 +8348,2986 @@
   "source": {
    "url": "https://content.knightfrank.com/research/2695/documents/en/india-real-estate-residential-and-office-market-h1-2023-10306.pdf",
    "name": "Knight Frank India Real Estate – Residential and Office Market H1 2023 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:d69278ca8816c66f",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "Launches; YoY +67%",
+  "value": 10385,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:633e2869776ebdc2",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "Launches; QoQ +10%",
+  "value": 5428,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "Q2 2022",
+  "period_start": "2022-04-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:187e9e400f42c08a",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "Sales; YoY +95%",
+  "value": 8197,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:3d3bca4ae2e63ad1",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "Sales; QoQ 0%",
+  "value": 4092,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "Q2 2022",
+  "period_start": "2022-04-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:f731728fd6852d90",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "average residential price",
+  "definition": "Average price INR 31,000/sq m (INR 2,880/sq ft); YoY 2.8%",
+  "value": 2880,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sqft",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:80572b8dc84df62e",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "average residential price",
+  "definition": "As given in H1 2022 report: 2021 avg price INR 30,139/sq m (INR 2,800/sq ft); YoY 0%",
+  "value": 2800,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sqft",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:a72484d3daca2a8d",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "unsold residential inventory (housing units)",
+  "definition": "Unsold inventory H1 2022; YoY +47%",
+  "value": 18419,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:0bf007e9f804dc9a",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "quarters to sell (QTS)",
+  "definition": "Quarters to sell H1 2022",
+  "value": 7,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "quarters",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:4decc4f970c89004",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "age of unsold inventory",
+  "definition": "Age of unsold inventory H1 2022",
+  "value": 8.6,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "quarters",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:66a19fb51d06af56",
+  "geography": "Ambavadi",
+  "locality": null,
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2022 (INR/sq ft), Central micro market; 12-month change 5%, 6-month change 3%",
+  "value": null,
+  "value_min": 5950,
+  "value_max": 6490,
+  "extra": {
+   "change_12m_pct": 5,
+   "change_6m_pct": 3,
+   "micro_market": "Central"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:689f131ec2b50c95",
+  "geography": "Navrangpura",
+  "locality": "Navrangpura",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2022 (INR/sq ft), Central micro market; 12-month change 4%, 6-month change 3%",
+  "value": null,
+  "value_min": 5150,
+  "value_max": 6100,
+  "extra": {
+   "change_12m_pct": 4,
+   "change_6m_pct": 3,
+   "micro_market": "Central"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:63806777bfbe0b47",
+  "geography": "Nikol",
+  "locality": "Nikol",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2022 (INR/sq ft), East micro market; 12-month change 4%, 6-month change 2%",
+  "value": null,
+  "value_min": 2500,
+  "value_max": 3200,
+  "extra": {
+   "change_12m_pct": 4,
+   "change_6m_pct": 2,
+   "micro_market": "East"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:82c32acf6ddbab22",
+  "geography": "Vastral",
+  "locality": "Vastral",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2022 (INR/sq ft), East micro market; 12-month change 2%, 6-month change 2%",
+  "value": null,
+  "value_min": 2200,
+  "value_max": 2800,
+  "extra": {
+   "change_12m_pct": 2,
+   "change_6m_pct": 2,
+   "micro_market": "East"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:2f2a34f69ccca041",
+  "geography": "Chandkheda",
+  "locality": "Chandkheda",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2022 (INR/sq ft), North micro market; 12-month change 3%, 6-month change 2%",
+  "value": null,
+  "value_min": 2600,
+  "value_max": 3430,
+  "extra": {
+   "change_12m_pct": 3,
+   "change_6m_pct": 2,
+   "micro_market": "North"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:fb7baf41a6b88da5",
+  "geography": "Motera",
+  "locality": "Motera",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2022 (INR/sq ft), North micro market; 12-month change 2%, 6-month change 2%",
+  "value": null,
+  "value_min": 3500,
+  "value_max": 4200,
+  "extra": {
+   "change_12m_pct": 2,
+   "change_6m_pct": 2,
+   "micro_market": "North"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:35b99899d2e43c6f",
+  "geography": "Aslali Circle",
+  "locality": "Aslali",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2022 (INR/sq ft), South micro market; 12-month change 4%, 6-month change 2%",
+  "value": null,
+  "value_min": 1500,
+  "value_max": 1800,
+  "extra": {
+   "change_12m_pct": 4,
+   "change_6m_pct": 2,
+   "micro_market": "South"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:8644e8b9cea2e2b9",
+  "geography": "Vatwa",
+  "locality": null,
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2022 (INR/sq ft), South micro market; 12-month change 3%, 6-month change 2%",
+  "value": null,
+  "value_min": 1700,
+  "value_max": 2100,
+  "extra": {
+   "change_12m_pct": 3,
+   "change_6m_pct": 2,
+   "micro_market": "South"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:e63ea5ef7ea21b05",
+  "geography": "Bopal",
+  "locality": "Bopal",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2022 (INR/sq ft), West micro market; 12-month change 4%, 6-month change 3%",
+  "value": null,
+  "value_min": 3300,
+  "value_max": 4100,
+  "extra": {
+   "change_12m_pct": 4,
+   "change_6m_pct": 3,
+   "micro_market": "West"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:5e31646a5d68f7e5",
+  "geography": "Prahlad Nagar",
+  "locality": "Prahlad Nagar",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2022 (INR/sq ft), West micro market; 12-month change 3%, 6-month change 2%",
+  "value": null,
+  "value_min": 5500,
+  "value_max": 5700,
+  "extra": {
+   "change_12m_pct": 3,
+   "change_6m_pct": 2,
+   "micro_market": "West"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:878829e1b2b56f08",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "office completions",
+  "definition": "Completions 0.12 mn sq m (1.3 mn sq ft); YoY +22%",
+  "value": 1.3,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "mn sq ft",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:cf3c7bd3ee741a22",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "office transactions (leasing)",
+  "definition": "Transactions printed as 0.17 mn sq m (1.3 mn sq ft); YoY +202%",
+  "value": 1.3,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "mn sq ft",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:709aa4a3c82c6e59",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "office transactions (leasing)",
+  "definition": "Transactions 0.07 mn sq m (0.8 mn sq ft); QoQ +50%",
+  "value": 0.8,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "mn sq ft",
+  "period": "Q2 2022",
+  "period_start": "2022-04-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:59739633902bcbd7",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "office average transacted rent",
+  "definition": "Average transacted rent INR 433/sq m/month (INR 40/sq ft/month); YoY 0%",
+  "value": 40,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sqft per month",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:5b9dc85cbcbc969c",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "office stock",
+  "definition": "Stock 3.28 mn sq m (35.3 mn sq ft); YoY +8%",
+  "value": 35.3,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "mn sq ft",
+  "period": "H1 2022",
+  "period_start": "2022-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2488/documents/en/india-real-estate-residential-and-office-market-h1-2022-9150.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market H1 2022 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:21c1841ccf35a7f9",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "Launches 2021; YoY +99%; text: highest annual tally in past four years",
+  "value": 14648,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:37f0157303338aed",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "Launches H2 2021; YoY +77%",
+  "value": 8422,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H2 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:2b7c3ac7c1e7d37f",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "Launches Q4 2021; QoQ -2%",
+  "value": 4165,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "Q4 2021",
+  "period_start": "2021-10-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:603fd50c63e23bc3",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "Sales 2021; YoY +37%",
+  "value": 8911,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:5ff17e699074ce0a",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "Sales H2 2021; YoY +18%",
+  "value": 4703,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H2 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:7de61bec1b804466",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "Sales Q4 2021; QoQ +93%; text: eight-quarter high, +10% vs Q4 2020",
+  "value": 3096,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "Q4 2021",
+  "period_start": "2021-10-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:8536fb6cc844b0a7",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "average residential price",
+  "definition": "Average price in INR/sq m (INR/sq ft) (end of period): printed INR 31,139/sq m (INR 2,800/sq ft); YoY 0%",
+  "value": 2800,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sqft",
+  "period": "2021 (end of period)",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:f3316f22aca3245f",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "unsold residential inventory (housing units)",
+  "definition": "Unsold inventory 2021; YoY +55%",
+  "value": 16231,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:c0c87e81773e51d9",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "quarters to sell (QTS)",
+  "definition": "Quarters to sell 2021",
+  "value": 8.4,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "quarters",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:0da4f4e54bf97550",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "age of unsold inventory",
+  "definition": "Age of unsold inventory 2021; text: down from 12.3 quarters in 2019 and 10.1 in 2020",
+  "value": 8.8,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "quarters",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:8582a0cc21aa3a8e",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "housing affordability index (EMI to household income)",
+  "definition": "Affordability index level (EMI/household income ratio) 20%; most favourable among 8 cities",
+  "value": 20,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "%",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:9fc6657046b9c75b",
+  "geography": "Ahmedabad – Central micro-market",
+  "locality": null,
+  "metric": "unsold residential inventory (housing units)",
+  "definition": "Micro-market unsold inventory 2021; YoY 39%; QTS 9.5; age of inventory 11.4 quarters",
+  "value": 2718,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:2120d4d563ae33ca",
+  "geography": "Ahmedabad – East micro-market",
+  "locality": null,
+  "metric": "unsold residential inventory (housing units)",
+  "definition": "Micro-market unsold inventory 2021; YoY 13%; QTS 6.6; age of inventory 16.8 quarters",
+  "value": 1810,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:fe69985fa37c78fd",
+  "geography": "Ahmedabad – North micro-market",
+  "locality": null,
+  "metric": "unsold residential inventory (housing units)",
+  "definition": "Micro-market unsold inventory 2021; YoY 129%; QTS 4.5; age of inventory 16.2 quarters",
+  "value": 3008,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:9717b408226cd464",
+  "geography": "Ahmedabad – South micro-market",
+  "locality": null,
+  "metric": "unsold residential inventory (housing units)",
+  "definition": "Micro-market unsold inventory 2021; YoY 52%; QTS 17.6; age of inventory 15.7 quarters",
+  "value": 3068,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:f00f723fdd285abe",
+  "geography": "Ahmedabad – West micro-market",
+  "locality": null,
+  "metric": "unsold residential inventory (housing units)",
+  "definition": "Micro-market unsold inventory 2021; YoY 56%; QTS 10.8; age of inventory 16.97 quarters",
+  "value": 5626,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:5c27e9c8df5a289a",
+  "geography": "Ambavadi",
+  "locality": null,
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H2 2021 (INR/sq ft), Central micro market; 12-month change 1%, 6-month change 0%",
+  "value": null,
+  "value_min": 5900,
+  "value_max": 6400,
+  "extra": {
+   "change_12m_pct": 1,
+   "change_6m_pct": 0,
+   "micro_market": "Central"
+  },
+  "unit": "INR per sqft",
+  "period": "H2 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:2c614dac9a1dd194",
+  "geography": "Navrangpura",
+  "locality": "Navrangpura",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H2 2021 (INR/sq ft), Central micro market; 12-month change -2%, 6-month change -1%",
+  "value": null,
+  "value_min": 5000,
+  "value_max": 6000,
+  "extra": {
+   "change_12m_pct": -2,
+   "change_6m_pct": -1,
+   "micro_market": "Central"
+  },
+  "unit": "INR per sqft",
+  "period": "H2 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:cd5ade34b661f20b",
+  "geography": "Nikol",
+  "locality": "Nikol",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H2 2021 (INR/sq ft), East micro market; 12-month change 2%, 6-month change 1%",
+  "value": null,
+  "value_min": 1500,
+  "value_max": 2850,
+  "extra": {
+   "change_12m_pct": 2,
+   "change_6m_pct": 1,
+   "micro_market": "East"
+  },
+  "unit": "INR per sqft",
+  "period": "H2 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:13f6158009032968",
+  "geography": "Vastral",
+  "locality": "Vastral",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H2 2021 (INR/sq ft), East micro market; 12-month change 1%, 6-month change 1%",
+  "value": null,
+  "value_min": 1800,
+  "value_max": 2500,
+  "extra": {
+   "change_12m_pct": 1,
+   "change_6m_pct": 1,
+   "micro_market": "East"
+  },
+  "unit": "INR per sqft",
+  "period": "H2 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:7ed302108a1e7132",
+  "geography": "Chandkheda",
+  "locality": "Chandkheda",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H2 2021 (INR/sq ft), North micro market; 12-month change 2%, 6-month change 1%",
+  "value": null,
+  "value_min": 2400,
+  "value_max": 3400,
+  "extra": {
+   "change_12m_pct": 2,
+   "change_6m_pct": 1,
+   "micro_market": "North"
+  },
+  "unit": "INR per sqft",
+  "period": "H2 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:9bc707c2692c498d",
+  "geography": "Motera",
+  "locality": "Motera",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H2 2021 (INR/sq ft), North micro market; 12-month change 1%, 6-month change 0%",
+  "value": null,
+  "value_min": 3000,
+  "value_max": 4200,
+  "extra": {
+   "change_12m_pct": 1,
+   "change_6m_pct": 0,
+   "micro_market": "North"
+  },
+  "unit": "INR per sqft",
+  "period": "H2 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:640a5865cf7b63ec",
+  "geography": "Aslali Circle",
+  "locality": "Aslali",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H2 2021 (INR/sq ft), South micro market; 12-month change -1%, 6-month change 0%",
+  "value": null,
+  "value_min": 1200,
+  "value_max": 1500,
+  "extra": {
+   "change_12m_pct": -1,
+   "change_6m_pct": 0,
+   "micro_market": "South"
+  },
+  "unit": "INR per sqft",
+  "period": "H2 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:f31203813a1053db",
+  "geography": "Vatwa",
+  "locality": null,
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H2 2021 (INR/sq ft), South micro market; 12-month change -2%, 6-month change -1%",
+  "value": null,
+  "value_min": 1000,
+  "value_max": 2000,
+  "extra": {
+   "change_12m_pct": -2,
+   "change_6m_pct": -1,
+   "micro_market": "South"
+  },
+  "unit": "INR per sqft",
+  "period": "H2 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:0c3c6e2fbb35c18d",
+  "geography": "Bopal",
+  "locality": "Bopal",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H2 2021 (INR/sq ft), West micro market; 12-month change 2%, 6-month change 0%",
+  "value": null,
+  "value_min": 3200,
+  "value_max": 3400,
+  "extra": {
+   "change_12m_pct": 2,
+   "change_6m_pct": 0,
+   "micro_market": "West"
+  },
+  "unit": "INR per sqft",
+  "period": "H2 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:fdf967c88b7cb4d2",
+  "geography": "Prahlad Nagar",
+  "locality": "Prahlad Nagar",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H2 2021 (INR/sq ft), West micro market; 12-month change 2%, 6-month change 0%",
+  "value": null,
+  "value_min": 5500,
+  "value_max": 5700,
+  "extra": {
+   "change_12m_pct": 2,
+   "change_6m_pct": 0,
+   "micro_market": "West"
+  },
+  "unit": "INR per sqft",
+  "period": "H2 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:a439741abfcbf474",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "office completions",
+  "definition": "Completions 0.23 mn sq m (2.5 mn sq ft); YoY -51%",
+  "value": 2.5,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "mn sq ft",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:0c85b244b9f1ad25",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "office completions",
+  "definition": "Completions 0.13 mn sq m (1.4 mn sq ft); YoY -44%",
+  "value": 1.4,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "mn sq ft",
+  "period": "H2 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:f86ef2328151e2e8",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "office transactions (leasing)",
+  "definition": "Transactions 0.10 mn sq m (1.1 mn sq ft); YoY -12%",
+  "value": 1.1,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "mn sq ft",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:5fee90cbc129dca8",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "office transactions (leasing)",
+  "definition": "Transactions 0.07 mn sq m (0.7 mn sq ft); YoY -10.5%",
+  "value": 0.7,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "mn sq ft",
+  "period": "H2 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:e68491440c584858",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "office average transacted rent",
+  "definition": "Average transacted rent INR 433/sq m/month (INR 40.3/sq ft/month); YoY -2.0%",
+  "value": 40.3,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sqft per month",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:8806f545c9cf82e6",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "office stock",
+  "definition": "Stock 2021 3.16 mn sq m (34.0 mn sq ft); +8%",
+  "value": 34,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "mn sq ft",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:dbf4acd09069bb98",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "office vacancy",
+  "definition": "Vacancy % 2021",
+  "value": 45.9,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "%",
+  "period": "2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:12ffed0ff00240cd",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report); bars paired launches/sales per half-year H1 2015–H2 2021",
+  "value": 8062,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2015",
+  "period_start": "2015-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:151fb95303b871e8",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report)",
+  "value": 7751,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2015",
+  "period_start": "2015-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:e9351a93e4663fce",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report); bars paired launches/sales per half-year H1 2015–H2 2021",
+  "value": 7491,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H2 2015",
+  "period_start": "2015-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:a5565742c93c635a",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report)",
+  "value": 9075,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H2 2015",
+  "period_start": "2015-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:994f01e948fc39cf",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report); bars paired launches/sales per half-year H1 2015–H2 2021",
+  "value": 8809,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2016",
+  "period_start": "2016-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:f9ab396530540fa1",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report)",
+  "value": 8556,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2016",
+  "period_start": "2016-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:03a0c8a4063cc2ab",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report); bars paired launches/sales per half-year H1 2015–H2 2021",
+  "value": 5200,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H2 2016",
+  "period_start": "2016-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:2fda5bba96614aa4",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report)",
+  "value": 7400,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H2 2016",
+  "period_start": "2016-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:ee7ed3ac105d3ea8",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report); bars paired launches/sales per half-year H1 2015–H2 2021",
+  "value": 1874,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2017",
+  "period_start": "2017-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:f4cfb89fb7fd5f7c",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report)",
+  "value": 7941,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2017",
+  "period_start": "2017-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:57f74cd3a81e466b",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report); bars paired launches/sales per half-year H1 2015–H2 2021",
+  "value": 2916,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H2 2017",
+  "period_start": "2017-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:992b8493f94c04cc",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report)",
+  "value": 7800,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H2 2017",
+  "period_start": "2017-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:e4b8f012f30a4398",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report); bars paired launches/sales per half-year H1 2015–H2 2021",
+  "value": 1323,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2018",
+  "period_start": "2018-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:b44559d5ca16102f",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report)",
+  "value": 8087,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2018",
+  "period_start": "2018-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:83dea2e3eb48b27f",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report); bars paired launches/sales per half-year H1 2015–H2 2021",
+  "value": 2844,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H2 2018",
+  "period_start": "2018-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:d1bc15499badba07",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report)",
+  "value": 8101,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H2 2018",
+  "period_start": "2018-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:2efd2d7d78167ee6",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report); bars paired launches/sales per half-year H1 2015–H2 2021",
+  "value": 3398,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2019",
+  "period_start": "2019-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:577eb1eb933f053b",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report)",
+  "value": 8212,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2019",
+  "period_start": "2019-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:9753e428c8a290a9",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report); bars paired launches/sales per half-year H1 2015–H2 2021",
+  "value": 8089,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H2 2019",
+  "period_start": "2019-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:43563488ce19d624",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report)",
+  "value": 8501,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H2 2019",
+  "period_start": "2019-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:284e6390e2d6b620",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report); bars paired launches/sales per half-year H1 2015–H2 2021",
+  "value": 2627,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2020",
+  "period_start": "2020-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:1149402798505eac",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report)",
+  "value": 2520,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2020",
+  "period_start": "2020-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:7f6107b7221c582a",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report); bars paired launches/sales per half-year H1 2015–H2 2021",
+  "value": 4745,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H2 2020",
+  "period_start": "2020-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:b5bef2c1f6096404",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report)",
+  "value": 3986,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H2 2020",
+  "period_start": "2020-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:6ca9889f5d9c975b",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report); bars paired launches/sales per half-year H1 2015–H2 2021",
+  "value": 6226,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:5bc89e28fb4855c3",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "'Launches and sales trend' chart data label (H2 2021 report)",
+  "value": 4208,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2022-01-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2377/documents/en/india-real-estate-residential-and-office-market-2021-8699.pdf",
+   "name": "Knight Frank India Real Estate Residential and Office Market 2021 (H2 2021) (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:7813273ac89763c7",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential launches (housing units)",
+  "definition": "Launches 2020; YoY -36%",
+  "value": 7372,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "2020",
+  "period_start": "2020-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:970f9f05fea448c3",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "residential sales (housing units)",
+  "definition": "Sales 2020; YoY -61%",
+  "value": 6506,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "2020",
+  "period_start": "2020-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:c55600eb585cdba8",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "weighted average residential price",
+  "definition": "Price (weighted average) INR 30,215/sq m (INR 2,807/sq ft); YoY -3.1%",
+  "value": 2807,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sqft",
+  "period": "2020",
+  "period_start": "2020-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:297b57d1145427e8",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "weighted average residential price",
+  "definition": "Price (weighted average) INR 30,085/sq m (INR 2,795/sq ft)",
+  "value": 2795,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sqft",
+  "period": "H1 2020",
+  "period_start": "2020-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:6a23d3421cac2f89",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "weighted average residential price",
+  "definition": "Price (weighted average) INR 30,161/sq m (INR 2,802/sq ft); YoY 0.3%",
+  "value": 2802,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sqft",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:4b3d4da9cec698b7",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "unsold residential inventory (housing units)",
+  "definition": "Unsold inventory 2020; YoY +9%",
+  "value": 10494,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "2020",
+  "period_start": "2020-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:1d513c389747f461",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "unsold residential inventory (housing units)",
+  "definition": "Unsold inventory H1 2020",
+  "value": 9744,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2020",
+  "period_start": "2020-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:632460874a42ed7d",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "unsold residential inventory (housing units)",
+  "definition": "Unsold inventory H1 2021; YoY +28%",
+  "value": 12152,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:a871c91771d51b1f",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "quarters to sell (QTS)",
+  "definition": "QTS 2020 (H1 2020: 2.9; H1 2021: 5.2)",
+  "value": 3.6,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "quarters",
+  "period": "2020",
+  "period_start": "2020-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:da7d68092cb53ed0",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "quarters to sell (QTS)",
+  "definition": "QTS H1 2021",
+  "value": 5.2,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "quarters",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:a4bd7ba62b7aa920",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "age of unsold inventory",
+  "definition": "Age of unsold inventory 2020",
+  "value": 10.1,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "quarters",
+  "period": "2020",
+  "period_start": "2020-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:0d398e0efbb12301",
+  "geography": "Ahmedabad",
+  "locality": null,
+  "metric": "age of unsold inventory",
+  "definition": "Age of unsold inventory H1 2021 (H1 2020: 9.9)",
+  "value": 9.4,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "quarters",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:94e4e94542450395",
+  "geography": "Ahmedabad – Central micro-market",
+  "locality": null,
+  "metric": "unsold residential inventory (housing units)",
+  "definition": "Micro-market unsold inventory H1 2021; YoY 3%; QTS 6.4; age 8.9 quarters",
+  "value": 2028,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:332dbb22655fdf0e",
+  "geography": "Ahmedabad – East micro-market",
+  "locality": null,
+  "metric": "unsold residential inventory (housing units)",
+  "definition": "Micro-market unsold inventory H1 2021; YoY 3%; QTS 3.3; age 11.1 quarters",
+  "value": 1699,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:d236db4df413cf92",
+  "geography": "Ahmedabad – North micro-market",
+  "locality": null,
+  "metric": "unsold residential inventory (housing units)",
+  "definition": "Micro-market unsold inventory H1 2021; YoY 42%; QTS 1.7; age 7.6 quarters",
+  "value": 1314,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:3e7e9973e2500fe0",
+  "geography": "Ahmedabad – South micro-market",
+  "locality": null,
+  "metric": "unsold residential inventory (housing units)",
+  "definition": "Micro-market unsold inventory H1 2021; YoY 38%; QTS 15.9; age 12.1 quarters",
+  "value": 2760,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:0261e3ee8759cde3",
+  "geography": "Ahmedabad – West micro-market",
+  "locality": null,
+  "metric": "unsold residential inventory (housing units)",
+  "definition": "Micro-market unsold inventory H1 2021; YoY 48%; QTS 7.6; age 8.4 quarters",
+  "value": 4683,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "units",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:765bea4b0f2de279",
+  "geography": "Ambavadi",
+  "locality": null,
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2021 (INR/sq ft), Central micro market; 12-month change 1%, 6-month change 0%",
+  "value": null,
+  "value_min": 5900,
+  "value_max": 6400,
+  "extra": {
+   "change_12m_pct": 1,
+   "change_6m_pct": 0,
+   "micro_market": "Central"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:14f2b7b91d551cf4",
+  "geography": "Navrangpura",
+  "locality": "Navrangpura",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2021 (INR/sq ft), Central micro market; 12-month change -2%, 6-month change -1%",
+  "value": null,
+  "value_min": 5000,
+  "value_max": 6000,
+  "extra": {
+   "change_12m_pct": -2,
+   "change_6m_pct": -1,
+   "micro_market": "Central"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:381739cfb711ea32",
+  "geography": "Nikol",
+  "locality": "Nikol",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2021 (INR/sq ft), East micro market; 12-month change 2%, 6-month change 1%",
+  "value": null,
+  "value_min": 1500,
+  "value_max": 2850,
+  "extra": {
+   "change_12m_pct": 2,
+   "change_6m_pct": 1,
+   "micro_market": "East"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:5f137c54c5e0c812",
+  "geography": "Vastral",
+  "locality": "Vastral",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2021 (INR/sq ft), East micro market; 12-month change 3%, 6-month change 2%",
+  "value": null,
+  "value_min": 1800,
+  "value_max": 2500,
+  "extra": {
+   "change_12m_pct": 3,
+   "change_6m_pct": 2,
+   "micro_market": "East"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:7b43528147ac7b52",
+  "geography": "Chandkheda",
+  "locality": "Chandkheda",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2021 (INR/sq ft), North micro market; 12-month change 2%, 6-month change 1%",
+  "value": null,
+  "value_min": 2400,
+  "value_max": 3400,
+  "extra": {
+   "change_12m_pct": 2,
+   "change_6m_pct": 1,
+   "micro_market": "North"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:dc40dc6ccdd2a9c5",
+  "geography": "Motera",
+  "locality": "Motera",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2021 (INR/sq ft), North micro market; 12-month change 1%, 6-month change 0%",
+  "value": null,
+  "value_min": 3000,
+  "value_max": 4200,
+  "extra": {
+   "change_12m_pct": 1,
+   "change_6m_pct": 0,
+   "micro_market": "North"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:16ba5557fcc63b31",
+  "geography": "Aslali Circle",
+  "locality": "Aslali",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2021 (INR/sq ft), South micro market; 12-month change -1%, 6-month change 0%",
+  "value": null,
+  "value_min": 1200,
+  "value_max": 1500,
+  "extra": {
+   "change_12m_pct": -1,
+   "change_6m_pct": 0,
+   "micro_market": "South"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:439f7f85b45445d5",
+  "geography": "Vatwa",
+  "locality": null,
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2021 (INR/sq ft), South micro market; 12-month change -2%, 6-month change -1%",
+  "value": null,
+  "value_min": 1000,
+  "value_max": 2000,
+  "extra": {
+   "change_12m_pct": -2,
+   "change_6m_pct": -1,
+   "micro_market": "South"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:612319ea3e301972",
+  "geography": "Bopal",
+  "locality": "Bopal",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2021 (INR/sq ft), West micro market; 12-month change 2%, 6-month change 1%",
+  "value": null,
+  "value_min": 3200,
+  "value_max": 3400,
+  "extra": {
+   "change_12m_pct": 2,
+   "change_6m_pct": 1,
+   "micro_market": "West"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
+   "type": "other",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:ba845b21de771b59",
+  "geography": "Prahlad Nagar",
+  "locality": "Prahlad Nagar",
+  "metric": "residential price range",
+  "definition": "Residential price movement in select locations: price range in H1 2021 (INR/sq ft), West micro market; 12-month change 2%, 6-month change 0%",
+  "value": null,
+  "value_min": 5500,
+  "value_max": 5700,
+  "extra": {
+   "change_12m_pct": 2,
+   "change_6m_pct": 0,
+   "micro_market": "West"
+  },
+  "unit": "INR per sqft",
+  "period": "H1 2021",
+  "period_start": "2021-01-01",
+  "publisher": "Knight Frank",
+  "published_on": "2021-07-01",
+  "source": {
+   "url": "https://content.knightfrank.com/research/2275/documents/en/india-real-estate-residential-market-january-june-2021-indian-real-estate-residential-office-8243.pdf",
+   "name": "Knight Frank India Real Estate Residential Market January–June 2021 (PDF)",
    "type": "other",
    "retrieved": "2026-12-10",
    "fields": [

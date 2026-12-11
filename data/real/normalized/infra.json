@@ -2930,5 +2930,1038 @@
     ]
    }
   ]
+ },
+ {
+  "ingest_key": "infra:c1909b313206b91b",
+  "name": "SP Ring Road six-laning (AUDA)",
+  "kind": "road",
+  "status": "under_construction",
+  "status_as_of": "2026-11-16",
+  "details": "79-km Sardar Patel Ring Road widening from 4 to 6 lanes by AUDA; ~Rs 2,200 crore (Rs 2,189.17 cr incl. GST) under Hybrid Annuity Model; eastern section 37 km (~Rs 747 cr), western 39.254 km (~Rs 877 cr). 20% physical work complete as of 2026-11-16; completion expected within ~2 years. Includes underpasses at Bhat, Chiloda, Aslali circles; 3-lane Sabarmati bridges at Kamod and Bhat; underpass at Tragad; vehicular underpass at Bhakti Circle, Nikol; service roads widened to 3-4 lanes.",
+  "locality": "SP Ring Road",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/11/16/sp-ring-road-6-laning-20-work-on-%E2%82%B92200-crore-project-complete/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "length",
+     "cost",
+     "progress",
+     "components"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/07/15/after-cable-stayed-bridge-bhat-circle-to-get-long-pending-underpass/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "bhat_underpass",
+     "tenders_approved"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:695782555dd9f5cf",
+  "name": "Bhat Circle (Rajasthan Circle) cable-stayed flyover",
+  "kind": "bridge",
+  "status": "operational",
+  "status_as_of": "2026-07-06",
+  "details": "1.48 km cable-stayed flyover, ~Rs 175 crore, R&B Dept + AUDA cost-shared equally; opened to traffic 2026-07-05 by CM. Same day: launch of Rs 48-crore additional bridge over Narmada Main Canal between Koba Circle and Bhat Circle (widening 6-lane to 12-lane).",
+  "locality": "Koba",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/07/05/six-lane-bhat-circle-cable-stayed-bridge-on-gandhinagar-ahmedabad-airport-road-opens-for-traffic/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "length",
+     "cost",
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://swarajyamag.com/news-brief/ahmedabad-cm-bhupendra-patel-inaugurates-states-first-urban-cable-stayed-flyover-at-bhat-circle",
+    "name": "Swarajya",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening_date",
+     "cost"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:35ac5c6cad755818",
+  "name": "Narmada Main Canal bridge widening, Koba Circle-Bhat Circle",
+  "kind": "bridge",
+  "status": "approved",
+  "status_as_of": "2026-07-05",
+  "details": "Rs 48-crore project approved by state govt to add a 3-lane bridge on either side of the existing 6-lane canal bridge (to 12 lanes); project launched 2026-07-05.",
+  "locality": "Koba",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/07/05/six-lane-bhat-circle-cable-stayed-bridge-on-gandhinagar-ahmedabad-airport-road-opens-for-traffic/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "cost",
+     "scope",
+     "launch_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:ba09497a89d23cc8",
+  "name": "ISKCON-Sanand elevated corridor, SG Highway",
+  "kind": "road",
+  "status": "operational",
+  "status_as_of": "2026-11-09",
+  "details": "4.03 km 6-lane elevated corridor (2,940 m viaduct + 1,090 m approaches), Rs 464 crore, built by MoRTH/NHAI; passes over Karnavati Club, Prahladnagar, YMCA junctions; inaugurated by Amit Shah and opened 2026-11-09.",
+  "locality": "Prahlad Nagar",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/11/09/ahmedabad-6-lane-iskcon-sanand-elevated-corridor-on-sg-highway-opens-to-public/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "length",
+     "cost",
+     "opening_date"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/11/09/amit-shah-inaugurates-sg-highway-flyover-other-amc-projects-worth-rs-1024-crore-in-ahmedabad/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "inauguration"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:cd2ddc0098c19900",
+  "name": "Sattadhar (Satadhar) junction flyover, Ghatlodiya",
+  "kind": "bridge",
+  "status": "operational",
+  "status_as_of": "2026-04-28",
+  "details": "Four-lane AMC flyover inaugurated 2026-03-29 by CM. Sources differ: DeshGujarat (pre-opening) 975 m x 16.5 m, est. Rs 103.63 crore, construction began 2023; IANS ~936 m x 16.60 m, ~Rs 90 crore.",
+  "locality": "Sola",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/03/28/ahmedabad-to-get-key-flyover-bridge-on-march-29/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "length",
+     "cost",
+     "agency"
+    ]
+   },
+   {
+    "url": "https://ianslive.in/satadhar-flyover-eases-congestion-boosts-western-connectivity-in-ahmedabad--20260428155246",
+    "name": "IANS",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "inauguration_date",
+     "length",
+     "cost"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:b7d40536c4c80cfc",
+  "name": "Vadaj Junction flyover (Ashram Road)",
+  "kind": "bridge",
+  "status": "operational",
+  "status_as_of": "2026-09-26",
+  "details": "AMC four-lane flyover with two branches: Usmanpura-Ranip (~700 m, 15 m wide) and Usmanpura-Gandhi Ashram (~365 m, 5.5 m). Inaugurated by CM in Sept 2026 (Construction World: 2026-09-23; DeshGujarat 2026-09-23 said inauguration 'Thursday' i.e. 2026-09-24). Cost reported inconsistently: Rs 107 cr / Rs 127.92 cr (DeshGujarat), Rs 620 mn (Construction World).",
+  "locality": "Usmanpura",
+  "sources": [
+   {
+    "url": "https://www.constructionworld.in/amp/transport-infrastructure/highways-and-roads-infrastructure/vadaj-overbridge-and-makarba-bridge-open-in-ahmedabad/97734",
+    "name": "Construction World",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "opening",
+     "dimensions",
+     "cost"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/09/23/rs-583-85-crore-civic-projects-to-be-launched-in-ahmedabad-on-sept-24/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "cost",
+     "inauguration_schedule"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/08/17/rs-107-crore-vadaj-flyover-ready-in-ahmedabad-opening-expected-in-september/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "dimensions",
+     "cost"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:419e3e117083b507",
+  "name": "Makarba railway overbridge (LC-24, Ahmedabad-Botad line)",
+  "kind": "bridge",
+  "status": "operational",
+  "status_as_of": "2026-09-26",
+  "details": "Four-lane ROB >800 m across Ahmedabad-Botad railway line; Rs 98.6 crore (Rs 986 mn); construction began 2023-09-30; inaugurated by CM Sept 2026 (~18 months behind schedule).",
+  "locality": "Makarba",
+  "sources": [
+   {
+    "url": "https://www.constructionworld.in/amp/transport-infrastructure/highways-and-roads-infrastructure/vadaj-overbridge-and-makarba-bridge-open-in-ahmedabad/97734",
+    "name": "Construction World",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "length",
+     "cost",
+     "dates"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/09/23/rs-583-85-crore-civic-projects-to-be-launched-in-ahmedabad-on-sept-24/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "cost",
+     "LC-24"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:5a30a0596416b711",
+  "name": "Bhaijipura Junction flyover, Gandhinagar-Koba-Airport Road",
+  "kind": "bridge",
+  "status": "approved",
+  "status_as_of": "2026-03-31",
+  "details": "Foundation stone laid by PM on 2026-03-31; parking planned beneath the elevated structure.",
+  "locality": "Koba",
+  "sources": [
+   {
+    "url": "https://swarajyamag.com/amp/story/news-brief/pm-modi-inaugurates-ahmedabaddholera-expressway-lays-foundation-for-key-highway-and-flyover-projects-across-gujarat",
+    "name": "Swarajya",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "foundation_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:42f3c6ede5d8d294",
+  "name": "Sabarmati Riverfront Phase-II (Dafnala - Indira Bridge)",
+  "kind": "other",
+  "status": "under_construction",
+  "status_as_of": "2026-10-05",
+  "details": "5.5 km river stretch, 11 km both banks; est. Rs 1,285 crore; 82% overall work complete (retaining wall & infra Rs 399.39 cr package 89.5%) as of 2026-10-05; scheduled completion December 2027. CM reviewed 2026-11-16.",
+  "locality": "Sabarmati",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/10/05/sabarmati-riverfront-phase-ii-82-work-completed-entire-phase-expected-by-december-2027/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "length",
+     "cost",
+     "progress",
+     "target"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/11/16/gujarat-cm-reviews-progress-of-sabarmati-riverfront-phases-2-and-3/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "extent",
+     "review"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:d501e192acc1c857",
+  "name": "Sabarmati Riverfront Phase-III (Indira Bridge - Narmada Main Canal)",
+  "kind": "other",
+  "status": "under_construction",
+  "status_as_of": "2026-10-05",
+  "details": "~5 km stretch, 10 km both banks; est. Rs 1,000 crore; 17% complete as of 2026-10-05; target 2028-29; bank roads (Rs 180 cr) 9.75%. With Phases 2-3 riverfront to total 40 km along both banks (DeshGujarat 2026-11-16).",
+  "locality": "Sabarmati",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/10/05/sabarmati-riverfront-phase-ii-82-work-completed-entire-phase-expected-by-december-2027/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "cost",
+     "progress",
+     "target"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/11/16/gujarat-cm-reviews-progress-of-sabarmati-riverfront-phases-2-and-3/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "extent"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:37ceda124e6e0956",
+  "name": "Acher - Camp Sadar Bazar six-lane barrage-cum-bridge (Sabarmati)",
+  "kind": "bridge",
+  "status": "under_construction",
+  "status_as_of": "2026-10-05",
+  "details": "1,048 m six-lane barrage-cum-bridge with 3.5 m automatic inflatable rubber barrage; Rs 293.42 crore; ~35.25% complete as of 2026-10-05.",
+  "locality": "Sabarmati",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/10/05/sabarmati-riverfront-phase-ii-82-work-completed-entire-phase-expected-by-december-2027/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "length",
+     "cost",
+     "progress"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:7d47dcc57d3a54d9",
+  "name": "SVPI Airport New Integrated Terminal Building (NITB)",
+  "kind": "airport",
+  "status": "under_construction",
+  "status_as_of": "2026-09-23",
+  "details": "Construction began July 2026 (TOI via DeshGujarat); T3 demolition and excavation under way Sept 2026; est. >Rs 3,000 crore (per AERA submissions); target operational 2029-30; phased capacity to ~20 million pax/yr (vs ~10 million at T1/T2).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/07/27/work-starts-on-new-integrated-terminal-at-ahmedabad-airport/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "start",
+     "cost",
+     "target"
+    ]
+   },
+   {
+    "url": "https://deshgujarat.com/2026/09/23/ahmedabad-airport-expansion-t3-demolition-begins-for-new-integrated-terminal/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "progress",
+     "capacity"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:88956963b3d38b64",
+  "name": "Dholera International Airport",
+  "kind": "airport",
+  "status": "under_construction",
+  "status_as_of": "2026-11-03",
+  "details": "As of 2026-07-14 (Civil Aviation Minister): ~80% overall complete, terminal 75%, runway/taxiway/ATC complete; 25,000 sq m passenger terminal (2 mn pax/yr), 2,500 sq m cargo terminal; operations targeted Sept-Oct 2026. AAI signed O&M agreement with Dholera International Airport Co. Ltd (DIACL) on/around 2026-11-03, still described as 'upcoming'. No commercial-operations start found in sources read.",
+  "locality": "Dholera",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/07/14/dholera-airport-construction-work-80-complete-operations-targeted-by-september-october-minister/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "progress",
+     "capacity",
+     "target"
+    ]
+   },
+   {
+    "url": "https://indianmasterminds.com/news/aai-diacl-om-agreement-dholera-greenfield-airport-gujarat-247989/",
+    "name": "Indian Masterminds",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "O&M_agreement",
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:7935ea655707a21c",
+  "name": "Ahmedabad-Dholera Expressway",
+  "kind": "road",
+  "status": "operational",
+  "status_as_of": "2026-03-31",
+  "details": "109 km greenfield access-controlled 4-lane (expandable to 8) expressway, >Rs 5,100 crore in 4 packages; starts at SP Ring Road near Sarkhej; interchanges Sarkhej, Sindhrej (~km 22), Vejalaka (~km 48), Pipli (9.56 km link to Dholera airport), Ambli (DSIR). Trial operation for months before; inaugurated by PM 2026-03-31.",
+  "locality": "Sarkhej",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/03/30/pm-modi-to-inaugurate-ahmedabad-dholera-expressway-built-at-%e2%82%b95100-crore/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "length",
+     "cost",
+     "route",
+     "interchanges"
+    ]
+   },
+   {
+    "url": "https://swarajyamag.com/amp/story/news-brief/pm-modi-inaugurates-ahmedabaddholera-expressway-lays-foundation-for-key-highway-and-flyover-projects-across-gujarat",
+    "name": "Swarajya",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "inauguration_date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:113d51de18543651",
+  "name": "Ahmedabad BRTS (Janmarg)",
+  "kind": "other",
+  "status": "operational",
+  "status_as_of": "2026-02-12",
+  "details": "Operating ~380 buses incl. ~150 electric (ANI, 2026-02-12); ~330 buses operate daily; target 100% electric fleet by 2026-27. Network length not taken (AMC BRTS page unreachable from this session).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://newsable.asianetnews.com/amp/india/ahmedabads-brts-eyes-100-electric-fleet-ahead-of-commonwealth-games-articleshow-ts0kqg1",
+    "name": "Asianet Newsable (ANI)",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "fleet",
+     "electrification_target"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:4fe0c7fcb42c6c4b",
+  "name": "TP Scheme No. 457 (Godhavi) - preliminary",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2026-09-19",
+  "details": "TP scheme number 457; area Godhavi (AUDA); Preliminary TP scheme sanctioned by Gujarat UD&UH Dept under Sec. 65 GTPUD Act 1976 with modifications (e.g. FP 122 social infra 9,996->3,314 sq m; FP 109 sports 33,182->20,831 sq m; FP 108/1 deleted); area in KZ3 category for sports complex (CWG/Olympics context). Exact notification date not stated (reported 2026-09-19).",
+  "locality": "Godhavi",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/09/19/gujarat-govt-approves-preliminary-tp-scheme-457-for-godhavi-in-ahmedabad/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "sanction"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:b81144ddd13fb52f",
+  "name": "Paldi Extension (Fourth Modified) TP Scheme - final",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2026-05-30",
+  "details": "Final approval by Gujarat govt (UD&UH notification), with modifications to final plot area/purpose/configuration. TP number not stated in source.",
+  "locality": "Paldi",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/05/30/gujarat-govt-approves-key-tp-schemes-in-ahmedabad-surat-and-rajkot/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "scheme",
+     "stage"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:23895126ddb3c8c6",
+  "name": "Ambawadi TP Scheme",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2026-05-30",
+  "details": "Approved by Gujarat govt (final approval per DeshGujarat) with land reservations for social infrastructure/public use. TP number not stated.",
+  "locality": "Ambawadi",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/05/30/gujarat-govt-approves-key-tp-schemes-in-ahmedabad-surat-and-rajkot/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "scheme",
+     "stage"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:762024eadc2d48ef",
+  "name": "Virochannagar-Khoraj TP Scheme",
+  "kind": "other",
+  "status": "cancelled",
+  "status_as_of": "2026-05-30",
+  "details": "Proposed TP scheme rejected by Gujarat govt (reported 2026-05-30). AUDA list shows TP 142 Virochannagar-Khoraj-Chharodi-Dodar draft sanctioned 16/07/2020 (may or may not be the same scheme).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/05/30/gujarat-govt-approves-key-tp-schemes-in-ahmedabad-surat-and-rajkot/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "scheme",
+     "stage"
+    ]
+   },
+   {
+    "url": "https://auda.org.in/TPScheme.aspx",
+    "name": "AUDA TP Scheme page",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "sanction_dates"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:cf4b4db1cc92185e",
+  "name": "Preliminary TP Scheme No. 67 (Hansol-1) - variation",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2026-09-04",
+  "details": "State govt approved changes: 16,616 sq m plot reserved for urban forest; roads widened/realigned; new 9 m road; four 9 m roads removed; seven non-transferable parking plots.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/09/04/gujarat-govt-approves-changes-to-5-tp-schemes-in-ahmedabad-surat-navsari/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "modifications"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:6f9f8abc06870868",
+  "name": "TP Scheme No. 118 (Singarva) - variation",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2026-09-04",
+  "details": "State govt approved changes: two open-space plots (2,148 and 770 sq m) converted to urban forest; three commercial plots merged into one 11,637 sq m sale plot; parking reservations.",
+  "locality": "Nikol",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/09/04/gujarat-govt-approves-changes-to-5-tp-schemes-in-ahmedabad-surat-navsari/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "modifications"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:9b84b943dfa30293",
+  "name": "AUDA: revisions to 14 TP schemes approved by board (311th meeting)",
+  "kind": "other",
+  "status": "proposed",
+  "status_as_of": "2026-08-15",
+  "details": "AUDA board (311th meeting, reported 2026-08-15) approved revisions to 14 TP schemes paving way for final sanction, covering Kuvalda-Kanbha-Kathwada-Singarva, Visalpur, Barejadi-Nandej-Devdi, Nandej-Devdi, Kalol-Saij-Borisna, Atalpur, Aslali-Lambha, Dehgam, Sanathal-Telav, Muthiya-Bilasiya-Enasan, Chekhla-Godhavi-Garodia-Vansajada-Dhediya-Unali, Santej-Rakanpur. Pending state sanction.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/08/15/auda-proposes-four-new-tp-schemes-across-500-hectares/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "schemes",
+     "board_decision"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:69fade5faae87823",
+  "name": "AUDA: intention declared for 4 new TP schemes (~500 ha)",
+  "kind": "other",
+  "status": "proposed",
+  "status_as_of": "2026-08-15",
+  "details": "Intention declaration approved for four new TP schemes covering Dehgam, Godhavi, Kaneti, Sanand and Nidhrad; ~500 hectares total. Also 15 commercial plots in 6 TP schemes (Chandkheda, Bopal, Thaltej, Chandlodia-Gota) to be e-auctioned.",
+  "locality": "Godhavi",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/08/15/auda-proposes-four-new-tp-schemes-across-500-hectares/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "schemes",
+     "board_decision"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:b6cb8cfc8c0ff6a4",
+  "name": "TP Scheme No. 128/A (Rupavati) - draft",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2023-02-26",
+  "details": "TP scheme number 128/A; area Rupavati; draft TP scheme cleared by Gujarat govt on Sunday 2023-02-26 (article dated 2023-02-27) (AUDA draft scheme).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/govt-clears-11-tp-schemes-in-that-nine-for-ahmedabad/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:7a59f528406d8b1e",
+  "name": "TP Scheme No. 138/B (Rupavati-Vasodara) - draft",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2023-02-26",
+  "details": "TP scheme number 138/B; area Rupavati-Vasodara; draft TP scheme cleared by Gujarat govt on Sunday 2023-02-26 (article dated 2023-02-27) (AUDA draft scheme).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/govt-clears-11-tp-schemes-in-that-nine-for-ahmedabad/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:d0875a6e8d3a779f",
+  "name": "TP Scheme No. 92/B (Sarkhej-Okaf) - preliminary",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2023-02-26",
+  "details": "TP scheme number 92/B; area Sarkhej-Okaf; preliminary TP scheme cleared by Gujarat govt on Sunday 2023-02-26 (article dated 2023-02-27).",
+  "locality": "Sarkhej",
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/govt-clears-11-tp-schemes-in-that-nine-for-ahmedabad/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:eb06aa1685ea020b",
+  "name": "TP Scheme No. 105 (Vastral) - preliminary",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2023-02-26",
+  "details": "TP scheme number 105; area Vastral; preliminary TP scheme cleared by Gujarat govt on Sunday 2023-02-26 (article dated 2023-02-27).",
+  "locality": "Vastral",
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/govt-clears-11-tp-schemes-in-that-nine-for-ahmedabad/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:30452df41c13dd56",
+  "name": "TP Scheme No. 73 (Vinzhol) - preliminary",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2023-02-26",
+  "details": "TP scheme number 73; area Vinzhol; preliminary TP scheme cleared by Gujarat govt on Sunday 2023-02-26 (article dated 2023-02-27).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/govt-clears-11-tp-schemes-in-that-nine-for-ahmedabad/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:dd65e9923485af08",
+  "name": "TP Scheme No. 114 (Vastral-Ramol) - preliminary",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2023-02-26",
+  "details": "TP scheme number 114; area Vastral-Ramol; preliminary TP scheme cleared by Gujarat govt on Sunday 2023-02-26 (article dated 2023-02-27).",
+  "locality": "Vastral",
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/govt-clears-11-tp-schemes-in-that-nine-for-ahmedabad/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:87200ce1f74022c3",
+  "name": "TP Scheme No. 93/C (Gyaspur-Vejalpur) - preliminary",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2023-02-26",
+  "details": "TP scheme number 93/C; area Gyaspur-Vejalpur; preliminary TP scheme cleared by Gujarat govt on Sunday 2023-02-26 (article dated 2023-02-27).",
+  "locality": "Vejalpur",
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/govt-clears-11-tp-schemes-in-that-nine-for-ahmedabad/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:b89b20388e22bc66",
+  "name": "TP Scheme No. 65 (Saijpur-Bogha) - preliminary",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2023-02-26",
+  "details": "TP scheme number 65; area Saijpur-Bogha; preliminary TP scheme cleared by Gujarat govt on Sunday 2023-02-26 (article dated 2023-02-27).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/govt-clears-11-tp-schemes-in-that-nine-for-ahmedabad/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:64a30df8089e7821",
+  "name": "TP Scheme No. 66 (Saijpur-Bogha East) - preliminary",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2023-02-26",
+  "details": "TP scheme number 66; area Saijpur-Bogha East; preliminary TP scheme cleared by Gujarat govt on Sunday 2023-02-26 (article dated 2023-02-27).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/govt-clears-11-tp-schemes-in-that-nine-for-ahmedabad/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:01f9d701e3701d83",
+  "name": "TP Scheme No. 74 (Chandkheda-Zundal) - preliminary",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2023-01-16",
+  "details": "TP scheme number 74; area Chandkheda-Zundal; preliminary TP scheme cleared by Gujarat govt 'on Monday' (article dated 2023-01-18).",
+  "locality": "Zundal",
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/gujarat-government-clears-four-town-planning-schemes/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:11dc4536489bc83b",
+  "name": "TP Scheme No. 123/A (Naroda) - preliminary",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2023-01-16",
+  "details": "TP scheme number 123/A; area Naroda; preliminary TP scheme cleared by Gujarat govt 'on Monday' (article dated 2023-01-18).",
+  "locality": "Naroda",
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/gujarat-government-clears-four-town-planning-schemes/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:822ff38c058dfa9b",
+  "name": "TP Scheme No. 90 (Vinzol-2) - preliminary",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2023-01-16",
+  "details": "TP scheme number 90; area Vinzol-2; preliminary TP scheme cleared by Gujarat govt 'on Monday' (article dated 2023-01-18).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/gujarat-government-clears-four-town-planning-schemes/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:30c0a6dadf9e6f68",
+  "name": "TP Scheme No. 96/A (Hansol-Asarwa) - preliminary",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2023-01-16",
+  "details": "TP scheme number 96/A; area Hansol-Asarwa; preliminary TP scheme cleared by Gujarat govt 'on Monday' (article dated 2023-01-18).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/gujarat-government-clears-four-town-planning-schemes/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:b3f55f3cb35774d5",
+  "name": "TP Scheme No. 413 (Enasan-Muthiya-Bilasiya) - draft (AUDA)",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2022-09-05",
+  "details": "TP scheme number 413; area Enasan-Muthiya-Bilasiya; draft (AUDA) TP scheme cleared by Gujarat govt 'on Monday' (article dated 2022-09-06).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/gujarat-government-approves-tp-schemes-for-ahmedabad-surat/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   },
+   {
+    "url": "https://auda.org.in/TPScheme.aspx",
+    "name": "AUDA TP Scheme page",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "sanction_dates"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:8523e3cfa08d2231",
+  "name": "TP Scheme No. 54 (Ognaj) - final",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2022-09-05",
+  "details": "TP scheme number 54; area Ognaj; final TP scheme cleared by Gujarat govt 'on Monday' (article dated 2022-09-06).",
+  "locality": "Ognaj",
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/gujarat-government-approves-tp-schemes-for-ahmedabad-surat/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:d74cf1cd49bce915",
+  "name": "TP Scheme No. 68 (Kotarpur) - preliminary",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2022-09-05",
+  "details": "TP scheme number 68; area Kotarpur; preliminary TP scheme cleared by Gujarat govt 'on Monday' (article dated 2022-09-06).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/gujarat-government-approves-tp-schemes-for-ahmedabad-surat/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:7edcf60ed8fee5fe",
+  "name": "TP Scheme No. 35 (Jagatpur) - preliminary",
+  "kind": "other",
+  "status": "approved",
+  "status_as_of": "2022-09-05",
+  "details": "TP scheme number 35; area Jagatpur; preliminary TP scheme cleared by Gujarat govt 'on Monday' (article dated 2022-09-06).",
+  "locality": "Jagatpur",
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/gujarat-government-approves-tp-schemes-for-ahmedabad-surat/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_no",
+     "stage",
+     "date"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:f3dcbe9580d02eb2",
+  "name": "GIFT City expansion (+161 acres: riverfront reclamation + Shahpur govt land)",
+  "kind": "business_park",
+  "status": "proposed",
+  "status_as_of": "2026-04-29",
+  "details": "Plan to add 161 acres to existing 1,065-acre GIFT City (total >1,220 acres): ~31 ha reclaimed via Sabarmati Riverfront (separate master plan) and ~85 acres govt land near Shahpur village being allocated; revised master plan to be submitted to state govt within ~4 months (per BusinessLine via DeshGujarat). Replaces rolled-back 2023 proposal of >2,300 acres. ~1.24 mn sq m commercial and 2.36 mn sq m residential space expected to complete in 2026.",
+  "locality": "GIFT City",
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2026/04/29/gift-city-to-expand-by-161-acres-via-riverfront-reclamation-govt-land-allocation/",
+    "name": "DeshGujarat",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area",
+     "components",
+     "status"
+    ]
+   }
+  ]
  }
 ]

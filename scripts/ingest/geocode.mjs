@@ -95,7 +95,7 @@ for (const p of projects) {
   }
   if (!g && p.name) {
     const res = (await nominatim(`${p.name}${p.locality ? `, ${p.locality}` : ''}`)) ?? [];
-    const hit = res.find((r) => similarity(r.name, p.name) >= 0.67 && !['highway', 'place', 'boundary'].includes(r.category) && (!L || dist(L, r) < 8));
+    const hit = res.find((r) => similarity(r.name, p.name) >= 0.67 && !['highway', 'place', 'boundary'].includes(r.category) && (L ? dist(L, r) < 8 : (normName(r.name) === normName(p.name) && normName(p.name).split(' ').length >= 2)));
     if (hit) g = { lat: hit.lat, lon: hit.lon, accuracy: hit.category === 'building' ? 'exact_building' : 'project_site', source: 'osm_named_feature', note: `OSM ${hit.osm} "${hit.name}" (${hit.category}/${hit.type})` };
   }
   if (!g && p.address && L && !/^\s*$/.test(p.address)) {
@@ -107,7 +107,7 @@ for (const p of projects) {
     }
   }
   if (!g && L) g = { lat: L.lat, lon: L.lon, accuracy: 'locality', source: 'locality_reference_point', note: ['SG Highway', 'SP Ring Road'].includes(L.name) ? `Only the ${L.name} corridor is known — shown at a reference point on the corridor; exact site unknown` : `Placed at the ${L.name} locality reference point — exact site unknown` };
-  if (g && L && g.accuracy !== 'locality' && !['SG Highway', 'SP Ring Road'].includes(L.name) && dist(L, g) > 12) { g.note = `${g.note ?? ''} · ⚠ ${dist(L, g).toFixed(1)} km from stated locality ${L.name}`; stats.flagged++; }
+  if (g && L && g.accuracy !== 'locality' && !['SG Highway', 'SP Ring Road'].includes(L.name) && dist(L, g) > 12) { g.note = `${g.note ?? ''} · ⚠ ${dist(L, g).toFixed(1)} km from stated locality ${L.name} — location conflict, shown as approximate`; g.accuracy = 'approximate_address'; (p.conflicts ??= []).push({ field: 'location', chosen: `${g.lat},${g.lon}`, chosen_source: g.source, others: [{ value: L.name, type: 'stated locality' }], reason: 'map pin and stated locality disagree by >12 km; pin kept, precision downgraded' }); stats.flagged++; }
   p.geo = g ?? { accuracy: 'unverified', note: 'No locality or location evidence — not published on the map' };
   stats[p.geo.accuracy]++;
 }

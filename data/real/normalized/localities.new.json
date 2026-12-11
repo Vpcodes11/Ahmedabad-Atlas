@@ -1,1 +1,83 @@
-[]
+[
+ {
+  "name": "Shahibaug",
+  "slug": "shahibaug",
+  "lon": 72.5965538,
+  "lat": 23.0556364,
+  "osm": "node/3335579004",
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Ashram Road",
+  "slug": "ashram-road",
+  "lon": 72.5682748,
+  "lat": 23.0182638,
+  "osm": "way/1258102000",
+  "category": "highway/primary",
+  "existing": false
+ },
+ {
+  "name": "Randesan",
+  "slug": "randesan",
+  "lon": 72.6473026,
+  "lat": 23.1791128,
+  "osm": "way/1317807977",
+  "category": "building/train_station",
+  "existing": false
+ },
+ {
+  "name": "Ambawadi",
+  "slug": "ambawadi",
+  "lon": 72.5490834,
+  "lat": 23.0226117,
+  "osm": "node/4487963613",
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Vejalpur",
+  "slug": "vejalpur",
+  "lon": 72.5208415,
+  "lat": 23.0069372,
+  "osm": "node/4485345489",
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Usmanpura",
+  "slug": "usmanpura",
+  "lon": 72.5672615,
+  "lat": 23.0494863,
+  "osm": "node/4486254296",
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Ellisbridge",
+  "slug": "ellisbridge",
+  "lon": 72.5602628,
+  "lat": 23.0231657,
+  "osm": "way/1408264482",
+  "category": "club/social",
+  "existing": false
+ },
+ {
+  "name": "Kudasan",
+  "slug": "kudasan",
+  "lon": 72.6234269,
+  "lat": 23.1704419,
+  "osm": "node/9522559521",
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Vavol",
+  "slug": "vavol",
+  "lon": 72.6221356,
+  "lat": 23.2276443,
+  "osm": "way/141607162",
+  "category": "natural/water",
+  "existing": false
+ }
+]
