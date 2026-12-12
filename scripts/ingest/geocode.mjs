@@ -64,9 +64,9 @@ const PLUS_RE = /\b([23456789CFGHJMPQRVWX]{4,8}\+[23456789CFGHJMPQRVWX]{2,3})\b/
 const ownerUrl = process.env.DATABASE_URL_OWNER; const db = new pg.Client({ connectionString: ownerUrl, ssl: /sslmode=require|render\.com|neon\.tech|supabase/.test(ownerUrl ?? '') ? { rejectUnauthorized: false } : undefined }); await db.connect();
 const seedSlugs = new Set(Object.keys(JSON.parse(fs.readFileSync('data/raw/nominatim_localities.json', 'utf8'))));
 const dbLocs = (await db.query(`SELECT name, slug, ST_X(centroid) lon, ST_Y(centroid) lat, osm_ref, description FROM localities`)).rows;
-const loc = new Map(dbLocs.map((r) => [r.name.toLowerCase(), { name: r.name, slug: r.slug, lon: +r.lon, lat: +r.lat, existing: true }]));
+const loc = new Map(dbLocs.filter((r) => seedSlugs.has(r.slug) || dist({ lat: 23.03, lon: 72.57 }, { lat: +r.lat, lon: +r.lon }) <= 40).map((r) => [r.name.toLowerCase(), { name: r.name, slug: r.slug, lon: +r.lon, lat: +r.lat, existing: true }]));
 // localities added by earlier pipeline runs must also ship with the dataset (other databases may not have them yet)
-const carried = dbLocs.filter((r) => !seedSlugs.has(r.slug)).map((r) => ({ name: r.name, slug: r.slug, lon: +r.lon, lat: +r.lat, osm: r.osm_ref, category: (r.description?.match(/OSM feature \(([^)]+)\)/) ?? [])[1] ?? 'place', existing: true }));
+const carried = dbLocs.filter((r) => !seedSlugs.has(r.slug) && dist({ lat: 23.03, lon: 72.57 }, { lat: +r.lat, lon: +r.lon }) <= (r.name === 'Dholera' ? 120 : 40)).map((r) => ({ name: r.name, slug: r.slug, lon: +r.lon, lat: +r.lat, osm: r.osm_ref, category: (r.description?.match(/OSM feature \(([^)]+)\)/) ?? [])[1] ?? 'place', existing: true }));
 await db.end();
 const projects = JSON.parse(fs.readFileSync(`${N}/projects.json`, 'utf8'));
 const land = JSON.parse(fs.readFileSync(`${N}/land.json`, 'utf8'));
@@ -76,7 +76,8 @@ for (const name of wanted) {
   if (loc.has(name.toLowerCase())) continue;
   if (!LOCALITIES.some(([n]) => n === name)) continue; // only canonical names get auto-created
   const res = (await nominatim(`${name}, ${name === 'GIFT City' || /Kudasan|Sargasan|Raysan|Randesan|Koba|Bhat|Vavol/.test(name) ? 'Gandhinagar' : 'Ahmedabad'}, Gujarat`)) ?? [];
-  const pick = res.find((r) => ['place', 'boundary'].includes(r.category) && similarity(r.name, name) >= 0.5) ?? res.find((r) => similarity(r.name, name) >= 0.5);
+  const near = (r) => dist({ lat: 23.03, lon: 72.57 }, r) <= (name === 'Dholera' ? 120 : 40); // reject same-named villages elsewhere in Gujarat
+  const pick = res.find((r) => near(r) && ['place', 'boundary'].includes(r.category) && similarity(r.name, name) >= 0.5) ?? res.find((r) => near(r) && similarity(r.name, name) >= 0.5);
   if (pick) { const l = { name, slug: slugify(name), lon: pick.lon, lat: pick.lat, osm: pick.osm, category: `${pick.category}/${pick.type}`, existing: false }; loc.set(name.toLowerCase(), l); newLocalities.push(l); }
 }
 

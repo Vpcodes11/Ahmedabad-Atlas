@@ -54,8 +54,18 @@ try {
   for (const l of newLocs) {
     const r = await q(`INSERT INTO localities(city_id,slug,name,kind,centroid,boundary_kind,osm_ref,source_id,source_url,retrieved_on,verification,confidence,description)
       VALUES ($1,$2,$3,'suburb',ST_SetSRID(ST_MakePoint($4,$5),4326),'none',$6,(SELECT id FROM data_sources WHERE code='nominatim'),$7,current_date,'user_submitted','medium',$8)
-      ON CONFLICT (slug) DO NOTHING RETURNING id`, [city, l.slug, l.name, l.lon, l.lat, l.osm, l.osm ? `https://www.openstreetmap.org/${l.osm}` : null, `Reference point from OSM feature (${l.category}); added by the data pipeline.`]);
+      ON CONFLICT (slug) DO UPDATE SET centroid=EXCLUDED.centroid, osm_ref=EXCLUDED.osm_ref, source_url=EXCLUDED.source_url WHERE localities.description LIKE '%added by the data pipeline%' RETURNING id`, [city, l.slug, l.name, l.lon, l.lat, l.osm, l.osm ? `https://www.openstreetmap.org/${l.osm}` : null, `Reference point from OSM feature (${l.category}); added by the data pipeline.`]);
     if (r.rowCount) stats.localities_added++;
+  }
+  // remove pipeline-added localities that resolved to a same-named place far outside the region
+  const bad = (await q(`SELECT id FROM localities WHERE description LIKE '%added by the data pipeline%' AND name <> 'Dholera'
+    AND ST_Distance(centroid::geography, ST_SetSRID(ST_MakePoint(72.57,23.03),4326)::geography) > 40000`)).rows.map((r) => r.id);
+  if (bad.length) {
+    await q('UPDATE projects SET locality_id = NULL WHERE locality_id = ANY($1)', [bad]);
+    await q('UPDATE land_parcels SET locality_id = NULL WHERE locality_id = ANY($1)', [bad]);
+    await q('UPDATE tp_schemes SET locality_id = NULL WHERE locality_id = ANY($1)', [bad]);
+    await q('UPDATE market_observations SET locality_id = NULL WHERE locality_id = ANY($1)', [bad]);
+    stats.bad_localities_removed = (await q('DELETE FROM localities WHERE id = ANY($1)', [bad])).rowCount;
   }
   await q(`UPDATE localities l SET jurisdiction = CASE WHEN EXISTS (SELECT 1 FROM admin_boundaries b WHERE b.kind='municipal_limit' AND ST_Intersects(b.geom,l.centroid)) THEN 'amc_ward_dataset' ELSE 'outside_mapped_amc' END,
     jurisdiction_note = CASE WHEN EXISTS (SELECT 1 FROM admin_boundaries b WHERE b.kind='municipal_limit' AND ST_Intersects(b.geom,l.centroid)) THEN 'Falls inside the DataMeet AMC ward polygons (dataset vintage unknown).' ELSE 'Outside the mapped AMC ward polygons; verify jurisdiction locally.' END
@@ -166,7 +176,7 @@ try {
   await q(`DELETE FROM market_observations WHERE ingest_key LIKE 'mkt:%' AND NOT (ingest_key = ANY($1))`, [market.map((m) => m.ingest_key)]);
   for (const m of market) {
     const r = await q(`INSERT INTO market_observations(ingest_key,geography,locality_id,metric,definition,value,value_min,value_max,extra,unit,period,period_start,publisher,published_on,source_url,source_name,retrieved_on,notes)
-      VALUES ($1,$2,(SELECT id FROM localities WHERE lower(name)=lower($3)),$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18) ON CONFLICT (ingest_key) DO NOTHING`,
+      VALUES ($1,$2,(SELECT id FROM localities WHERE lower(name)=lower($3)),$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18) ON CONFLICT (ingest_key) DO UPDATE SET period_start=EXCLUDED.period_start, published_on=EXCLUDED.published_on, definition=EXCLUDED.definition, extra=EXCLUDED.extra, locality_id=EXCLUDED.locality_id`,
       [m.ingest_key, m.geography, m.locality, m.metric, m.definition, m.value, m.value_min ?? null, m.value_max ?? null, JSON.stringify(m.extra ?? {}), m.unit, m.period, m.period_start, m.publisher, m.published_on, m.source.url, m.source.name, m.source.retrieved, m.notes]);
     stats.market += r.rowCount;
   }

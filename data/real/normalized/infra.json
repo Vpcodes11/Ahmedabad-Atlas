@@ -1,5 +1,551 @@
 [
  {
+  "ingest_key": "infra:a7c47bc7c04b6110",
+  "name": "GIDC Vatva Industrial Estate",
+  "kind": "industrial_estate",
+  "status": "operational",
+  "status_as_of": "2010-06-08",
+  "details": "GIDC estate set up in 1968 (SME Times, 2010); area 527 ha per GIDB 'Major GIDC Industrial Estates' table (listed as 'Vatwa'). Article describes ~85% micro & small units, dyeing cluster, CETP serving 600+ units; AMC-VIA infrastructure MoU 18 June 2005.",
+  "locality": "Vatva",
+  "sources": [
+   {
+    "url": "https://smetimes.tradeindia.com/smetimes/in-depth/2010/Jun/08/vatva-industrial-estate-a-success-story-led-by-smes14462.html",
+    "name": "SME Times",
+    "type": "news",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "status",
+     "details"
+    ]
+   },
+   {
+    "url": "https://gidb.org/industrial-parks-current-scenario",
+    "name": "Gujarat Infrastructure Development Board (GIDB)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:8a6df0bf26324441",
+  "name": "GIDC Naroda Industrial Estate",
+  "kind": "industrial_estate",
+  "status": "operational",
+  "status_as_of": "2026-12-12",
+  "details": "Area 367 ha per GIDB 'Major GIDC Industrial Estates' table. Wikipedia (Naroda article) describes the Naroda GIDC industrial park as hosting national and multinational firms; GIDC article lists Naroda among chemical estates. status_as_of = date Wikipedia was read (present-tense description).",
+  "locality": "Naroda",
+  "sources": [
+   {
+    "url": "https://gidb.org/industrial-parks-current-scenario",
+    "name": "Gujarat Infrastructure Development Board (GIDB)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "details"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Naroda",
+    "name": "Wikipedia (Naroda)",
+    "type": "other",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "status"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Gujarat_Industrial_Development_Corporation",
+    "name": "Wikipedia (GIDC article, notified areas table citing GIDC)",
+    "type": "other",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:1727ecd2adba189d",
+  "name": "GIDC Electronics Estate, Gandhinagar",
+  "kind": "industrial_estate",
+  "status": "unknown",
+  "status_as_of": "2026-12-12",
+  "details": "Listed as 'Gandhinagar (Elect)' with area 247 ha in GIDB 'Major GIDC Industrial Estates' table; Wikipedia GIDC article mentions an electronics estate at Gandhinagar.",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://gidb.org/industrial-parks-current-scenario",
+    "name": "Gujarat Infrastructure Development Board (GIDB)",
+    "type": "regulator",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "name",
+     "details"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Gujarat_Industrial_Development_Corporation",
+    "name": "Wikipedia (GIDC article, notified areas table citing GIDC)",
+    "type": "other",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:2e573522b5ba8ca7",
+  "name": "GIDC Chhatral Industrial Estate (Notified Area)",
+  "kind": "industrial_estate",
+  "status": "unknown",
+  "status_as_of": "2026-12-12",
+  "details": "GIDC notified area 188.99 ha, notification date 06-09-1993 (Wikipedia table citing GIDC Notified Areas). Notified Area office: Plot-1501/D, Nr. S.U.C Building, Phase-2, G.I.D.C. Chhatral (N.G) - 382729 (Director of Notified Areas, GIDC).",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://notifiedarea.org/NotifiedAreas.aspx?estate=Chhatral",
+    "name": "Director of Notified Areas (GIDC)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Gujarat_Industrial_Development_Corporation",
+    "name": "Wikipedia (GIDC article, notified areas table citing GIDC)",
+    "type": "other",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:fed980b5ec33513f",
+  "name": "GIDC Kalol (N.G.) Industrial Estate (Notified Area)",
+  "kind": "industrial_estate",
+  "status": "unknown",
+  "status_as_of": "2026-12-12",
+  "details": "GIDC notified area 55.30 ha, notification date 07-09-1993 (Wikipedia table citing GIDC). Notified Area office: Plot No. H-6-1, Nr. Water tank, Opp. Swaminarayan Gurukul, Ahmedabad-Mehsana Highway Road, GIDC Estate, Kalol (N.G.), Dist. Gandhinagar 382721.",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://notifiedarea.org/NotifiedAreas.aspx?estate=Kalol-NG",
+    "name": "Director of Notified Areas (GIDC)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Gujarat_Industrial_Development_Corporation",
+    "name": "Wikipedia (GIDC article, notified areas table citing GIDC)",
+    "type": "other",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:94b6d8b7eef527ff",
+  "name": "GIDC Sanand industrial area (land acquisition)",
+  "kind": "industrial_estate",
+  "status": "unknown",
+  "status_as_of": "2026-12-12",
+  "details": "Wikipedia (Sanand): GIDC has acquired 5000 acres of land in and around Sanand for future use by industries; GIDC notified six villages for acquisition after the Tata Nano deal. GIDC's own Sanand estate PDFs could not be fetched (site blocked).",
+  "locality": "Sanand",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sanand",
+    "name": "Wikipedia (Sanand)",
+    "type": "other",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:1f4c41cf7f723b06",
+  "name": "Zydus Infrastructure Pvt Ltd SEZ (Pharmaceuticals), Matoda",
+  "kind": "industrial_estate",
+  "status": "operational",
+  "status_as_of": "2026-03-31",
+  "details": "Pharmaceuticals SEZ; developer Zydus Infrastructure Private Limited; location Village Matoda, Sari and Chachanvadi Vasna on NH 8-A, Taluk Sanand, District Ahmedabad. Notified area: 48.83 (add 1.4585/64.4823/de-notified 22.9187) = 91.8521 ha; notification dates 28 Sep 2006 / 5 Oct 2016 / 4 Sep 2017 / 29 Nov 2024.",
+  "locality": "Sanand",
+  "sources": [
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/operational_SEZ/Operational%20SEZs%20in%20India%20277.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Operational SEZs (upto 31.03.2026)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "status",
+     "details"
+    ]
+   },
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/notifed/Notified%20SEZs%20UPDATED.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Notified SEZs (as on 18.03.2025)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:9c7c6ff08d8e24c4",
+  "name": "GIDC IT/ITES SEZ, Gandhinagar Electronic Estate",
+  "kind": "business_park",
+  "status": "operational",
+  "status_as_of": "2026-03-31",
+  "details": "IT/ITES SEZ; developer Gujarat Industrial Development Corporation; 28 ha; notified 13 Dec 2006.",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/operational_SEZ/Operational%20SEZs%20in%20India%20277.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Operational SEZs (upto 31.03.2026)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "status",
+     "details"
+    ]
+   },
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/notifed/Notified%20SEZs%20UPDATED.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Notified SEZs (as on 18.03.2025)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:0a94867be6d96cd0",
+  "name": "GIDC Textiles SEZ, Ahmedabad",
+  "kind": "industrial_estate",
+  "status": "operational",
+  "status_as_of": "2026-03-31",
+  "details": "Textiles and Articles of Textiles SEZ; developer GIDC; area 38.0413 ha (de-notified 17.6264) = 20.4149 ha; notified 10 Apr 2007 / 28 Aug 2024. Exact site not stated in source.",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/operational_SEZ/Operational%20SEZs%20in%20India%20277.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Operational SEZs (upto 31.03.2026)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "status",
+     "details"
+    ]
+   },
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/notifed/Notified%20SEZs%20UPDATED.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Notified SEZs (as on 18.03.2025)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:5057044d1d4cbeb3",
+  "name": "Ganesh Housing IT/ITES SEZ, Chharodi-Tragad",
+  "kind": "business_park",
+  "status": "operational",
+  "status_as_of": "2026-03-31",
+  "details": "IT/ITES SEZ; developer Ganesh Housing Corporation Limited (formerly Ganesh Infrastructure Private Limited); operational list location 'Village Tragad and Chharodi, Taluka Dascroi'; notified 32.71 ha (22 Jun 2007 / 19 Sep 2007 / 26 Jul 2007). Possibly the SEZ component of Million Minds Tech City (not stated in this source).",
+  "locality": "Tragad",
+  "sources": [
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/operational_SEZ/Operational%20SEZs%20in%20India%20277.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Operational SEZs (upto 31.03.2026)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "status",
+     "details"
+    ]
+   },
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/notifed/Notified%20SEZs%20UPDATED.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Notified SEZs (as on 18.03.2025)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:138c9890474f5c4f",
+  "name": "CPL Infrastructure Pvt Ltd Pharmaceutical SEZ, Ahmedabad",
+  "kind": "industrial_estate",
+  "status": "unknown",
+  "status_as_of": "2025-03-18",
+  "details": "Pharmaceutical SEZ; developer CPL Infrastructure Pvt. Ltd.; 122.3061 ha; notified 24 Dec 2007. Not in operational SEZ list (31.03.2026).",
+  "locality": null,
+  "sources": [
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/notifed/Notified%20SEZs%20UPDATED.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Notified SEZs (as on 18.03.2025)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   },
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/operational_SEZ/Operational%20SEZs%20in%20India%20277.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Operational SEZs (upto 31.03.2026)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:c61db256ad0d0170",
+  "name": "Aqualine Properties IT/ITES SEZ, Koba",
+  "kind": "business_park",
+  "status": "operational",
+  "status_as_of": "2026-03-31",
+  "details": "IT/ITES SEZ; developer Aqualine Properties Private Limited; 27.834 ha; notified 23 Jul 2008.",
+  "locality": "Koba",
+  "sources": [
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/operational_SEZ/Operational%20SEZs%20in%20India%20277.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Operational SEZs (upto 31.03.2026)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "status",
+     "details"
+    ]
+   },
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/notifed/Notified%20SEZs%20UPDATED.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Notified SEZs (as on 18.03.2025)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:9e0523b8c82bc5b4",
+  "name": "TCS IT/ITES SEZ, Gandhinagar",
+  "kind": "business_park",
+  "status": "operational",
+  "status_as_of": "2026-03-31",
+  "details": "IT/ITES SEZ; developer Tata Consultancy Services Limited; 10.319 ha; notified 30 Sep 2008.",
+  "locality": "Gandhinagar",
+  "sources": [
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/operational_SEZ/Operational%20SEZs%20in%20India%20277.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Operational SEZs (upto 31.03.2026)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "status",
+     "details"
+    ]
+   },
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/notifed/Notified%20SEZs%20UPDATED.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Notified SEZs (as on 18.03.2025)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:96ecb171fdf92dca",
+  "name": "Calica Construction and Impex IT/ITES SEZ, Ognaj",
+  "kind": "business_park",
+  "status": "operational",
+  "status_as_of": "2026-03-31",
+  "details": "IT/ITES SEZ; developer Calica Construction and Impex Private Limited; 10.4310 + 0.5059 = 10.9369 ha; notified 8 May 2009 / 12 Oct 2011; amended notification 12 Feb 2025.",
+  "locality": "Ognaj",
+  "sources": [
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/operational_SEZ/Operational%20SEZs%20in%20India%20277.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Operational SEZs (upto 31.03.2026)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "status",
+     "details"
+    ]
+   },
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/notifed/Notified%20SEZs%20UPDATED.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Notified SEZs (as on 18.03.2025)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:fd586231522383ac",
+  "name": "GIDC IT/ITES SEZ, Gandhinagar-Sarkhej Highway",
+  "kind": "business_park",
+  "status": "unknown",
+  "status_as_of": "2025-03-18",
+  "details": "IT/ITES SEZ; developer GIDC; 22.2585 ha; notified 13 May 2009 / 25 Oct 2010. Not separately identifiable in operational list (operational list has one GIDC IT/ITES entry at Gandhinagar Electronic Estate).",
+  "locality": "Sarkhej",
+  "sources": [
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/notifed/Notified%20SEZs%20UPDATED.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Notified SEZs (as on 18.03.2025)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:a2fe9e5ce5e23ad5",
+  "name": "Dishman Infrastructure Pharmaceutical SEZ, Kalyangadh-Gangad (Bavla)",
+  "kind": "industrial_estate",
+  "status": "unknown",
+  "status_as_of": "2025-03-18",
+  "details": "Pharmaceutical SEZ; developer Dishman Infrastructure Limited; 106.8383 ha; notified 13 Nov 2009. Not in operational SEZ list (31.03.2026).",
+  "locality": "Bavla",
+  "sources": [
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/notifed/Notified%20SEZs%20UPDATED.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Notified SEZs (as on 18.03.2025)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   },
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/operational_SEZ/Operational%20SEZs%20in%20India%20277.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Operational SEZs (upto 31.03.2026)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "status"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:9f8949368e6121ce",
+  "name": "GIFT Multi-Services SEZ (GIFT City)",
+  "kind": "business_park",
+  "status": "operational",
+  "status_as_of": "2026-03-31",
+  "details": "Multi Services SEZ; developer Gujarat International Finance Tec-City Company Limited (formerly GIFT SEZ Limited); 105.4386 ha; notified 18 Aug 2011.",
+  "locality": "GIFT City",
+  "sources": [
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/operational_SEZ/Operational%20SEZs%20in%20India%20277.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Operational SEZs (upto 31.03.2026)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "status",
+     "details"
+    ]
+   },
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/notifed/Notified%20SEZs%20UPDATED.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Notified SEZs (as on 18.03.2025)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
+  "ingest_key": "infra:e4a48e21bdbd7596",
+  "name": "Micron Semiconductor Technology India SEZ, Sanand",
+  "kind": "industrial_estate",
+  "status": "operational",
+  "status_as_of": "2026-03-31",
+  "details": "SEZ for manufacturing of semiconductors; developer Micron Semiconductor Technology India Private Limited; listed as Operational in list upto 31.03.2026 (not in notified list as on 18.03.2025).",
+  "locality": "Sanand",
+  "sources": [
+   {
+    "url": "https://sezindia.gov.in/sites/default/files/operational_SEZ/Operational%20SEZs%20in%20India%20277.pdf",
+    "name": "Ministry of Commerce SEZ India - List of Operational SEZs (upto 31.03.2026)",
+    "type": "regulator",
+    "retrieved": "2026-12-12",
+    "fields": [
+     "name",
+     "status",
+     "details"
+    ]
+   }
+  ]
+ },
+ {
   "ingest_key": "infra:b61dc5ff76f2b849",
   "name": "Ahmedabad Metro Phase-I East-West Corridor (Thaltej Gam - Vastral Gam)",
   "kind": "metro_line",

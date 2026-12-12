@@ -1,101 +1,104 @@
-# Data coverage report — generated 2026-12-11
+# Data coverage report — generated 2026-12-12
 
 Genuine data only. Synthetic demo records are archived and excluded from public views.
 
 ## Totals vs targets
 | Item | Achieved | Target | Note |
 |---|---|---|---|
-| Genuine project records | 1203 (1092 published) | 2,000+ | 111 unpublished (no usable location) |
-| With RERA number | 773 | — | from developer pages; GujRERA itself is unreachable |
-| Exact building / project site location | 214 | — | 11 OSM building matches, 203 developer pins / Plus Codes |
-| Approximate address / area-level only | 198 / 680 | — | area-level markers are drawn fainter and labelled |
-| ≥2 cited sources | 720 | — | 55 records with recorded source conflicts |
-| Developer profiles | 663 | 300+ | |
-| Projects with published pricing | 163 | — | prices are dated observations |
-| Land opportunities | 213 | 1,000+ | official auctions/allotments prioritised |
-| Market statistics | 735 (16 publishers, 2014 → 2026) | 10+ yrs | kept at the publisher's geography |
+| Genuine project records | 1562 (1419 published) | 2,000+ | 143 unpublished (no usable location) |
+| With RERA number | 997 | — | from developer pages; GujRERA itself is unreachable |
+| Exact building / project site location | 247 | — | 12 OSM building matches, 235 developer pins / Plus Codes |
+| Approximate address / area-level only | 211 / 961 | — | area-level markers are drawn fainter and labelled |
+| ≥2 cited sources | 950 | — | 74 records with recorded source conflicts |
+| Developer profiles | 794 | 300+ | |
+| Projects with published pricing | 210 | — | prices are dated observations |
+| Land opportunities | 227 | 1,000+ | official auctions/allotments prioritised |
+| Market statistics | 737 (18 publishers, 2014 → 2026) | 10+ yrs | kept at the publisher's geography |
 | AUDA TP schemes (list) | 94 | — | no GIS boundaries published |
-| Infrastructure with dated status | 53 | — | GMRC metro stations etc. |
-| Localities | 70 | 100+ | |
+| Infrastructure with dated status | 64 | — | GMRC metro stations etc. |
+| Localities | 71 | 100+ | |
 
-**Why targets were not reached:** Gujarat RERA (17,000+ registrations statewide) is the only complete source, and its portal refuses connections from this cloud environment (likely geo/cloud filtering; no bulk export or API exists) — an official extract/RTI or lookups from an Indian network would close most of the project gap. Four research workstreams finished (developer group A, western suburbs, market reports, infrastructure); developer group B, north/east/central, commercial and land stopped early at the account usage limit and can be resumed. Listing portals restrict bulk collection, so they are used only for individual lookups. Land target: official auctions publish few plots per year and listing portals cannot be bulk-collected.
+**Why targets were not reached:** all eight research workstreams ran to completion. The remaining gap is structural: Gujarat RERA (17,000+ registrations statewide) is the only complete project source and its portal refuses connections from this cloud environment (likely geo/cloud filtering; no bulk export or API exists). Most projects here were cross-checked through a third-party mirror of RERA filings (aurumproptech.in) and developer sites. An official extract/RTI from GujRERA, or lookups from an Indian network, would close most of the project and exact-location gap. Land: official auctions publish relatively few plots per year (GIDC, AUDA, AMC, GUDA are covered); listing portals cannot be bulk-collected, and the AMC and GIDC official sites block this environment.
 
 ## Projects by category
 | Category | Projects |
 |---|---|
-| residential | 744 |
-| commercial | 219 |
-| mixed_use | 176 |
-| plotted | 48 |
-| other | 10 |
-| industrial | 6 |
+| residential | 949 |
+| commercial | 280 |
+| mixed_use | 257 |
+| plotted | 53 |
+| other | 16 |
+| industrial | 7 |
 
 ## Locality coverage
 | Locality | Projects | Site-located |
 |---|---|---|
-| GIFT City | 89 | 5 |
-| Shela | 70 | 19 |
-| South Bopal | 54 | 17 |
+| GIFT City | 95 | 6 |
+| Shela | 76 | 22 |
+| South Bopal | 61 | 19 |
+| Vaishnodevi Circle | 53 | 32 |
+| Ambli | 53 | 10 |
 | Nikol | 50 | 0 |
-| Vaishnodevi Circle | 46 | 32 |
-| Bopal | 38 | 4 |
-| Ambli | 38 | 8 |
-| Paldi | 36 | 0 |
-| Vatva | 33 | 0 |
-| Shilaj | 29 | 5 |
-| Vastral | 28 | 0 |
-| Thaltej | 28 | 8 |
+| Bopal | 43 | 7 |
+| Satellite | 38 | 2 |
+| Paldi | 37 | 0 |
+| Shilaj | 36 | 6 |
+| Thaltej | 35 | 9 |
+| Vatva | 34 | 0 |
+| Vastral | 31 | 0 |
+| Sargasan | 31 | 1 |
+| Kudasan | 30 | 0 |
+| Raysan | 27 | 0 |
+| Navrangpura | 27 | 1 |
+| Chandkheda | 25 | 0 |
+| Ghuma | 25 | 6 |
 | Sola | 24 | 0 |
+| Maninagar | 24 | 0 |
 | Sanand | 23 | 7 |
+| SG Highway | 23 | 9 |
 | Zundal | 22 | 0 |
-| SG Highway | 21 | 9 |
-| Navrangpura | 20 | 0 |
-| Jagatpur | 19 | 4 |
-| Science City | 19 | 0 |
-| Sarkhej | 18 | 5 |
+| Science City | 21 | 0 |
+| Jagatpur | 20 | 4 |
+| Sarkhej | 19 | 5 |
+| Gota | 19 | 1 |
+| Iscon | 19 | 3 |
+| Naranpura | 18 | 1 |
+| Vastrapur | 17 | 7 |
+| Naroda | 17 | 3 |
 | Bodakdev | 17 | 2 |
-| Ghuma | 17 | 1 |
-| Naranpura | 17 | 1 |
-| Vastrapur | 16 | 6 |
-| Chandkheda | 15 | 0 |
-| Memnagar | 15 | 0 |
-| Naroda | 15 | 3 |
-| Gota | 15 | 1 |
-| Prahlad Nagar | 15 | 10 |
+| Sindhu Bhavan Road | 17 | 2 |
+| Prahlad Nagar | 16 | 8 |
+| Koba | 16 | 0 |
+| Memnagar | 16 | 1 |
+| Ellisbridge | 15 | 1 |
 | Tragad | 13 | 2 |
-| Maninagar | 13 | 0 |
-| Satellite | 13 | 0 |
-| Sindhu Bhavan Road | 11 | 2 |
-| Ellisbridge | 11 | 1 |
-| Ghatlodiya | 10 | 1 |
+| SP Ring Road | 13 | 2 |
+| Ambawadi | 13 | 0 |
+| Narol | 11 | 0 |
+| Bavla | 11 | 3 |
+| Ghatlodiya | 11 | 1 |
 | New Ranip | 10 | 0 |
-| Bavla | 10 | 3 |
-| Ambawadi | 9 | 0 |
-| Jodhpur | 9 | 1 |
+| Jodhpur | 10 | 1 |
+| Motera | 9 | 1 |
+| Randesan | 8 | 1 |
+| Makarba | 8 | 3 |
+| Adalaj | 8 | 1 |
 | Bhat | 8 | 1 |
-| Narol | 8 | 0 |
-| Makarba | 8 | 4 |
-| Motera | 6 | 0 |
-| Vejalpur | 6 | 1 |
-| Ranip | 6 | 0 |
-| Adalaj | 6 | 0 |
-| Shahibaug | 5 | 2 |
+| Shahibaug | 7 | 2 |
+| Ranip | 7 | 0 |
+| Vejalpur | 7 | 1 |
+| Sabarmati | 6 | 0 |
+| Gandhinagar | 6 | 1 |
+| Vavol | 5 | 0 |
+| Odhav | 4 | 0 |
 | Shantipura | 4 | 3 |
-| SP Ring Road | 4 | 2 |
-| Sabarmati | 4 | 0 |
+| Chandlodiya | 4 | 0 |
 | Bapunagar | 4 | 3 |
+| Usmanpura | 3 | 0 |
+| Ashram Road | 3 | 0 |
 | Godhavi | 3 | 1 |
-| Odhav | 3 | 0 |
-| Chandlodiya | 3 | 0 |
-| Randesan | 3 | 1 |
-| Gandhinagar | 2 | 0 |
-| Hebatpur | 2 | 0 |
-| Sargasan | 2 | 0 |
 | Isanpur | 2 | 0 |
-| Ashram Road | 2 | 0 |
-| Iscon | 2 | 1 |
 | Mumatpura | 1 | 0 |
-| Usmanpura | 1 | 0 |
 | Changodar | 1 | 0 |
 
 ## Top developers by mapped projects
@@ -104,28 +107,28 @@ Genuine data only. Synthetic demo records are archived and excluded from public 
 | Sun Builders Group | 68 |
 | Shilp Group | 52 |
 | HN Safal | 47 |
-| Adani Realty | 45 |
+| Adani Realty | 46 |
 | Goyal & Co. | 43 |
-| Gala Group (Gala Infrastructure Pvt Ltd) | 34 |
+| Gala Group (Gala Infrastructure Pvt Ltd) | 36 |
+| Swagat Group | 34 |
+| Vishwanath Builders | 31 |
 | Venus Infrastructure & Developers | 28 |
 | Ratna Group | 26 |
-| Shivalik Group | 24 |
-| Ganesh Housing | 21 |
-| Arvind SmartSpaces | 19 |
+| Shivalik Group | 25 |
+| Rajyash Group | 23 |
+| Arvind SmartSpaces | 23 |
+| Ganesh Housing | 22 |
+| Iscon Group | 21 |
+| Saanvi Nirman | 18 |
+| Bakeri Group | 14 |
 | Sheetal Infrastructure | 12 |
 | Savvy Group | 11 |
-| Bakeri Group | 11 |
-| Swati Procon | 10 |
 | B Safal | 10 |
+| Swati Procon | 10 |
 | Pacifica Companies | 10 |
-| Rashmi Engicon | 7 |
-| Godrej Properties | 7 |
-| Happy Group | 5 |
-| Elenza Group | 5 |
-| SHUBH DEVELOPERS | 4 |
-| Sheladia Group | 4 |
-| Madhav Group | 4 |
-| Constera Realty | 3 |
+| A. Shridhar Group (A Shridhar Infracon LLP) | 9 |
+| Applewoods (Sandesh Group) | 9 |
+| Kavisha Group | 8 |
 
 ## Market statistics by publisher
 | Publisher | Observations |
@@ -145,6 +148,8 @@ Genuine data only. Synthetic demo records are archived and excluded from public 
 | Cushman & Wakefield (quoting NHB RESIDEX) | 4 |
 | ANAROCK / CREDAI Ahmedabad | 2 |
 | RBI (HPI) | 1 |
+| Construction World | 1 |
+| Construction World (citing sources) | 1 |
 | PropTiger (Real Insight) | 1 |
 
 ## Land records by issuer
@@ -152,10 +157,15 @@ Genuine data only. Synthetic demo records are archived and excluded from public 
 |---|---|
 | Gujarat Industrial Development Corporation (GIDC) | 106 |
 | Ahmedabad Urban Development Authority (AUDA) | 63 |
-| Amdavad Municipal Corporation (AMC) Estate Department | 44 |
+| Amdavad Municipal Corporation (AMC) Estate Department | 53 |
 | Gujarat Industrial Development Corporation (GIDC), Regional Manager Ahmedabad-1 | 26 |
 | Gandhinagar Urban Development Authority (GUDA) | 3 |
+| GIFT City (Gujarat International Finance Tec-City Co. Ltd) | 1 |
+| Arvind SmartSpaces Limited | 1 |
+| Aaiji Infraspace (OPC) Pvt. Ltd. (Aaiji Group) | 1 |
 | Gujarat Industrial Development Corporation (GIDC), Regional Manager Ahmedabad-II | 1 |
+| Sabarmati Riverfront Development Corporation Ltd | 1 |
+| Dholera Industrial City Development Limited (DICDL) | 1 |
 
 ## Source integrations
 | Source | Status | Method | Detail |

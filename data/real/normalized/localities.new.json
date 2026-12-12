@@ -225,12 +225,21 @@
   "existing": true
  },
  {
-  "name": "Hebatpur",
-  "slug": "hebatpur",
-  "lon": 72.1004929,
-  "lat": 22.1398631,
-  "osm": "node/3277002749",
-  "category": "place/village",
+  "name": "Koba",
+  "slug": "koba",
+  "lon": 72.6357778,
+  "lat": 23.1615368,
+  "osm": "way/239878116",
+  "category": "highway/primary",
+  "existing": false
+ },
+ {
+  "name": "Raysan",
+  "slug": "raysan",
+  "lon": 72.6606212,
+  "lat": 23.1670595,
+  "osm": "way/761459674",
+  "category": "landuse/residential",
   "existing": false
  }
 ]

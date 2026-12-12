@@ -92,6 +92,9 @@ All of these were exercised in the running app (see `docs/TEST_RESULTS.md` and `
   - CSV/XLSX/GeoJSON/KML import with preview, row-level errors and duplicate detection.
   - **Lower-confidence data never overwrites higher-verified data** (it is queued as a conflict).
   - Review queue, version history with restore, users and roles, append-only audit log.
+- **Real data pipeline:** collected and cited research records are normalised, deduplicated (RERA number, then name and developer; RERA numbers shared by different projects are distrusted), merged field by field with conflicts recorded, geocoded with an explicit accuracy class, and loaded on every deploy. It runs weekly freshness checks and has an admin **Data coverage** dashboard. See `docs/DATA_ACQUISITION.md` and `docs/COVERAGE_REPORT.md`.
+- **Honest locations:** exact building, project site (developer pin or Plus Code), approximate (address, listing pin or conflicting pin), or area-level only. Area-level markers are fainter, and clicking a point where projects share a position lists them all.
+- **Market history:** published statistics from 16 publishers (2014–2026), each kept at the publisher's own geography and definition; disagreements are kept side by side.
 - **Security:**
   - Roles: super_admin, admin, data_editor, analyst, registered, plus anonymous public.
   - Postgres RLS enforced through a non-owner runtime role.

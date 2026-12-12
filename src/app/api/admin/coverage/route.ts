@@ -20,7 +20,7 @@ export const GET = route(async (_req, { session }) => withDb(session, async (c) 
     (SELECT count(*) FROM developers WHERE NOT is_demo) developers,
     (SELECT count(*) FROM land_parcels WHERE NOT is_demo) land_records,
     (SELECT count(*) FROM market_observations) market_observations,
-    (SELECT min(period_start) FROM market_observations) market_from, (SELECT max(period_start) FROM market_observations) market_to,
+    (SELECT to_char(min(period_start),'YYYY-MM') FROM market_observations) market_from, (SELECT to_char(max(period_start),'YYYY-MM') FROM market_observations) market_to,
     (SELECT count(*) FROM tp_schemes) tp_schemes, (SELECT count(*) FROM admin_boundaries) boundary_polygons,
     (SELECT count(*) FROM localities) localities,
     (SELECT count(*) FROM submissions WHERE status='pending') pending_review,
@@ -35,7 +35,7 @@ export const GET = route(async (_req, { session }) => withDb(session, async (c) 
   const localities = (await c.query(`SELECT l.name, count(p.id) projects, count(p.id) FILTER (WHERE p.geocode_accuracy IN ('exact_building','project_site')) site_located,
     count(p.id) FILTER (WHERE p.rera_number IS NOT NULL) with_rera FROM localities l LEFT JOIN projects p ON p.locality_id=l.id AND NOT p.is_demo GROUP BY l.name HAVING count(p.id) > 0 ORDER BY projects DESC`)).rows;
   const sources = (await c.query(`SELECT s.name, s.code, count(p.id) projects FROM data_sources s JOIN projects p ON p.source_id=s.id AND NOT p.is_demo GROUP BY s.name, s.code ORDER BY projects DESC`)).rows;
-  const freshness = (await c.query(`SELECT date_trunc('month', retrieved_on)::date month, count(*) n FROM projects WHERE NOT is_demo GROUP BY 1 ORDER BY 1`)).rows;
+  const freshness = (await c.query(`SELECT date_trunc('month', retrieved_on)::date AS month, count(*) n FROM projects WHERE NOT is_demo GROUP BY 1 ORDER BY 1`)).rows;
   const integrations = (await c.query(`SELECT * FROM source_integrations ORDER BY status, name`)).rows;
   const runs = (await c.query(`SELECT id, job, status, started_at, finished_at, stats, error FROM ingest_runs ORDER BY id DESC LIMIT 10`)).rows;
   const unavailable = (await c.query(`SELECT name, organization, status, terms_notes FROM data_sources WHERE status IN ('unavailable','manual') ORDER BY name`)).rows;

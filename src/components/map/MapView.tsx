@@ -347,7 +347,13 @@ export default function MapView() {
           map.easeTo({ center: (f.geometry as any).coordinates, zoom: z + 0.3, duration: 700 });
           return;
         }
-        if (f.layer.id === 'proj-point') return st.select({ type: 'project', id: p.id });
+        if (f.layer.id === 'proj-point') {
+          // several projects can share one position (area-level locations) — let the user pick
+          const at = map.queryRenderedFeatures([[e.point.x - 6, e.point.y - 6], [e.point.x + 6, e.point.y + 6]], { layers: ['proj-point'] });
+          const uniq = [...new Map(at.map((x: any) => [x.properties.id, x.properties])).values()];
+          if (uniq.length > 1) return st.select({ type: 'stack', id: `${e.lngLat.lng.toFixed(5)},${e.lngLat.lat.toFixed(5)}`, data: { items: uniq } });
+          return st.select({ type: 'project', id: p.id });
+        }
         if (f.layer.id === 'land-fill') return st.select({ type: 'land', id: p.id });
         if (f.layer.id === 'loc-dot' || f.layer.id === 'loc-label') return st.select({ type: 'locality', id: p.slug });
         if (f.layer.id === 'sel-floors') {

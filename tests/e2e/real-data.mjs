@@ -1,0 +1,24 @@
+// Screenshots of the real-data views (run against BASE_URL; default local).
+import { chromium } from 'playwright';
+const B = process.env.BASE_URL ?? 'http://localhost:3000';
+const b = await chromium.launch({ executablePath: process.env.CHROME_PATH ?? '/usr/bin/google-chrome', args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--no-sandbox'] });
+const ctx = await b.newContext({ viewport: { width: 1600, height: 940 } });
+await ctx.addInitScript(() => { try { localStorage.setItem('atlas_welcome_v1', '1'); } catch {} });
+const p = await ctx.newPage(); const errs = []; p.on('pageerror', (e) => errs.push(e.message));
+const shot = (n) => p.screenshot({ path: `docs/screenshots/${n}.png` });
+await p.goto(`${B}/?v=23.06,72.56,11.2,45,-10`); await p.waitForTimeout(9000); await shot('20-real-overview');
+const all = (await (await fetch(`${B}/api/projects`)).json()).features;
+const site = all.find((f) => f.properties.name === 'Shilp Aperia') ?? all.find((f) => f.properties.geo === 'project_site');
+await p.goto(`${B}/?sel=project:${site.id}`); await p.waitForTimeout(9000); await shot('21-real-project');
+await p.evaluate(() => document.querySelector('[data-testid=detail-panel]')?.scrollTo(0, 99999)); await p.waitForTimeout(800); await shot('22-real-project-sources');
+const loc = all.find((f) => f.properties.geo === 'locality');
+await p.goto(`${B}/?sel=project:${loc.id}`); await p.waitForTimeout(7000); await shot('23-area-level-project');
+await p.goto(`${B}/`); await p.waitForTimeout(4000); await p.click('[aria-label="Market analytics"]'); await p.waitForTimeout(2500);
+await p.click('[data-testid=market-history] button >> nth=0'); await p.waitForTimeout(1500); await shot('24-market-history');
+await p.goto(`${B}/?v=23.0258,72.5873,15.5,0,0&d=2&l=projects,localities`); await p.waitForTimeout(6000);
+await p.mouse.click(800, 470); await p.waitForTimeout(2000); await shot('25-stacked-point');
+await p.goto(`${B}/?l=land,metro,localities&v=23.08,72.58,10.6,0,0&d=2`); await p.waitForTimeout(5000); await p.click('[aria-label="Land intelligence"]'); await p.waitForTimeout(2500); await shot('26-official-land');
+await p.goto(`${B}/login`); await p.fill('[data-testid=login-email]', process.env.SEED_ADMIN_EMAIL); await p.fill('[data-testid=login-password]', process.env.SEED_ADMIN_PASSWORD);
+await p.click('[data-testid=login-submit]'); await p.waitForTimeout(3000); await p.click('[data-testid="admin-tab-Data coverage"]'); await p.waitForTimeout(3000); await shot('27-admin-coverage');
+console.log('page errors:', errs.length ? errs : 'none', '| projects:', all.length);
+await b.close();

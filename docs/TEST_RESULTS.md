@@ -21,3 +21,8 @@ Console: no application errors. One external 404 is reported by the tile host's 
 - "Delayed (verified)" label shown for unverified status → now "Delayed (unverified)" in grey.
 - Missing sprite pattern in dark style; missing favicon; mobile toolbar overlap.
 - Dynamic route type mismatch (`/api/files`) caught by build type-check.
+
+## Real-data release (2026-12-12)
+- `npm test`: 22/22 (adds provenance checks: every genuine project cites ≥1 source and has a location class; market statistics endpoint; AUDA TP search).
+- Pipeline checks run on each batch: prompt-injection marker scan of research files, JSONL validity, location conflict review (pins >12 km from stated locality are downgraded and recorded), manual review of OSM name matches, duplicate/orphan archiving.
+- Defects found and fixed with real data: nearby-project distances always 0 (distance not returned), RERA numbers mangled by normalisation (official form has spaces/mixed case), corridor names beating specific localities, "Sarkhej–Gandhinagar Highway" matched as Sarkhej, pipeline localities missing in production, stale market rows after key change, shared RERA numbers merging different projects, stacked area-level markers unclickable.

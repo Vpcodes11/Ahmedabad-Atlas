@@ -8,7 +8,7 @@ import ProjectDetail from './ProjectDetail';
 import LandDetail from './LandDetail';
 import LocalityDetail from './LocalityDetail';
 import DeveloperDetail from './DeveloperDetail';
-import { BuildingDetail, WardDetail, PoiDetail } from './MiscDetail';
+import { BuildingDetail, WardDetail, PoiDetail, StackDetail } from './MiscDetail';
 
 const URL_FOR: Record<string, (id: string) => string> = {
   project: (id) => `/api/projects/${id}`, land: (id) => `/api/land/${id}`, locality: (id) => `/api/localities/${id}`, developer: (id) => `/api/developers/${id}`,
@@ -46,6 +46,7 @@ export default function DetailPanel() {
     : selection.type === 'building' ? <BuildingDetail data={d} />
     : selection.type === 'ward' ? <WardDetail data={d} />
     : selection.type === 'poi' ? <PoiDetail data={d} />
+    : selection.type === 'stack' ? <StackDetail data={d} />
     : !d || !(d.project || d.parcel || d.locality || d.developer) ? <div className="flex items-center gap-2 p-5 text-sm text-ink-400"><Spinner /> Loading record…</div>
     : selection.type === 'project' ? <ProjectDetail d={d} />
     : selection.type === 'land' ? <LandDetail d={d} />
@@ -57,7 +58,7 @@ export default function DetailPanel() {
       'inset-x-0 bottom-14 rounded-b-none md:inset-x-auto md:bottom-3 md:right-2 md:top-[64px] md:w-[440px] md:rounded-xl',
       expanded ? 'top-16' : 'max-h-[58vh] md:max-h-none')}>
       <div className="flex items-center justify-between border-b border-white/[0.06] px-4 py-2">
-        <span className="text-2xs font-semibold uppercase tracking-[0.14em] text-ink-400">{selection.type === 'land' ? 'Land parcel' : selection.type}</span>
+        <span className="text-2xs font-semibold uppercase tracking-[0.14em] text-ink-400">{selection.type === 'land' ? 'Land parcel' : selection.type === 'stack' ? 'Projects at this point' : selection.type}</span>
         <div className="flex items-center gap-1">
           <button className="rounded p-1 text-ink-400 hover:text-white md:hidden" onClick={() => setExpanded(!expanded)} aria-label="Expand">{expanded ? <ChevronDown size={16} /> : <ChevronUp size={16} />}</button>
           <button className="rounded p-1 text-ink-400 hover:text-white" onClick={() => select(null)} aria-label="Close details" data-testid="close-detail"><X size={16} /></button>

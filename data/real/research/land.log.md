@@ -26,3 +26,16 @@
 - GIDC Bhiloda (Aravalli), Shinavada, Talod plots skipped (outside Ahmedabad region). GIDC industrial sheds and commercial shop skipped (built units, not land).
 - AMC Jan 2026 11-plot auction (Rs 916.3 crore) - no plot-level source found.
 - AMC Oct 27-28 2026 (11 plots) results - not found.
+
+## Session 2 (resumed after usage-limit reset, 2026-12-10/12)
+- AUDA tender PDFs: probed https://auda.org.in/uploads/Tender/{60..140}.pdf (official site; listing page is dynamic). Used: 85.pdf (Feb 2025, 7 plots), 104.pdf (Sep-Oct 2026 RFP, 16 plots with Google-map coordinates), 98.pdf (Feb 2026, 40 sub-plots on TPS 47 Motera-Koteshwar FP 55/1 & 55/2, Gujarati). 78/79 = corrigenda (dates only); 73/95 = short notices without plot tables; others = parking/advertising/shop tenders (skipped). AUDA Feb 2025 FP 278/292 merged into 2026 records (no duplicates).
+- AUDA Oct 2026 results merged from DeshGujarat + Aurum PropTech (Thaltej FP 263, Bopal FP 268, Kathwada FP 92 sold).
+- GIDC allotment price page https://gidc.gujarat.gov.in/allotmentprice (FY 2026-27): 34 market_obs (Ahmedabad district 21 estates, Gandhinagar 7, Chhatral/Kalol, housing sectors Naroda/Hanspura/Gandhinagar/Chhatral). DeshGujarat 15 Aug 2026 added as corroboration.
+- GIDC Sanand-II hotel plot SM-39/5 result: Lokmat Times/ANI 27 Feb 2026 (allotted after 22 Dec 2025 e-auction; price not published).
+- AMC: Gujarat Samachar 22-plot list (Mar/Jun 2024) merged into existing records; PropNewsTime/Vibes of India/Construction World 2024 results added (Jan 2024 Rajpath Club plot, Nov 2024 Makarba/Nikol/Motera).
+- GUDA: only Construction World Aug 2022 (Kudasan/Sargasan/Vavol base rates) found; no official GUDA notices located.
+- Dholera: DeshGujarat 30 Nov 2023 (TP 2A FP 297 Part auction result, no price). dholera.gujarat.gov.in FAQ blocked (CloudFront error). No official DICDL allotment-rate schedule found.
+- GIFT City: pricing policy PDF read (no rates); DR base price/record rates from Construction World (2023) as market_obs; Yogi Construction 9,400 sq m DR tender as land record (price null, DR per sq ft in notes). Riverfront Sep 2024 auction from Aurum PropTech.
+- Developer plotted schemes: housing.com returned HTTP 406 "Request Blocked" (bot protection) - not bypassed. Added 2 schemes from news (Aaiji Residency 477 Dholera; Arvind SmartSpaces 150-acre Sanand-Nalsarovar). No per-plot developer prices obtained.
+- Jantri: Gujarat Samachar article gives only vague proposed ranges with ambiguous units - not recorded as market_obs.
+- No individual owner names recorded; buyer names recorded only for companies/trusts/institutions named in news.

@@ -1,5 +1,7 @@
 'use client';
-import { KV, SectionTitle, Callout, VerBadge } from '../ui';
+import { KV, SectionTitle, Callout, VerBadge, DemoBadge } from '../ui';
+import { useAtlas } from '@/lib/store';
+import { STATUS_STYLE } from '@/lib/shared/vocab';
 
 export function BuildingDetail({ data }: { data: any }) {
   const p = data?.props ?? {};
@@ -31,5 +33,18 @@ export function PoiDetail({ data }: { data: any }) {
     <KV k="Status" v={data?.status === 'unknown' ? 'Not independently verified' : data?.status} />
     <KV k="Coordinates" v={data?.lat && `${Number(data.lat).toFixed(5)}, ${Number(data.lon).toFixed(5)}`} mono />
     <KV k="Source" v="OpenStreetMap contributors (ODbL)" />
+  </div>;
+}
+
+export function StackDetail({ data }: { data: any }) {
+  const select = useAtlas((s) => s.select);
+  const items: any[] = [...(data?.items ?? [])].sort((a, b) => String(a.name).localeCompare(String(b.name)));
+  const areaLevel = items.some((i) => i.geo === 'locality');
+  return <div className="px-4 pb-6 pt-3" data-testid="stack-detail">
+    <h2 className="text-[18px] font-semibold text-white">{items.length} projects at this point</h2>
+    {areaLevel && <div className="mt-2"><Callout tone="warn">Most of these only have an area-level location, so they share the area’s reference point. Their real sites are spread across the area.</Callout></div>}
+    <div className="mt-3 space-y-0.5">{items.map((p) => <button key={p.id} onClick={() => select({ type: 'project', id: p.id })} className="flex w-full items-center justify-between gap-2 rounded-md px-2 py-1.5 text-left hover:bg-white/[0.05]">
+      <span className="flex min-w-0 items-center gap-2"><span className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: p.color }} /><span className="truncate text-[13px] text-white">{p.name}</span>{p.is_demo && <DemoBadge />}</span>
+      <span className="shrink-0 text-2xs text-ink-400">{p.developer ?? ''} · {(STATUS_STYLE[p.status] ?? STATUS_STYLE.unknown).label.split(' /')[0]}</span></button>)}</div>
   </div>;
 }

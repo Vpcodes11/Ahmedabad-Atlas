@@ -3,7 +3,7 @@ import { create } from 'zustand';
 import { DEFAULT_FILTERS, type Filters } from './shared/filters';
 
 export type Basemap = 'dark' | 'street' | 'satellite';
-export type Selection = { type: 'project' | 'land' | 'locality' | 'developer' | 'building' | 'ward' | 'poi'; id: string; data?: any } | null;
+export type Selection = { type: 'project' | 'land' | 'locality' | 'developer' | 'building' | 'ward' | 'poi' | 'stack'; id: string; data?: any } | null;
 export type Tab = 'explore' | 'filters' | 'layers' | 'analytics' | 'land' | 'localities' | 'developers' | 'saved' | 'about' | null;
 export type Tool = 'none' | 'measure-line' | 'measure-area' | 'draw-parcel';
 

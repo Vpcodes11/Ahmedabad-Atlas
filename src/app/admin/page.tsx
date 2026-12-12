@@ -296,8 +296,9 @@ function Audit() {
 }
 
 function Coverage() {
-  const [d, setD] = useState<any>(null);
-  useEffect(() => { api('/api/admin/coverage').then(setD); }, []);
+  const [d, setD] = useState<any>(null); const [err, setErr] = useState('');
+  useEffect(() => { api('/api/admin/coverage').then(setD).catch((e) => setErr(String(e?.message ?? e))); }, []);
+  if (err) return <p className="text-sm text-rose-300">Could not load coverage: {err}</p>;
   if (!d) return <p className="text-sm text-ink-400">Loading…</p>;
   const t = d.totals; const n = Number(d.fields.n) || 1;
   const Box = ({ k, v, sub }: { k: string; v: any; sub?: string }) => <div className="rounded-lg border border-white/[0.06] bg-white/[0.02] p-3"><div className="text-2xs uppercase tracking-wider text-ink-400">{k}</div><div className="mt-1 font-mono text-xl text-white">{v ?? '—'}</div>{sub && <div className="text-2xs text-ink-500">{sub}</div>}</div>;

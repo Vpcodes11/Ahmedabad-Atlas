@@ -43,7 +43,7 @@ export function useUrlState() {
         sp.set('l', (Object.keys(s.layers) as LayerKey[]).filter((k) => s.layers[k]).join(','));
         if (s.heatmap) sp.set('h', s.heatmap);
         if (s.heatmapBasis) sp.set('hb', s.heatmapBasis);
-        if (s.selection && s.selection.type !== 'building') sp.set('sel', `${s.selection.type}:${s.selection.id}`);
+        if (s.selection && s.selection.type !== 'building' && s.selection.type !== 'stack') sp.set('sel', `${s.selection.type}:${s.selection.id}`);
         if (s.compare.length) sp.set('cmp', s.compare.map((c) => `${c.type}:${c.id}`).join(','));
         if (s.timelineOpen) sp.set('tl', '1');
         filtersToParams(s.filters, sp);

@@ -34,14 +34,16 @@ const MONTHS = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8,
 export function parseDate(v) {
   const s = cleanStr(v); if (!s) return null;
   let m;
-  if ((m = s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/))) return { date: `${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}`, precision: 'day', original: s };
-  if ((m = s.match(/^(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})$/))) return { date: `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`, precision: 'day', original: s };
-  if ((m = s.match(/^(\d{4})-(\d{1,2})$/))) return { date: `${m[1]}-${m[2].padStart(2, '0')}-01`, precision: 'month', original: s };
+  if ((m = s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/)) && +m[2] >= 1 && +m[2] <= 12 && +m[3] >= 1 && +m[3] <= 31) return { date: `${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}`, precision: 'day', original: s };
+  if ((m = s.match(/^(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})$/)) && +m[2] >= 1 && +m[2] <= 12 && +m[1] >= 1 && +m[1] <= 31) return { date: `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`, precision: 'day', original: s };
+  if ((m = s.match(/^(?:FY\s*)?(\d{4})\s*[-–/]\s*(\d{2})$/i)) && Number(m[2]) === (Number(m[1]) + 1) % 100) return { date: `${m[1]}-04-01`, precision: 'year', original: s }; // Indian financial year
+  if ((m = s.match(/^(\d{4})-(\d{1,2})$/)) && Number(m[2]) >= 1 && Number(m[2]) <= 12) return { date: `${m[1]}-${m[2].padStart(2, '0')}-01`, precision: 'month', original: s };
   if ((m = s.match(/\b(jan|feb|mar|apr|may|jun|jul|aug|sept?|oct|nov|dec)[a-z]*[\s,.'-]*(\d{4})\b/i))) return { date: `${m[2]}-${String(MONTHS[m[1].toLowerCase()]).padStart(2, '0')}-01`, precision: 'month', original: s };
   if ((m = s.match(/\bq([1-4])\s*[-']?\s*(\d{4})\b/i)) || (m = s.match(/\b(\d{4})\s*q([1-4])\b/i))) {
     const [q, y] = /^\d{4}$/.test(m[1]) ? [m[2], m[1]] : [m[1], m[2]];
     return { date: `${y}-${String((Number(q) - 1) * 3 + 1).padStart(2, '0')}-01`, precision: 'quarter', original: s };
   }
+  if ((m = s.match(/\b(?:H|1H|2H)?([12])H?\s*(?:CY)?\s*(20\d{2})\b/i)) && /\bH[12]\b|\b[12]H\b/i.test(s)) return { date: `${m[2]}-${m[1] === '1' ? '01' : '07'}-01`, precision: 'half_year', original: s };
   if ((m = s.match(/\b(20\d{2}|19\d{2})\b/))) return { date: `${m[1]}-01-01`, precision: 'year', original: s };
   return null;
 }

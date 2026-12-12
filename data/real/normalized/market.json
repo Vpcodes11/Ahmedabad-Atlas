@@ -33,7 +33,7 @@
   "geography": "GIDC Behrampura estate (Ahmedabad district)",
   "locality": null,
   "metric": "GIDC allotment price (industrial estate)",
-  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'; revised rates effective August 2026 per GIDC circular (DeshGujarat)",
   "value": 10650,
   "value_min": null,
   "value_max": null,
@@ -178,7 +178,7 @@
   "geography": "GIDC Kathwada estate (Ahmedabad district)",
   "locality": "Kathwada",
   "metric": "GIDC allotment price (industrial estate)",
-  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'; revised rates effective August 2026 per GIDC circular (DeshGujarat)",
   "value": 11150,
   "value_min": null,
   "value_max": null,
@@ -352,7 +352,7 @@
   "geography": "GIDC Naroda estate (Ahmedabad district)",
   "locality": "Naroda",
   "metric": "GIDC allotment price (industrial estate)",
-  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'; revised rates effective August 2026 per GIDC circular (DeshGujarat)",
   "value": 11150,
   "value_min": null,
   "value_max": null,
@@ -381,7 +381,7 @@
   "geography": "GIDC Naroda (Hou.to Indus. area) estate (Ahmedabad district)",
   "locality": "Naroda",
   "metric": "GIDC allotment price (industrial estate)",
-  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'; revised rates effective August 2026 per GIDC circular (DeshGujarat)",
   "value": 15760,
   "value_min": null,
   "value_max": null,
@@ -439,7 +439,7 @@
   "geography": "GIDC Sanand (RIDC) estate (Ahmedabad district)",
   "locality": "Sanand",
   "metric": "GIDC allotment price (industrial estate)",
-  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'; revised rates effective August 2026 per GIDC circular (DeshGujarat)",
   "value": 870,
   "value_min": null,
   "value_max": null,
@@ -468,7 +468,7 @@
   "geography": "GIDC Sanand-II (Bol) estate (Ahmedabad district)",
   "locality": "Sanand",
   "metric": "GIDC allotment price (industrial estate)",
-  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'; revised rates effective August 2026 per GIDC circular (DeshGujarat)",
   "value": 6070,
   "value_min": null,
   "value_max": null,
@@ -555,7 +555,7 @@
   "geography": "GIDC Vatva estate (Ahmedabad district)",
   "locality": "Vatva",
   "metric": "GIDC allotment price (industrial estate)",
-  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district 'AHMEDABAD'; revised rates effective August 2026 per GIDC circular (DeshGujarat)",
   "value": 11150,
   "value_min": null,
   "value_max": null,
@@ -613,7 +613,7 @@
   "geography": "GIDC Bhat estate",
   "locality": "Bhat",
   "metric": "GIDC allotment price (industrial estate)",
-  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'GANDHINAGAR'",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'GANDHINAGAR'; revised rates effective August 2026 per GIDC circular (DeshGujarat)",
   "value": 18550,
   "value_min": null,
   "value_max": null,
@@ -671,7 +671,7 @@
   "geography": "GIDC Gandhinagar (Elect) estate",
   "locality": "Gandhinagar",
   "metric": "GIDC allotment price (industrial estate)",
-  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'GANDHINAGAR'",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'GANDHINAGAR'; revised rates effective August 2026 per GIDC circular (DeshGujarat)",
   "value": 10690,
   "value_min": null,
   "value_max": null,
@@ -700,7 +700,7 @@
   "geography": "GIDC Gandhinagar (Engg) estate",
   "locality": "Gandhinagar",
   "metric": "GIDC allotment price (industrial estate)",
-  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'GANDHINAGAR'",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'GANDHINAGAR'; revised rates effective August 2026 per GIDC circular (DeshGujarat)",
   "value": 10690,
   "value_min": null,
   "value_max": null,
@@ -729,7 +729,7 @@
   "geography": "GIDC Gandhinagar (IT SEZ) estate",
   "locality": "Gandhinagar",
   "metric": "GIDC allotment price (industrial estate)",
-  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'GANDHINAGAR'",
+  "definition": "Allotment Price per Sq. mtr. as listed by GIDC under district/region heading 'GANDHINAGAR'; revised rates effective August 2026 per GIDC circular (DeshGujarat)",
   "value": 7560,
   "value_min": null,
   "value_max": null,
@@ -986,6 +986,60 @@
   "notes": null
  },
  {
+  "ingest_key": "mkt:59559840d4f53103",
+  "geography": "GIFT City (Gandhinagar)",
+  "locality": "GIFT City",
+  "metric": "Base price of development rights (residential and commercial)",
+  "definition": "GIFT City development rights base price, raised 'over the past year' from Rs 1,000/sq ft (residential) and Rs 1,350/sq ft (commercial) to Rs 1,600/sq ft, as reported",
+  "value": 1600,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sqft",
+  "period": "2022-23",
+  "period_start": "2022-04-01",
+  "publisher": "Construction World (citing sources)",
+  "published_on": "2023-06-14",
+  "source": {
+   "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/shilp-group-acquires-record-breaking-development-rights-in-gift-city/41686",
+   "name": "Construction World (14 Jun 2023)",
+   "type": "news",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
+  "ingest_key": "mkt:4578f49575b3540c",
+  "geography": "GIFT City SEZ (Gandhinagar)",
+  "locality": "GIFT City",
+  "metric": "Record development-rights auction rate (Shilp Group, 5 lakh sq ft)",
+  "definition": "Rate paid for 500,000 sq ft development rights on SEZ land parcel, reported as highest to date",
+  "value": 1821,
+  "value_min": null,
+  "value_max": null,
+  "extra": {},
+  "unit": "INR per sqft",
+  "period": "2023",
+  "period_start": "2023-01-01",
+  "publisher": "Construction World",
+  "published_on": "2023-06-14",
+  "source": {
+   "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/shilp-group-acquires-record-breaking-development-rights-in-gift-city/41686",
+   "name": "Construction World (14 Jun 2023)",
+   "type": "news",
+   "retrieved": "2026-12-10",
+   "fields": [
+    "value",
+    "definition"
+   ]
+  },
+  "notes": null
+ },
+ {
   "ingest_key": "mkt:5da750ed33895eea",
   "geography": "Ahmedabad",
   "locality": null,
@@ -1023,7 +1077,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1075,7 +1129,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1130,7 +1184,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1234,7 +1288,7 @@
   "extra": {},
   "unit": "%",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1260,7 +1314,7 @@
   "extra": {},
   "unit": "%",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1286,7 +1340,7 @@
   "extra": {},
   "unit": "%",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1468,7 +1522,7 @@
   "extra": {},
   "unit": "mn sq ft",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1520,7 +1574,7 @@
   "extra": {},
   "unit": "mn sq ft",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1628,7 +1682,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1658,7 +1712,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1688,7 +1742,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1718,7 +1772,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1748,7 +1802,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1778,7 +1832,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1808,7 +1862,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1838,7 +1892,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1868,7 +1922,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -1898,7 +1952,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2025",
-  "period_start": "2025-01-01",
+  "period_start": "2025-07-01",
   "publisher": "Knight Frank",
   "published_on": "2026-01-05",
   "source": {
@@ -4734,7 +4788,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2024",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -4786,7 +4840,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2024",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -4916,7 +4970,7 @@
   "extra": {},
   "unit": "units",
   "period": "2024 (H2 2024 report)",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -4942,7 +4996,7 @@
   "extra": {},
   "unit": "units",
   "period": "2024 (H2 2024 report)",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -4968,7 +5022,7 @@
   "extra": {},
   "unit": "units",
   "period": "2024 (H2 2024 report)",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -4994,7 +5048,7 @@
   "extra": {},
   "unit": "units",
   "period": "2024 (H2 2024 report)",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5020,7 +5074,7 @@
   "extra": {},
   "unit": "units",
   "period": "2024 (H2 2024 report)",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5072,7 +5126,7 @@
   "extra": {},
   "unit": "mn sq ft",
   "period": "H2 2024",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5124,7 +5178,7 @@
   "extra": {},
   "unit": "mn sq ft",
   "period": "H2 2024",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5228,7 +5282,7 @@
   "extra": {},
   "unit": "%",
   "period": "H2 2016",
-  "period_start": "2016-01-01",
+  "period_start": "2016-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5280,7 +5334,7 @@
   "extra": {},
   "unit": "%",
   "period": "H2 2017",
-  "period_start": "2017-01-01",
+  "period_start": "2017-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5332,7 +5386,7 @@
   "extra": {},
   "unit": "%",
   "period": "H2 2018",
-  "period_start": "2018-01-01",
+  "period_start": "2018-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5384,7 +5438,7 @@
   "extra": {},
   "unit": "%",
   "period": "H2 2019",
-  "period_start": "2019-01-01",
+  "period_start": "2019-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5436,7 +5490,7 @@
   "extra": {},
   "unit": "%",
   "period": "H2 2020",
-  "period_start": "2020-01-01",
+  "period_start": "2020-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5488,7 +5542,7 @@
   "extra": {},
   "unit": "%",
   "period": "H2 2021",
-  "period_start": "2021-01-01",
+  "period_start": "2021-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5540,7 +5594,7 @@
   "extra": {},
   "unit": "%",
   "period": "H2 2022",
-  "period_start": "2022-01-01",
+  "period_start": "2022-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5592,7 +5646,7 @@
   "extra": {},
   "unit": "%",
   "period": "H2 2023",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5644,7 +5698,7 @@
   "extra": {},
   "unit": "%",
   "period": "H2 2024",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5673,7 +5727,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2024",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5702,7 +5756,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2024",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5731,7 +5785,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2024",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5760,7 +5814,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2024",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5789,7 +5843,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2024",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5818,7 +5872,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2024",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5847,7 +5901,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2024",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5876,7 +5930,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2024",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5905,7 +5959,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2024",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -5934,7 +5988,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2024",
-  "period_start": "2024-01-01",
+  "period_start": "2024-07-01",
   "publisher": "Knight Frank",
   "published_on": "2025-01-03",
   "source": {
@@ -6676,7 +6730,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2023",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -6728,7 +6782,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2023",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -6858,7 +6912,7 @@
   "extra": {},
   "unit": "units",
   "period": "2023 (H2 2023 report)",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -6884,7 +6938,7 @@
   "extra": {},
   "unit": "units",
   "period": "2023 (H2 2023 report)",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -6910,7 +6964,7 @@
   "extra": {},
   "unit": "units",
   "period": "2023 (H2 2023 report)",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -6936,7 +6990,7 @@
   "extra": {},
   "unit": "units",
   "period": "2023 (H2 2023 report)",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -6962,7 +7016,7 @@
   "extra": {},
   "unit": "units",
   "period": "2023 (H2 2023 report)",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -6992,7 +7046,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2023",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -7022,7 +7076,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2023",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -7052,7 +7106,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2023",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -7082,7 +7136,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2023",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -7112,7 +7166,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2023",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -7142,7 +7196,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2023",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -7172,7 +7226,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2023",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -7202,7 +7256,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2023",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -7232,7 +7286,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2023",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -7262,7 +7316,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2023",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -7314,7 +7368,7 @@
   "extra": {},
   "unit": "mn sq ft",
   "period": "H2 2023",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -7366,7 +7420,7 @@
   "extra": {},
   "unit": "mn sq ft",
   "period": "H2 2023",
-  "period_start": "2023-01-01",
+  "period_start": "2023-07-01",
   "publisher": "Knight Frank",
   "published_on": "2024-01-01",
   "source": {
@@ -9058,7 +9112,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2021",
-  "period_start": "2021-01-01",
+  "period_start": "2021-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -9136,7 +9190,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2021",
-  "period_start": "2021-01-01",
+  "period_start": "2021-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -9452,7 +9506,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2021",
-  "period_start": "2021-01-01",
+  "period_start": "2021-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -9482,7 +9536,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2021",
-  "period_start": "2021-01-01",
+  "period_start": "2021-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -9512,7 +9566,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2021",
-  "period_start": "2021-01-01",
+  "period_start": "2021-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -9542,7 +9596,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2021",
-  "period_start": "2021-01-01",
+  "period_start": "2021-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -9572,7 +9626,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2021",
-  "period_start": "2021-01-01",
+  "period_start": "2021-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -9602,7 +9656,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2021",
-  "period_start": "2021-01-01",
+  "period_start": "2021-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -9632,7 +9686,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2021",
-  "period_start": "2021-01-01",
+  "period_start": "2021-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -9662,7 +9716,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2021",
-  "period_start": "2021-01-01",
+  "period_start": "2021-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -9692,7 +9746,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2021",
-  "period_start": "2021-01-01",
+  "period_start": "2021-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -9722,7 +9776,7 @@
   },
   "unit": "INR per sqft",
   "period": "H2 2021",
-  "period_start": "2021-01-01",
+  "period_start": "2021-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -9774,7 +9828,7 @@
   "extra": {},
   "unit": "mn sq ft",
   "period": "H2 2021",
-  "period_start": "2021-01-01",
+  "period_start": "2021-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -9826,7 +9880,7 @@
   "extra": {},
   "unit": "mn sq ft",
   "period": "H2 2021",
-  "period_start": "2021-01-01",
+  "period_start": "2021-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -9982,7 +10036,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2015",
-  "period_start": "2015-01-01",
+  "period_start": "2015-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -10008,7 +10062,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2015",
-  "period_start": "2015-01-01",
+  "period_start": "2015-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -10086,7 +10140,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2016",
-  "period_start": "2016-01-01",
+  "period_start": "2016-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -10112,7 +10166,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2016",
-  "period_start": "2016-01-01",
+  "period_start": "2016-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -10190,7 +10244,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2017",
-  "period_start": "2017-01-01",
+  "period_start": "2017-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -10216,7 +10270,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2017",
-  "period_start": "2017-01-01",
+  "period_start": "2017-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -10294,7 +10348,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2018",
-  "period_start": "2018-01-01",
+  "period_start": "2018-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -10320,7 +10374,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2018",
-  "period_start": "2018-01-01",
+  "period_start": "2018-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -10398,7 +10452,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2019",
-  "period_start": "2019-01-01",
+  "period_start": "2019-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -10424,7 +10478,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2019",
-  "period_start": "2019-01-01",
+  "period_start": "2019-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -10502,7 +10556,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2020",
-  "period_start": "2020-01-01",
+  "period_start": "2020-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -10528,7 +10582,7 @@
   "extra": {},
   "unit": "units",
   "period": "H2 2020",
-  "period_start": "2020-01-01",
+  "period_start": "2020-07-01",
   "publisher": "Knight Frank",
   "published_on": "2022-01-01",
   "source": {
@@ -11660,7 +11714,7 @@
   "extra": {},
   "unit": "units",
   "period": "FY2021-22",
-  "period_start": null,
+  "period_start": "2021-04-01",
   "publisher": "PropEquity",
   "published_on": "2022-09-06",
   "source": {
@@ -11686,7 +11740,7 @@
   "extra": {},
   "unit": "units",
   "period": "FY2021-22",
-  "period_start": null,
+  "period_start": "2021-04-01",
   "publisher": "PropEquity",
   "published_on": "2022-09-06",
   "source": {
@@ -11764,7 +11818,7 @@
   "extra": {},
   "unit": "documents",
   "period": "FY2025-26",
-  "period_start": null,
+  "period_start": "2025-04-01",
   "publisher": "Gujarat Stamps & Registration Dept (via press)",
   "published_on": "2026-04-09",
   "source": {
@@ -11790,7 +11844,7 @@
   "extra": {},
   "unit": "INR crore",
   "period": "FY2025-26",
-  "period_start": null,
+  "period_start": "2025-04-01",
   "publisher": "Gujarat Stamps & Registration Dept (via press)",
   "published_on": "2026-04-09",
   "source": {
@@ -11816,7 +11870,7 @@
   "extra": {},
   "unit": "INR crore",
   "period": "FY2017-18",
-  "period_start": null,
+  "period_start": "2017-04-01",
   "publisher": "Gujarat Stamps & Registration Dept (via press)",
   "published_on": "2023-08-25",
   "source": {
@@ -11842,7 +11896,7 @@
   "extra": {},
   "unit": "INR crore",
   "period": "FY2020-21",
-  "period_start": null,
+  "period_start": "2020-04-01",
   "publisher": "Gujarat Stamps & Registration Dept (via press)",
   "published_on": "2023-08-25",
   "source": {
@@ -11868,7 +11922,7 @@
   "extra": {},
   "unit": "INR crore",
   "period": "FY2022-23",
-  "period_start": null,
+  "period_start": "2022-04-01",
   "publisher": "Gujarat Stamps & Registration Dept (via press)",
   "published_on": "2023-08-25",
   "source": {
@@ -18160,7 +18214,7 @@
   "extra": {},
   "unit": "units",
   "period": "2014 – H1 2019 (cumulative)",
-  "period_start": "2014-01-01",
+  "period_start": "2019-01-01",
   "publisher": "ANAROCK",
   "published_on": "2019-09-19",
   "source": {
@@ -18186,7 +18240,7 @@
   "extra": {},
   "unit": "units",
   "period": "2014 – H1 2019 (cumulative)",
-  "period_start": "2014-01-01",
+  "period_start": "2019-01-01",
   "publisher": "ANAROCK",
   "published_on": "2019-09-19",
   "source": {
@@ -19044,7 +19098,7 @@
   "extra": {},
   "unit": "INR lakh",
   "period": "FY2017-18",
-  "period_start": null,
+  "period_start": "2017-04-01",
   "publisher": "CREDAI (compiled Gujarat registration data, via press)",
   "published_on": "2023-08-30",
   "source": {
@@ -19070,7 +19124,7 @@
   "extra": {},
   "unit": "INR lakh",
   "period": "FY2022-23",
-  "period_start": null,
+  "period_start": "2022-04-01",
   "publisher": "CREDAI (compiled Gujarat registration data, via press)",
   "published_on": "2023-08-30",
   "source": {

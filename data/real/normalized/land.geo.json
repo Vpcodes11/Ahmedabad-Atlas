@@ -59,9 +59,21 @@
      "price_value",
      "event_date"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
    }
   ],
-  "notes": "Minimum (base) price Rs 2,75,000/sq m; estimated value Rs 111.70 crore (Apr 2025 list). Relisted in AMC's Nov 2025 13-plot e-auction (Nov 27-28, 2025) at Rs 111.70 crore per DeshGujarat 11 Nov 2025; not among plots reported sold on 28 Nov 2025.",
+  "notes": "Minimum (base) price Rs 2,75,000/sq m; estimated value Rs 111.70 crore (Apr 2025 list). Relisted in AMC's Nov 2025 13-plot e-auction (Nov 27-28, 2025) at Rs 111.70 crore per DeshGujarat 11 Nov 2025; not among plots reported sold on 28 Nov 2025. Also in AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) at Rs 2,75,000/sq m.",
   "locality_slug": "thaltej",
   "geo": {
    "lat": 23.0485393,
@@ -177,9 +189,21 @@
      "status",
      "notes"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
    }
   ],
-  "notes": "Nov 2025 e-auction: highest offer Rs 1,73,000/sq m by Shafalya Associates, total stated as Rs 158.83 crore (DeshGujarat 28 Nov 2025); DeshGujarat 18 Dec 2025 says Standing Committee approved sale to 'Safal Associates' for Rs 168.93 crore. Earlier listed Apr 2025 at Rs 1,70,000/sq m (Rs 166 crore). DeshGujarat 23 Jun 2024 listed TP 216 FP 93 as sold for Rs 166 crore to Durgesh Infrastructure in the June 2024 auction (Gujarat Samachar: Shilaj 9,765 sq m Rs 166.10 crore), yet the plot was relisted in 2025.",
+  "notes": "Nov 2025 e-auction: highest offer Rs 1,73,000/sq m by Shafalya Associates, total stated as Rs 158.83 crore (DeshGujarat 28 Nov 2025); DeshGujarat 18 Dec 2025 says Standing Committee approved sale to 'Safal Associates' for Rs 168.93 crore. Earlier listed Apr 2025 at Rs 1,70,000/sq m (Rs 166 crore). DeshGujarat 23 Jun 2024 listed TP 216 FP 93 as sold for Rs 166 crore to Durgesh Infrastructure in the June 2024 auction (Gujarat Samachar: Shilaj 9,765 sq m Rs 166.10 crore), yet the plot was relisted in 2025. Also in AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) at Rs 1,70,000/sq m.",
   "locality_slug": "shilaj",
   "geo": {
    "lat": 23.0544372,
@@ -261,9 +285,21 @@
      "event_date",
      "notes"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
    }
   ],
-  "notes": "Listed Apr 2025 (Rs 1,01,000/sq m; Rs 162.28 crore) and Nov 2025 (Rs 162.28 crore). Sep 2026 list (auction Oct 27/28, 2026) shows a Motera residential plot of 16,068 sq m at Rs 1,01,000/sq m, base Rs 162.29 crore (TP/FP not stated in that article; matched on identical area/rate). Outcome of Oct 2026 auction not found.",
+  "notes": "Listed Apr 2025 (Rs 1,01,000/sq m; Rs 162.28 crore) and Nov 2025 (Rs 162.28 crore). Sep 2026 list (auction Oct 27/28, 2026) shows a Motera residential plot of 16,068 sq m at Rs 1,01,000/sq m, base Rs 162.29 crore (TP/FP not stated in that article; matched on identical area/rate). Outcome of Oct 2026 auction not found. Also in AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) at Rs 1,01,000/sq m.",
   "locality_slug": "motera",
   "geo": {
    "lat": 23.0917717,
@@ -320,9 +356,21 @@
      "event_date",
      "notes"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
    }
   ],
-  "notes": "Estimated price Rs 103.25 crore.",
+  "notes": "Estimated price Rs 103.25 crore. Also in AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) at Rs 84,000/sq m.",
   "locality_slug": "chandkheda",
   "geo": {
    "lat": 23.1100643,
@@ -392,9 +440,21 @@
      "price_value",
      "event_date"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
    }
   ],
-  "notes": "Listed Apr 2025 and Nov 2025 (Rs 26.23 crore). Sep 2026 list (auction Oct 27/28, 2026): Vatva residential 6,558 sq m at Rs 40,000/sq m, Rs 26.23 crore (TP/FP not stated there; matched on identical area/rate). Outcome not found.",
+  "notes": "Listed Apr 2025 and Nov 2025 (Rs 26.23 crore). Sep 2026 list (auction Oct 27/28, 2026): Vatva residential 6,558 sq m at Rs 40,000/sq m, Rs 26.23 crore (TP/FP not stated there; matched on identical area/rate). Outcome not found. Also in AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) at Rs 40,000/sq m.",
   "locality_slug": "vatva",
   "geo": {
    "lat": 22.9589978,
@@ -477,9 +537,21 @@
      "price_value",
      "event_date"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
    }
   ],
-  "notes": "May 2026 e-auction: sold at Rs 2.52 lakh/sq m, transaction value Rs 205.9 crore vs upset Rs 205.8 crore; subject to AMC Standing Committee approval. Previously listed Apr 2025 and Nov 2025 (Rs 205.80 crore).",
+  "notes": "May 2026 e-auction: sold at Rs 2.52 lakh/sq m, transaction value Rs 205.9 crore vs upset Rs 205.8 crore; subject to AMC Standing Committee approval. Previously listed Apr 2025 and Nov 2025 (Rs 205.80 crore). Also in AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) at Rs 2,52,000/sq m.",
   "locality_slug": "sindhu-bhavan-road",
   "geo": {
    "lat": 23.0414523,
@@ -574,9 +646,21 @@
      "price_value",
      "event_date"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
    }
   ],
-  "notes": "May 2026: final bid Rs 3.16 lakh/sq m, Rs 159.9 crore vs reserve Rs 127.5 crore (DeshGujarat 7 May 2026). Area stated as 5,085 sq m (May 2026) but 5,058 sq m in Apr 2025 list; DeshGujarat 11 May 2026 describes the Mango Hotel plot as 2,521 sq m sold at Rs 3.16 lakh/sq m for Rs 159.70 crore - sources conflict on area.",
+  "notes": "May 2026: final bid Rs 3.16 lakh/sq m, Rs 159.9 crore vs reserve Rs 127.5 crore (DeshGujarat 7 May 2026). Area stated as 5,085 sq m (May 2026) but 5,058 sq m in Apr 2025 list; DeshGujarat 11 May 2026 describes the Mango Hotel plot as 2,521 sq m sold at Rs 3.16 lakh/sq m for Rs 159.70 crore - sources conflict on area. Also in AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) at Rs 2,52,000/sq m (area 5,058 sq m).",
   "locality_slug": "bodakdev",
   "geo": {
    "lat": 23.0445921,
@@ -645,9 +729,33 @@
      "status",
      "notes"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
+   },
+   {
+    "url": "https://propnewstime.com/getdetailsStories/MTE5NzQ=/ahmedabad-municipal-corporation-earns-over-inr-235-crore-from-successful-plot-auction",
+    "name": "PropNewsTime",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "price_value",
+     "status",
+     "notes"
+    ]
    }
   ],
-  "notes": "Apr 2025 list: estimated Rs 9.63 crore. DeshGujarat 23 Jun 2024 listed TP 21 FP 375 Motera as sold for Rs 9.73 crore (Pramukh Imaging Center); Construction World (4 Nov 2024) reports a 963 sq m Motera plot fetched Rs 151 million. Sources do not reconcile.",
+  "notes": "Apr 2025 list: estimated Rs 9.63 crore. DeshGujarat 23 Jun 2024 listed TP 21 FP 375 Motera as sold for Rs 9.73 crore (Pramukh Imaging Center); Construction World (4 Nov 2024) reports a 963 sq m Motera plot fetched Rs 151 million. Sources do not reconcile. Also in AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) at Rs 1,00,000/sq m. PropNewsTime (Nov 2024): 963 sq m Motera plot, base Rs 1 lakh/sq m, sold at Rs 1.57 lakh/sq m (Rs 15.11 crore).",
   "locality_slug": "motera",
   "geo": {
    "lat": 23.0917717,
@@ -716,9 +824,21 @@
      "event_date",
      "notes"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
    }
   ],
-  "notes": "Estimated Rs 8.13 crore (DeshGujarat; Gujarat Samachar shows Rs 8.93 crore). Relisted Nov 2025; not among plots reported sold.",
+  "notes": "Estimated Rs 8.13 crore (DeshGujarat; Gujarat Samachar shows Rs 8.93 crore). Relisted Nov 2025; not among plots reported sold. Also in AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) at Rs 75,000/sq m.",
   "locality_slug": "nikol",
   "geo": {
    "lat": 23.0589329,
@@ -1132,9 +1252,21 @@
      "price_value",
      "event_date"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
    }
   ],
-  "notes": "Highest offer Rs 88,000/sq m by Nasit Asset Holdings and Developers, Rs 51.92 crore; approved (DeshGujarat 18 Dec 2025 calls it TP Scheme 113). PropNewsTime gives base rate as Rs 86,000/sq m.",
+  "notes": "Highest offer Rs 88,000/sq m by Nasit Asset Holdings and Developers, Rs 51.92 crore; approved (DeshGujarat 18 Dec 2025 calls it TP Scheme 113). PropNewsTime gives base rate as Rs 86,000/sq m. Also in AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) at Rs 86,000/sq m (Vastral 5,900 sq m).",
   "locality_slug": "vastral",
   "geo": {
    "lat": 22.9948656,
@@ -2429,10 +2561,10 @@
   "block_no": null,
   "area_sqm": 66168,
   "area_original": "66168 sqm",
-  "land_use": "unknown",
-  "price_value": null,
-  "price_unit": "",
-  "price_kind": null,
+  "land_use": "commercial",
+  "price_value": 76000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
   "status": "sold",
   "event_date": "2024-06-18",
   "lat": null,
@@ -2461,9 +2593,32 @@
      "status",
      "notes"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
+   },
+   {
+    "url": "https://propnewstime.com/getdetailsStories/Nzk3MA==/amc-s-land-auction-fetches-inr-60-34-crore-exceeding-base-prices",
+    "name": "PropNewsTime",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "price_value",
+     "status",
+     "notes"
+    ]
    }
   ],
-  "notes": "June 2024 e-auction result: sold for Rs 519.41 crore to Lulu International Company (DeshGujarat 23 Jun 2024). Area 66,168 sq m per Gujarat Samachar table. Near Balaji Agora Mall on SP Ring Road (DeshGujarat).",
+  "notes": "June 2024 e-auction result: sold for Rs 519.41 crore to Lulu International Company (DeshGujarat 23 Jun 2024). Area 66,168 sq m per Gujarat Samachar table. Near Balaji Agora Mall on SP Ring Road (DeshGujarat). Base price Rs 76,000/sq m and use per AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) (matched by locality+area). PropNewsTime: final price Rs 78,500/sq m vs base Rs 76,000/sq m; buyer LuLu International Shopping Malls Pvt Ltd; sold 18 Jun 2024.",
   "locality_slug": "chandkheda",
   "geo": {
    "lat": 23.1100643,
@@ -2485,10 +2640,10 @@
   "block_no": null,
   "area_sqm": 4658,
   "area_original": "4658 sqm",
-  "land_use": "unknown",
-  "price_value": null,
-  "price_unit": "",
-  "price_kind": null,
+  "land_use": "commercial",
+  "price_value": 270000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
   "status": "sold",
   "event_date": "2024-06-18",
   "lat": null,
@@ -2517,9 +2672,33 @@
      "status",
      "notes"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
+   },
+   {
+    "url": "https://propnewstime.com/getdetailsStories/MTE5NzQ=/ahmedabad-municipal-corporation-earns-over-inr-235-crore-from-successful-plot-auction",
+    "name": "PropNewsTime",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "price_value",
+     "status",
+     "notes"
+    ]
    }
   ],
-  "notes": "June 2024 e-auction result: sold for Rs 126.69 crore to Niyogi Enterprises Pvt Ltd (DeshGujarat 23 Jun 2024). Area 4,658 sq m per Gujarat Samachar table. Construction World (4 Nov 2024) separately reports a 4,658 sq m Bodakdev plot priced at Rs 2.70 lakh/sq m sold at Rs 3.07 lakh/sq m (Rs 1.43 billion) in a later AMC auction; relation to this record unclear.",
+  "notes": "June 2024 e-auction result: sold for Rs 126.69 crore to Niyogi Enterprises Pvt Ltd (DeshGujarat 23 Jun 2024). Area 4,658 sq m per Gujarat Samachar table. Construction World (4 Nov 2024) separately reports a 4,658 sq m Bodakdev plot priced at Rs 2.70 lakh/sq m sold at Rs 3.07 lakh/sq m (Rs 1.43 billion) in a later AMC auction; relation to this record unclear. Base price Rs 270,000/sq m and use per AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) (matched by locality+area). PropNewsTime (Nov 2024): in a later 13-plot AMC auction a 4,658 sq m Bodakdev plot (base Rs 2.70 lakh/sq m, Rs 125.76 crore) sold at Rs 3.07 lakh/sq m for Rs 143 crore, subject to Standing Committee approval.",
   "locality_slug": "bodakdev",
   "geo": {
    "lat": 23.0445921,
@@ -2541,10 +2720,10 @@
   "block_no": null,
   "area_sqm": 3740,
   "area_original": "3740 sqm",
-  "land_use": "unknown",
-  "price_value": null,
-  "price_unit": "",
-  "price_kind": null,
+  "land_use": "commercial",
+  "price_value": 80000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
   "status": "sold",
   "event_date": "2024-06-18",
   "lat": null,
@@ -2585,9 +2764,21 @@
      "price_value",
      "notes"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
    }
   ],
-  "notes": "June 2024 e-auction result: sold for Rs 68.44 crore to Tamir Infrastructure Pr[ivate] (DeshGujarat 23 Jun 2024). Area 3,740 sq m per Gujarat Samachar table. PropNewsTime (May 2026) reports AMC cancelled sale of a Makarba plot valued ~Rs 68 crore after Disturbed Areas Act permission was denied.",
+  "notes": "June 2024 e-auction result: sold for Rs 68.44 crore to Tamir Infrastructure Pr[ivate] (DeshGujarat 23 Jun 2024). Area 3,740 sq m per Gujarat Samachar table. PropNewsTime (May 2026) reports AMC cancelled sale of a Makarba plot valued ~Rs 68 crore after Disturbed Areas Act permission was denied. Base price Rs 80,000/sq m and use per AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) (matched by locality+area).",
   "locality_slug": "makarba",
   "geo": {
    "lat": 22.996342,
@@ -2609,10 +2800,10 @@
   "block_no": null,
   "area_sqm": 3710,
   "area_original": "3710 sqm",
-  "land_use": "unknown",
-  "price_value": null,
-  "price_unit": "",
-  "price_kind": null,
+  "land_use": "commercial",
+  "price_value": 77000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
   "status": "sold",
   "event_date": "2024-06-18",
   "lat": null,
@@ -2641,9 +2832,21 @@
      "status",
      "notes"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
    }
   ],
-  "notes": "June 2024 e-auction result: sold for Rs 42.29 crore to RVR Homes LLP (DeshGujarat 23 Jun 2024). Area 3,710 sq m per Gujarat Samachar table.",
+  "notes": "June 2024 e-auction result: sold for Rs 42.29 crore to RVR Homes LLP (DeshGujarat 23 Jun 2024). Area 3,710 sq m per Gujarat Samachar table. Base price Rs 77,000/sq m and use per AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) (matched by locality+area).",
   "locality_slug": "makarba",
   "geo": {
    "lat": 22.996342,
@@ -2665,10 +2868,10 @@
   "block_no": null,
   "area_sqm": 1895,
   "area_original": "1895 sqm",
-  "land_use": "unknown",
-  "price_value": null,
-  "price_unit": "",
-  "price_kind": null,
+  "land_use": "commercial",
+  "price_value": 72000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
   "status": "sold",
   "event_date": "2024-06-18",
   "lat": null,
@@ -2697,9 +2900,21 @@
      "status",
      "notes"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
    }
   ],
-  "notes": "June 2024 e-auction result: sold for Rs 14.02 crore to Jaiswal World Wild LLP (DeshGujarat 23 Jun 2024). Area 1,895 sq m per Gujarat Samachar table.",
+  "notes": "June 2024 e-auction result: sold for Rs 14.02 crore to Jaiswal World Wild LLP (DeshGujarat 23 Jun 2024). Area 1,895 sq m per Gujarat Samachar table. Base price Rs 72,000/sq m and use per AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) (matched by locality+area).",
   "locality_slug": "nikol",
   "geo": {
    "lat": 23.0589329,
@@ -2721,10 +2936,10 @@
   "block_no": null,
   "area_sqm": 1971,
   "area_original": "1971 sqm",
-  "land_use": "unknown",
-  "price_value": null,
-  "price_unit": "",
-  "price_kind": null,
+  "land_use": "commercial",
+  "price_value": 65000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
   "status": "sold",
   "event_date": "2024-06-18",
   "lat": null,
@@ -2753,9 +2968,32 @@
      "status",
      "notes"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
+   },
+   {
+    "url": "https://propnewstime.com/getdetailsStories/Nzk3MA==/amc-s-land-auction-fetches-inr-60-34-crore-exceeding-base-prices",
+    "name": "PropNewsTime",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "price_value",
+     "status",
+     "notes"
+    ]
    }
   ],
-  "notes": "June 2024 e-auction result: sold for Rs 18.72 crore to SLN Constructions Co. (DeshGujarat 23 Jun 2024). Area 1,971 sq m per Gujarat Samachar table.",
+  "notes": "June 2024 e-auction result: sold for Rs 18.72 crore to SLN Constructions Co. (DeshGujarat 23 Jun 2024). Area 1,971 sq m per Gujarat Samachar table. Base price Rs 65,000/sq m and use per AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) (matched by locality+area). PropNewsTime: sold at Rs 95,000/sq m (Rs 18.72 crore).",
   "locality_slug": null,
   "geo": {
    "accuracy": "unverified"
@@ -2774,10 +3012,10 @@
   "block_no": null,
   "area_sqm": 1672,
   "area_original": "1672 sqm",
-  "land_use": "unknown",
-  "price_value": null,
-  "price_unit": "",
-  "price_kind": null,
+  "land_use": "commercial",
+  "price_value": 60000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
   "status": "sold",
   "event_date": "2024-06-18",
   "lat": null,
@@ -2806,9 +3044,32 @@
      "status",
      "notes"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
+   },
+   {
+    "url": "https://propnewstime.com/getdetailsStories/Nzk3MA==/amc-s-land-auction-fetches-inr-60-34-crore-exceeding-base-prices",
+    "name": "PropNewsTime",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "price_value",
+     "status",
+     "notes"
+    ]
    }
   ],
-  "notes": "June 2024 e-auction result: sold for Rs 26.25 crore to Avenue Super Market Limited (DeshGujarat 23 Jun 2024). Area 1,672 sq m per Gujarat Samachar table.",
+  "notes": "June 2024 e-auction result: sold for Rs 26.25 crore to Avenue Super Market Limited (DeshGujarat 23 Jun 2024). Area 1,672 sq m per Gujarat Samachar table. Base price Rs 60,000/sq m and use per AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) (matched by locality+area). PropNewsTime reports the Isanpur commercial plot sold for Rs 10.03 crore at Rs 1.57 lakh/sq m vs base Rs 60,000/sq m - conflicts with DeshGujarat's Rs 26.25 crore.",
   "locality_slug": "isanpur",
   "geo": {
    "lat": 22.9811295,
@@ -2828,12 +3089,12 @@
   "original_plot_no": null,
   "survey_no": null,
   "block_no": null,
-  "area_sqm": null,
-  "area_original": null,
-  "land_use": "unknown",
-  "price_value": null,
-  "price_unit": "",
-  "price_kind": null,
+  "area_sqm": 970,
+  "area_original": "970 sqm",
+  "land_use": "commercial",
+  "price_value": 50000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
   "status": "sold",
   "event_date": "2024-06-18",
   "lat": null,
@@ -2851,9 +3112,32 @@
      "status",
      "notes"
     ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
+   },
+   {
+    "url": "https://propnewstime.com/getdetailsStories/Nzk3MA==/amc-s-land-auction-fetches-inr-60-34-crore-exceeding-base-prices",
+    "name": "PropNewsTime",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "price_value",
+     "status",
+     "notes"
+    ]
    }
   ],
-  "notes": "June 2024 e-auction result: sold for Rs 5.04 crore to Akar Builder (DeshGujarat 23 Jun 2024).",
+  "notes": "June 2024 e-auction result: sold for Rs 5.04 crore to Akar Builder (DeshGujarat 23 Jun 2024). Base price Rs 50,000/sq m and use per AMC 22-plot e-auction list (tender of 12 Mar 2024; auction held 18-21 Jun 2024 per Gujarat Samachar) (matched by locality+area, Narol had a single 970 sq m plot in the list). PropNewsTime: Narol TP 56 commercial plot sold for Rs 5.04 crore, slightly above base Rs 50,000/sq m.",
   "locality_slug": "narol",
   "geo": {
    "lat": 22.9483926,
@@ -12032,6 +12316,748 @@
   "geo": {
    "lat": 23.2276443,
    "lon": 72.6221356,
+   "accuracy": "locality",
+   "source": "locality_reference_point"
+  }
+ },
+ {
+  "ingest_key": "land:e541b6aceb40a478",
+  "title": "AMC Chandkheda commercial plot (3,657 sq m)",
+  "issuer": "Amdavad Municipal Corporation (AMC) Estate Department",
+  "village": null,
+  "locality": "Chandkheda",
+  "tp_scheme": null,
+  "final_plot_no": null,
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 3657,
+  "area_original": "3657 sqm",
+  "land_use": "commercial",
+  "price_value": 87000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2024-06-18",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-sets-22-plots-for-auctions-to-raise-over-rs-1-000-cr",
+    "name": "Gujarat Samachar (English), 13 Mar 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value"
+    ]
+   }
+  ],
+  "notes": "Listed in AMC 22-plot e-auction (tender 12 Mar 2024; auction postponed to 18-21 Jun 2024). TP/FP not stated.",
+  "locality_slug": "chandkheda",
+  "geo": {
+   "lat": 23.1100643,
+   "lon": 72.5811205,
+   "accuracy": "locality",
+   "source": "locality_reference_point"
+  }
+ },
+ {
+  "ingest_key": "land:5323610dbe55c7bd",
+  "title": "AMC Chandkheda residential plot (32,296 sq m)",
+  "issuer": "Amdavad Municipal Corporation (AMC) Estate Department",
+  "village": null,
+  "locality": "Chandkheda",
+  "tp_scheme": null,
+  "final_plot_no": null,
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 32296,
+  "area_original": "32296 sqm",
+  "land_use": "residential",
+  "price_value": 85000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2024-06-18",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-sets-22-plots-for-auctions-to-raise-over-rs-1-000-cr",
+    "name": "Gujarat Samachar (English), 13 Mar 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value"
+    ]
+   }
+  ],
+  "notes": "Listed in AMC 22-plot e-auction (tender 12 Mar 2024; auction postponed to 18-21 Jun 2024). TP/FP not stated.",
+  "locality_slug": "chandkheda",
+  "geo": {
+   "lat": 23.1100643,
+   "lon": 72.5811205,
+   "accuracy": "locality",
+   "source": "locality_reference_point"
+  }
+ },
+ {
+  "ingest_key": "land:f59fcc56f3171df7",
+  "title": "AMC Chandkheda residential plot (24,085 sq m)",
+  "issuer": "Amdavad Municipal Corporation (AMC) Estate Department",
+  "village": null,
+  "locality": "Chandkheda",
+  "tp_scheme": null,
+  "final_plot_no": null,
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 24085,
+  "area_original": "24085 sqm",
+  "land_use": "residential",
+  "price_value": 85000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2024-06-18",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-sets-22-plots-for-auctions-to-raise-over-rs-1-000-cr",
+    "name": "Gujarat Samachar (English), 13 Mar 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value"
+    ]
+   }
+  ],
+  "notes": "Listed in AMC 22-plot e-auction (tender 12 Mar 2024; auction postponed to 18-21 Jun 2024). TP/FP not stated.",
+  "locality_slug": "chandkheda",
+  "geo": {
+   "lat": 23.1100643,
+   "lon": 72.5811205,
+   "accuracy": "locality",
+   "source": "locality_reference_point"
+  }
+ },
+ {
+  "ingest_key": "land:a201d9ab03267a6d",
+  "title": "AMC Nikol residential plot (5,741 sq m)",
+  "issuer": "Amdavad Municipal Corporation (AMC) Estate Department",
+  "village": null,
+  "locality": "Nikol",
+  "tp_scheme": null,
+  "final_plot_no": null,
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 5741,
+  "area_original": "5741 sqm",
+  "land_use": "residential",
+  "price_value": 70000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "sold",
+  "event_date": "2024-06-18",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-to-sell-22-plots-to-raise-over-2-crore",
+    "name": "Gujarat Samachar (English), 6 Jun 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value",
+     "event_date"
+    ]
+   },
+   {
+    "url": "https://english.gujaratsamachar.com/news/gujarat/amc-sets-22-plots-for-auctions-to-raise-over-rs-1-000-cr",
+    "name": "Gujarat Samachar (English), 13 Mar 2024",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "land_use",
+     "price_value"
+    ]
+   },
+   {
+    "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/amc-auctions-four-plots-earns-236-crore/64437",
+    "name": "Construction World",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "status",
+     "notes"
+    ]
+   },
+   {
+    "url": "https://propnewstime.com/getdetailsStories/MTE5NzQ=/ahmedabad-municipal-corporation-earns-over-inr-235-crore-from-successful-plot-auction",
+    "name": "PropNewsTime",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "price_value",
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "Listed in AMC 22-plot e-auction (tender 12 Mar 2024; auction postponed to 18-21 Jun 2024). TP/FP not stated. Construction World (4 Nov 2024) reports a 5,741 sq m Nikol plot sold for Rs 860 million in a later AMC auction (subject to Standing Committee approval). PropNewsTime: base Rs 70,000/sq m, sold at Rs 86,000/sq m, Rs 49.37 crore.",
+  "locality_slug": "nikol",
+  "geo": {
+   "lat": 23.0589329,
+   "lon": 72.6718737,
+   "accuracy": "locality",
+   "source": "locality_reference_point"
+  }
+ },
+ {
+  "ingest_key": "land:88f6b1072cbd11ad",
+  "title": "AMC Bodakdev commercial plot adjacent/opposite Rajpath Club (4,626 sq m)",
+  "issuer": "Amdavad Municipal Corporation (AMC) Estate Department",
+  "village": null,
+  "locality": "Bodakdev",
+  "tp_scheme": null,
+  "final_plot_no": null,
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 4626,
+  "area_original": "4626 sqm",
+  "land_use": "commercial",
+  "price_value": 289000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "sold",
+  "event_date": "2024-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://www.constructionworld.in/amp/Latest-Construction-News/ahmedabad-municipal-corporation-proposes-auction-of-10-bn-worth-plots/47441",
+    "name": "Construction World",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "price_value",
+     "notes"
+    ]
+   },
+   {
+    "url": "https://www.vibesofindia.com/amc-plot-fetches-record-rs-148-crore-in-e-auction/",
+    "name": "Vibes of India (30 Jan 2024)",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "price_value",
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "Construction World: proposed base rate Rs 2.89 lakh/sq m (8-plot proposal, reserve total Rs 8.35 billion). Vibes of India (30 Jan 2024): sold at Rs 3.20 lakh/sq m for Rs 148 crore to Gujarat Tea Processors and Makers Limited.",
+  "locality_slug": "bodakdev",
+  "geo": {
+   "lat": 23.0445921,
+   "lon": 72.517344,
+   "accuracy": "locality",
+   "source": "locality_reference_point"
+  }
+ },
+ {
+  "ingest_key": "land:bb7f1cc612a681d2",
+  "title": "AMC Bodakdev commercial plot (3,469 sq m)",
+  "issuer": "Amdavad Municipal Corporation (AMC) Estate Department",
+  "village": null,
+  "locality": "Bodakdev",
+  "tp_scheme": null,
+  "final_plot_no": null,
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 3469,
+  "area_original": "3469 sqm",
+  "land_use": "commercial",
+  "price_value": 270000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2024-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://www.vibesofindia.com/amc-plot-fetches-record-rs-148-crore-in-e-auction/",
+    "name": "Vibes of India (30 Jan 2024)",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "price_value",
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "Offered in AMC Jan 2024 e-auction; no takers reported on first day.",
+  "locality_slug": "bodakdev",
+  "geo": {
+   "lat": 23.0445921,
+   "lon": 72.517344,
+   "accuracy": "locality",
+   "source": "locality_reference_point"
+  }
+ },
+ {
+  "ingest_key": "land:11b0f5385e8828cc",
+  "title": "AMC Bodakdev commercial plot (2,520 sq m)",
+  "issuer": "Amdavad Municipal Corporation (AMC) Estate Department",
+  "village": null,
+  "locality": "Bodakdev",
+  "tp_scheme": null,
+  "final_plot_no": null,
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 2520,
+  "area_original": "2520 sqm",
+  "land_use": "commercial",
+  "price_value": 252000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "unknown",
+  "event_date": "2024-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://www.vibesofindia.com/amc-plot-fetches-record-rs-148-crore-in-e-auction/",
+    "name": "Vibes of India (30 Jan 2024)",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "price_value",
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "Offered in AMC Jan 2024 e-auction; no takers reported on first day.",
+  "locality_slug": "bodakdev",
+  "geo": {
+   "lat": 23.0445921,
+   "lon": 72.517344,
+   "accuracy": "locality",
+   "source": "locality_reference_point"
+  }
+ },
+ {
+  "ingest_key": "land:30c109adf4c12993",
+  "title": "AMC Bodakdev commercial plot near @Mango off Sindhu Bhavan Road (13,222 sq m, TP 50)",
+  "issuer": "Amdavad Municipal Corporation (AMC) Estate Department",
+  "village": null,
+  "locality": "Sindhu Bhavan Road",
+  "tp_scheme": "50",
+  "final_plot_no": null,
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 13222,
+  "area_original": "13222 sqm",
+  "land_use": "commercial",
+  "price_value": 252000,
+  "price_unit": "per_sqm",
+  "price_kind": "reserve",
+  "status": "unknown",
+  "event_date": "2024-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://www.constructionworld.in/amp/Latest-Construction-News/ahmedabad-municipal-corporation-proposes-auction-of-10-bn-worth-plots/47441",
+    "name": "Construction World",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "price_value",
+     "notes"
+    ]
+   },
+   {
+    "url": "https://www.vibesofindia.com/amc-plot-fetches-record-rs-148-crore-in-e-auction/",
+    "name": "Vibes of India (30 Jan 2024)",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "price_value",
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "Reserve Rs 3.33 billion. Vibes of India: TP 50 Bodakdev final plot valued Rs 333 crore failed to attract bidders. Later split/listed as FP 353/Part 1 and Part 2 (8,167 + 5,058 sq m) in 2024-2025 lists - see those records.",
+  "locality_slug": "sindhu-bhavan-road",
+  "geo": {
+   "lat": 23.0414523,
+   "lon": 72.4924287,
+   "accuracy": "locality",
+   "source": "locality_reference_point"
+  }
+ },
+ {
+  "ingest_key": "land:e442fb21faf52c64",
+  "title": "AMC Makarba plot (3,799 sq m)",
+  "issuer": "Amdavad Municipal Corporation (AMC) Estate Department",
+  "village": null,
+  "locality": "Makarba",
+  "tp_scheme": null,
+  "final_plot_no": null,
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 3799,
+  "area_original": "3799 sqm",
+  "land_use": "unknown",
+  "price_value": 50000,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "sold",
+  "event_date": "2024-01-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://propnewstime.com/getdetailsStories/MTE5NzQ=/ahmedabad-municipal-corporation-earns-over-inr-235-crore-from-successful-plot-auction",
+    "name": "PropNewsTime",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "price_value",
+     "status",
+     "notes"
+    ]
+   },
+   {
+    "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/amc-auctions-four-plots-earns-236-crore/64437",
+    "name": "Construction World",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "13-plot AMC auction (reported 4 Nov 2024): sold at Rs 75,000/sq m, Rs 28.49 crore vs base Rs 19 crore; subject to Standing Committee approval.",
+  "locality_slug": "makarba",
+  "geo": {
+   "lat": 22.996342,
+   "lon": 72.5043085,
+   "accuracy": "locality",
+   "source": "locality_reference_point"
+  }
+ },
+ {
+  "ingest_key": "land:d601932452dbdb80",
+  "title": "Dholera SIR residential/mixed-use plot, TP Scheme 2A FP 297 (Part)",
+  "issuer": "Dholera Industrial City Development Limited (DICDL)",
+  "village": null,
+  "locality": "Dholera",
+  "tp_scheme": "2A",
+  "final_plot_no": "297 (Part)",
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": null,
+  "area_original": null,
+  "land_use": "residential",
+  "price_value": null,
+  "price_unit": "",
+  "price_kind": null,
+  "status": "sold",
+  "event_date": "2023-11-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://deshgujarat.com/2023/11/30/dholera-sir-completes-first-ever-land-auction-of-plot/",
+    "name": "DeshGujarat (30 Nov 2023)",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "tp_scheme",
+     "final_plot_no",
+     "land_use",
+     "status",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "DICDL e-auction for multistorey residential/mixed-use development; four eligible applicants; won by JV of Gap Associates Pvt Ltd, BMS Projects Pvt Ltd and SUN Realty Partnership. First real-estate plot allotted in Dholera SIR. Area and price not published in source.",
+  "locality_slug": "dholera",
+  "geo": {
+   "lat": 22.2495856,
+   "lon": 72.1959892,
+   "accuracy": "locality",
+   "source": "locality_reference_point"
+  }
+ },
+ {
+  "ingest_key": "land:dfa0052c5dbfdac7",
+  "title": "GIFT City domestic-zone residential plot (9,400 sq m) - development rights tender",
+  "issuer": "GIFT City (Gujarat International Finance Tec-City Co. Ltd)",
+  "village": null,
+  "locality": "GIFT City",
+  "tp_scheme": null,
+  "final_plot_no": null,
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 9400,
+  "area_original": "9400 sqm",
+  "land_use": "residential",
+  "price_value": null,
+  "price_unit": "",
+  "price_kind": null,
+  "status": "sold",
+  "event_date": null,
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://constrofacilitator.com/yogi-construction-buys-residential-plot-for-rs-450-crore/",
+    "name": "Constro Facilitator",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "notes",
+     "status"
+    ]
+   },
+   {
+    "url": "https://propnewstime.com/getdetailsStories/NTU0MQ==/gift-city-sees-record-bid-of-inr-3870-per-sq-ft-for-residential-project",
+    "name": "PropNewsTime",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "area_value",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "GIFT City allots development rights (DR) per sq ft of built-up area rather than selling land. Bids invited for ~11.60 lakh sq ft DR; base DR price ~Rs 1,600/sq ft; winning bid Rs 3,870/sq ft (plus 6% stamp duty) by Yogi Construction Company, ~Rs 450 crore; second Nila Spaces Ltd at Rs 3,636/sq ft; ~14 bidders. Price fields left null because rates are per sq ft of DR, not land area. Date of bid not stated in sources read.",
+  "locality_slug": "gift-city",
+  "geo": {
+   "lat": 23.1629053,
+   "lon": 72.688695,
+   "accuracy": "locality",
+   "source": "locality_reference_point"
+  }
+ },
+ {
+  "ingest_key": "land:7e567f4780d31257",
+  "title": "Sabarmati Riverfront plots near Vallabh Sadan (2 plots) - development rights auction",
+  "issuer": "Sabarmati Riverfront Development Corporation Ltd",
+  "village": null,
+  "locality": "Ashram Road",
+  "tp_scheme": null,
+  "final_plot_no": null,
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": null,
+  "area_original": null,
+  "land_use": "commercial",
+  "price_value": 23676,
+  "price_unit": "per_sqm",
+  "price_kind": "upset_price",
+  "status": "sold",
+  "event_date": "2024-09-13",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://www.aurumproptech.in/pulse/media/gift-city-ahmedabad-real-estate-development-rights-riverfront-pricing",
+    "name": "Aurum PropTech Pulse",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "price_value",
+     "event_date",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "Two plots auctioned on 13 Sep 2024; base price for one Rs 23,676/sq m with highest bid Rs 26,000/sq m (described as commercial development rights). Plot-level areas not stated.",
+  "locality_slug": "ashram-road",
+  "geo": {
+   "lat": 23.0182638,
+   "lon": 72.5682748,
+   "accuracy": "locality",
+   "source": "locality_reference_point"
+  }
+ },
+ {
+  "ingest_key": "land:05ff1e6ffe622b0a",
+  "title": "Aaiji Residency 477 (plotted residential scheme), Dholera SIR",
+  "issuer": "Aaiji Infraspace (OPC) Pvt. Ltd. (Aaiji Group)",
+  "village": "Kadipur",
+  "locality": "Dholera",
+  "tp_scheme": null,
+  "final_plot_no": "915/1",
+  "original_plot_no": null,
+  "survey_no": "477",
+  "block_no": null,
+  "area_sqm": 10809,
+  "area_original": "10809 sqm",
+  "land_use": "residential",
+  "price_value": null,
+  "price_unit": "",
+  "price_kind": null,
+  "status": "available",
+  "event_date": "2025-07-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://www.nbmcw.com/news/aaiji-groups-rera-approved-plot-project-aaiji-residency-477-launched-in-dholera-sir.html",
+    "name": "NBM&CW (29 Jul 2025)",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "title",
+     "village",
+     "survey_no",
+     "final_plot_no",
+     "area_value",
+     "land_use",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "Developer plotted scheme on 10,809 sq m of non-agricultural land; reported as registered with Gujarat RERA (registration number not given in source). Individual plot sizes and prices not published in source. Status 'available' = launched for sale per July 2025 report.",
+  "locality_slug": "dholera",
+  "geo": {
+   "lat": 22.2495856,
+   "lon": 72.1959892,
+   "accuracy": "locality",
+   "source": "locality_reference_point"
+  }
+ },
+ {
+  "ingest_key": "land:e2bd086c513d2371",
+  "title": "Arvind SmartSpaces residential plotted development, Sanand-Nalsarovar Road (150 acres)",
+  "issuer": "Arvind SmartSpaces Limited",
+  "village": null,
+  "locality": "Sanand",
+  "tp_scheme": null,
+  "final_plot_no": null,
+  "original_plot_no": null,
+  "survey_no": null,
+  "block_no": null,
+  "area_sqm": 607028.46336,
+  "area_original": "150 acre",
+  "land_use": "residential",
+  "price_value": null,
+  "price_unit": "",
+  "price_kind": null,
+  "status": "unknown",
+  "event_date": "2025-02-01",
+  "lat": null,
+  "lon": null,
+  "geo_method": null,
+  "sources": [
+   {
+    "url": "https://www.constructionworld.in/latest-construction-news/real-estate-news/arvind-smartspaces-expands-portfolio-with-sanand-project/69123",
+    "name": "Construction World (17 Feb 2025)",
+    "type": "news",
+    "retrieved": "2026-12-10",
+    "fields": [
+     "title",
+     "locality",
+     "area_value",
+     "land_use",
+     "notes"
+    ]
+   }
+  ],
+  "notes": "Developer plotted scheme announced Feb 2025 (acquisition); estimated top-line potential approx Rs 6 billion. Project name, RERA number, plot sizes and per-plot prices not published in source.",
+  "locality_slug": "sanand",
+  "geo": {
+   "lat": 22.9924509,
+   "lon": 72.3825613,
    "accuracy": "locality",
    "source": "locality_reference_point"
   }

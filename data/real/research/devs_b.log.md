@@ -22,3 +22,39 @@
 
 ## Venus Infrastructure & Developers
 - Official site venusinfra.in (SSR). venusinfra.com is a parked lander. 6 current projects (Universe, Goodwill Tower GIFT, Stratum, Planet, Deshna, Pashmina) with RERA where shown; 22 Ahmedabad completed projects from /projects/completed (year+locality). Excluded Venus Pahel Phase I/II (Vadodara). No coordinates on pages.
+
+## Saanvi Nirman
+- saanvinirman.com (WordPress; listings JS-loaded). Project list obtained from site's WP REST API (/wp-json/wp/v2/saanvi-project, /skydeck_project): 10 + 5 projects; each project page read (RERA, status, units, map embed). Skydeck pages have no map embed.
+
+## Global fix (2026-12-12)
+- Per coordinator: removed RERA numbers that appear on more than one project page (Gala Goldcrest / Gala Eternia shared RAA00144/140917).
+
+## Samatva Group
+- samatvagroup.com (WP). 4 projects from projects page / homepage table (status, configs); project pages show addresses but no RERA text or map coords. Project-tree page is empty.
+
+## Vishwanath Builders
+- vishwanathbuilders.com (PHP; intermittent 504/409 rate-limit, needed retries with pauses). Ongoing/delivered pages: Sarathya West, Sanidhya, GIFT City, Samam, South Rayz, Shivranjani (manekbaug), North View, Sarathya (map embeds, RERA). Past series pages (Sharanam 1-12 + County, Shaligram 1-3, Ishaan 1-3, Vishwanath 1-3) with addresses, units, possession month. Sopan page has no facts -> skipped.
+
+## A. Shridhar Group
+- No official website found (ashridhar*.com/.in domains dead; shridhargroup.com parked). Used PropTech Pulse (aurumproptech.in) pages, a mirror of GujRERA filings, discovered via site: web searches; kept only projects whose RERA promoter is A Shridhar Infracon LLP / A Shridhar Buildcon / Shridhar partners. 9 projects. Kalrav Seasons (Kadi) not in Ahmedabad metro -> skipped. "Shridhar Industrial Park" (promoter Ambar Developers) excluded.
+
+## Maruti Developers (Ahmedabad)
+- Ambiguous: many unrelated "Maruti Developers" firms in Ahmedabad on directories; no official website found (marutidevelopers.in 403, others dead). Not recorded to avoid misattribution.
+
+## Kavisha Group
+- No working official website (kavishagroup.com dead; kavisha.in parked). 7 projects from aurumproptech.in RERA mirror where promoter is a Kavisha entity. KAVYAM (Bhumi Infra) excluded.
+
+## Expansion
+- Aaryan Group (aaryangroup.com) = industrial automation firm, not real estate -> skipped. aaryan.co.in dead.
+- Applewoods (Sandesh Group): applewoods.co.in outdated (2017 disclaimer), several pages 403 (rate-limit). Township + 8 sub-projects, names only, status unknown.
+- Avirat: aviratgroup.com is a hijacked shop domain -> skipped.
+- Rajyash Group: rajyashgroup.com (WP, landmark CPT). 14 detailed + 7 name-only projects. Duplicate map pin (Rise/Reanand) and an off-location pin (Rajyash One) not used. Homepage says 90+ projects but only these are listed.
+- Iscon Group: iscongroup.com (static). Ahmedabad projects only (Surat/Vadodara/Bhavnagar/Anand/Deesa/Rajkot/Mumbai excluded). 21 projects; pins used only where single and plausible. No RERA text on pages.
+- Swagat Group: swagatgroup.in (static). 9 ongoing (several in Gandhinagar twin-city, included as metro) + 25 past projects. RERA numbers for Parishram/Baganville Ph1/Queensland Ph1 from aurumproptech mirror. Swagat Industrial & Logistics Park (Chhatral) excluded (outside metro).
+- RERA-mirror expansion (aurumproptech.in pages found with site: web searches; only projects whose promoter/partner ties to the developer kept): Binori (10), Sangath IPL (4), Sangath/Manpasand (3), Navratna (2), Aaryan brand (8), Avirat (1), Siddhi/Aarohi (5), Shayona (5), Sankalp/Goenka (7), Parshwanath Corporation (2); Vandemataram Rameshwar added to A. Shridhar (promoter A Shridhar Infracon LLP).
+- Checked and skipped: Dev Group (only Dev Aurum by Shridev Procon found; Dev Atelier/Dev Auram are other promoters), Pramukh (unrelated SPVs), Vandemataram brand (unrelated promoters), Sentosa (unrelated), Shaligram Group (Surat), Malabar Developers (Kerala), Earth Group (coal trader), Earth Infra (Kanpur), Iscon Infra (Lucknow), Siddhi Group site (Thane), Navratna site (coming soon), Sangath Buildcon site (coming soon).
+
+## Final QA (2026-12-12)
+- No RERA number appears on more than one record; no duplicated coordinates; all coords in Ahmedabad/Gandhinagar bounding box.
+- Totals: 25 developer records, 408 project records (256 completed, 65 under construction, 10 upcoming, 77 unknown); 131 with RERA number; 76 with developer-published coordinates.
+- Sources: developer sites for Shilp, Swati, Gala, Sheetal, Sun Builders, Venus, Saanvi, Samatva, Vishwanath, Applewoods, Rajyash, Iscon, Swagat; aurumproptech.in RERA mirror (type "directory") for A. Shridhar, Kavisha and 10 expansion groups.
