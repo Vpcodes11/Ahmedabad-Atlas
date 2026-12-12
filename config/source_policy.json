@@ -1,0 +1,12 @@
+{
+  "checked_on": "2026-12-12",
+  "note": "Sources excluded from collection and redistribution. Records citing only these are dropped; fields supported only by these are removed. Re-enable a domain only with written permission from its owner.",
+  "excluded": [
+    { "domain": "aurumproptech.in", "reason": "Terms of use (/pulse/terms-of-use): no automated extraction; no reproduction or republishing without prior written permission; personal non-commercial use only." },
+    { "domain": "squareyards.com", "reason": "Terms (/terms): prohibits robots, spiders, scraping and data mining; wholesale reproduction prohibited." },
+    { "domain": "housiey.com", "reason": "robots.txt disallows ClaudeBot and other AI crawlers." },
+    { "domain": "homebazaar.com", "reason": "robots.txt disallows ClaudeBot/anthropic-ai; Content-Signal ai-train=no." },
+    { "domain": "houssed.com", "reason": "Listing portal; terms claim copyright over data compilations. Excluded pending permission." },
+    { "domain": "propertywala.com", "reason": "Listing portal; reuse terms not confirmed. Excluded pending permission." }
+  ]
+}

@@ -33,7 +33,7 @@ Never invent, estimate or "fill in" a value. Omit unknown fields or use null. Da
 
 ## Rules
 - Facts only; do not copy marketing descriptions, long text or photos. Short factual labels are fine.
-- Listing portals (99acres, MagicBricks, Housing.com, SquareYards, PropTiger): individual factual lookups only (no bulk crawling), type "listing". Prefer developer/official pages.
+- Listing portals and RERA mirrors are NOT used. Before using any source, read its robots.txt AND its terms of use; skip it if either forbids automated access, extraction or republishing, or blocks AI crawlers. Domains already excluded are in config/source_policy.json. Prefer developer/official pages.
 - Coordinates ONLY if a page literally contains them (Google Maps link with @lat,lng / ?q=lat,lng / ll=, embedded map). Otherwise lat/lon null, geo_method "none".
 - Do not use login, CAPTCHA, paywall bypasses.
 - Append each record to your JSONL file immediately after you verify it (checkpointing).

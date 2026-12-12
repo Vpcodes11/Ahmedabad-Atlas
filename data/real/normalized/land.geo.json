@@ -9453,16 +9453,6 @@
      "status",
      "notes"
     ]
-   },
-   {
-    "url": "https://www.aurumproptech.in/pulse/media/ahmedabad-authority-sells-three-plots-for-rs-871-2-crore",
-    "name": "Aurum PropTech Pulse",
-    "type": "news",
-    "retrieved": "2026-12-10",
-    "fields": [
-     "status",
-     "notes"
-    ]
    }
   ],
   "notes": "AUDA Plot No.2 in Sep 2026 RFP; Beside Intas Corporate Office, S.G. Highway. EMD Rs 72,26,800. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Result: acquired by Intas Pharma for approx Rs 105 crore, ~Rs 4.07 lakh/sq m (DeshGujarat 28 Oct 2026; Aurum PropTech: Rs 4 lakh/sq m). Subject to AUDA board approval.",
@@ -10185,16 +10175,6 @@
      "status",
      "notes"
     ]
-   },
-   {
-    "url": "https://www.aurumproptech.in/pulse/media/ahmedabad-authority-sells-three-plots-for-rs-871-2-crore",
-    "name": "Aurum PropTech Pulse",
-    "type": "news",
-    "retrieved": "2026-12-10",
-    "fields": [
-     "status",
-     "notes"
-    ]
    }
   ],
   "notes": "AUDA Plot No.14 in Sep 2026 RFP; Opp. Sun South Street, opp. Bopal Fire Station, South Bopal. EMD Rs 46,08,792. Registration 24/09/2026-13/10/2026 on e-auction.nprocure.com. Coordinates as printed ('Search in Google map'). Result: purchased by Iscon Group for approx Rs 68.6 crore at Rs 1.67 lakh/sq m (Aurum PropTech: Rs 1,67,300/sq m). Subject to AUDA board approval.",
@@ -10309,16 +10289,6 @@
    {
     "url": "https://deshgujarat.com/2026/10/28/auda-sells-3-ahmedabad-plots-for-%e2%82%b9871-crore-bids-exceed-base-prices-by-up-to-49/",
     "name": "DeshGujarat",
-    "type": "news",
-    "retrieved": "2026-12-10",
-    "fields": [
-     "status",
-     "notes"
-    ]
-   },
-   {
-    "url": "https://www.aurumproptech.in/pulse/media/ahmedabad-authority-sells-three-plots-for-rs-871-2-crore",
-    "name": "Aurum PropTech Pulse",
     "type": "news",
     "retrieved": "2026-12-10",
     "fields": [
@@ -12920,50 +12890,6 @@
   "geo": {
    "lat": 23.1629053,
    "lon": 72.688695,
-   "accuracy": "locality",
-   "source": "locality_reference_point"
-  }
- },
- {
-  "ingest_key": "land:7e567f4780d31257",
-  "title": "Sabarmati Riverfront plots near Vallabh Sadan (2 plots) - development rights auction",
-  "issuer": "Sabarmati Riverfront Development Corporation Ltd",
-  "village": null,
-  "locality": "Ashram Road",
-  "tp_scheme": null,
-  "final_plot_no": null,
-  "original_plot_no": null,
-  "survey_no": null,
-  "block_no": null,
-  "area_sqm": null,
-  "area_original": null,
-  "land_use": "commercial",
-  "price_value": 23676,
-  "price_unit": "per_sqm",
-  "price_kind": "upset_price",
-  "status": "sold",
-  "event_date": "2024-09-13",
-  "lat": null,
-  "lon": null,
-  "geo_method": null,
-  "sources": [
-   {
-    "url": "https://www.aurumproptech.in/pulse/media/gift-city-ahmedabad-real-estate-development-rights-riverfront-pricing",
-    "name": "Aurum PropTech Pulse",
-    "type": "news",
-    "retrieved": "2026-12-10",
-    "fields": [
-     "price_value",
-     "event_date",
-     "notes"
-    ]
-   }
-  ],
-  "notes": "Two plots auctioned on 13 Sep 2024; base price for one Rs 23,676/sq m with highest bid Rs 26,000/sq m (described as commercial development rights). Plot-level areas not stated.",
-  "locality_slug": "ashram-road",
-  "geo": {
-   "lat": 23.0182638,
-   "lon": 72.5682748,
    "accuracy": "locality",
    "source": "locality_reference_point"
   }

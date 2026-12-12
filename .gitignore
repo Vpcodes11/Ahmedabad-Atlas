@@ -9,3 +9,4 @@ test-results
 .test-build
 public/maplibre
 data/real/downloads/**/*.pdf
+data/real/quarantine/

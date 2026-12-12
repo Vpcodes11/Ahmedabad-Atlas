@@ -6,7 +6,7 @@
   "status": "blocked",
   "method": "none",
   "last_attempt": "2026-12-10",
-  "detail": "Blocked from this cloud environment (connections reset; likely geo/cloud filtering). Public project search reportedly needs no login (DeshGujarat, 2026-11-25) \u2014 retest from an Indian network; no API or bulk export found. Request an official extract/RTI for bulk data rather than crawling."
+  "detail": "Blocked from this cloud environment (connections reset; likely geo/cloud filtering). Public project search reportedly needs no login (DeshGujarat, 2026-11-25) — retest from an Indian network; no API or bulk export found. Request an official extract/RTI for bulk data rather than crawling."
  },
  {
   "code": "gift_city_api",
@@ -31,9 +31,9 @@
   "name": "AUDA town planning scheme list",
   "url": "https://www.auda.org.in",
   "status": "working",
-  "method": "official list \u2192 CSV",
+  "method": "official list → CSV",
   "last_attempt": "2026-12-10",
-  "detail": "94 sanctioned schemes with dates (latest 2022 \u2014 list appears stale) + 45 schemes under preparation on a separate page; F-form PDFs contain owner names (personal data, not ingested); DP-2021 map only as an ungeoreferenced image"
+  "detail": "94 sanctioned schemes with dates (latest 2022 — list appears stale) + 45 schemes under preparation on a separate page; F-form PDFs contain owner names (personal data, not ingested); DP-2021 map only as an ungeoreferenced image"
  },
  {
   "code": "developer_sites",
@@ -46,12 +46,12 @@
  },
  {
   "code": "listing_portals",
-  "name": "99acres / MagicBricks / Housing.com / SquareYards",
+  "name": "Listing portals and RERA mirrors (SquareYards, Aurum PropTech Pulse, Housiey, Houssed, HomeBazaar, PropertyWala)",
   "url": null,
-  "status": "partial",
-  "method": "individual factual lookups only",
-  "last_attempt": "2026-12-10",
-  "detail": "Terms restrict bulk collection; used only as secondary references"
+  "status": "excluded",
+  "method": "not used",
+  "last_attempt": "2026-12-12",
+  "detail": "Excluded by source policy (config/source_policy.json): their terms of use prohibit automated extraction/republishing, or robots.txt blocks AI crawlers. All data from them was removed on 2026-12-12."
  },
  {
   "code": "amc_gis",

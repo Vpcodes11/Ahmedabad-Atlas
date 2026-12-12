@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { cleanStr, normName, normDev, normRera, reraKey, siteOf, parseDate, parseInr, parseNum, parseIntSafe, normConfigs, normStatus, normCategory, normPhone, inRegion, srcRank, hash, similarity } from './lib.mjs';
 import { matchLocality } from './localities.mjs';
+import { applyPolicy } from './policy.mjs';
 
 const RESEARCH = 'data/real/research';
 const OUT = 'data/real/normalized';
@@ -19,6 +20,10 @@ for (const f of fs.readdirSync(RESEARCH).filter((f) => f.endsWith('.jsonl')).sor
     try { const o = JSON.parse(t); o.__file = f; o.__line = i + 1; raw.push(o); } catch { bad.push({ file: f, line: i + 1, reason: 'invalid JSON' }); }
   });
 }
+// ---------- source policy (guard; research files are also rewritten by apply-policy.mjs)
+const policyStats = applyPolicy(raw);
+console.log('source policy:', JSON.stringify(policyStats));
+
 const validSources = (o) => (Array.isArray(o.sources) ? o.sources : []).filter((s) => s && /^https?:\/\//.test(s.url || '')).map((s) => ({ url: s.url, name: cleanStr(s.name) ?? new URL(s.url).hostname, type: (cleanStr(s.type) || 'other').toLowerCase(), retrieved: cleanStr(s.retrieved) ?? today, fields: Array.isArray(s.fields) ? s.fields : [] }));
 
 // ---------- developers
@@ -177,7 +182,7 @@ const developers = [...devs.values()].map((d) => {
 
 const write = (f, v) => fs.writeFileSync(path.join(OUT, f), JSON.stringify(v, null, 1));
 write('projects.json', projects); write('developers.json', developers); write('land.json', land); write('market.json', market); write('infra.json', infra);
-const report = {
+const report = { source_policy: policyStats,
   generated: new Date().toISOString(), raw_records: raw.length, rejected: bad.length, rejected_detail: bad.slice(0, 200),
   projects: projects.length, project_candidates: candidates.length, merged_duplicates: candidates.length - projects.length,
   with_rera: projects.filter((p) => p.rera_number).length, with_coords: projects.filter((p) => p.coords).length, with_price: projects.filter((p) => p.price_min_inr || p.price_per_sqft).length,

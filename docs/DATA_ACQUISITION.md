@@ -37,5 +37,8 @@ Deployment: `npm run start:prod` (bootstrap) runs `load.mjs` on boot; it is skip
 Append JSONL records following `data/real/SCHEMA.md` (or use Admin → Import for spreadsheets), then `node scripts/ingest/run.mjs`.
 Research agents can be re-run per workstream (developer portfolios, locality sweeps, commercial, land, market reports, infrastructure); their logs (`*.log.md`) record queries, sources and failures to avoid repeating work.
 
+## Source policy
+`config/source_policy.json` lists domains whose terms of use or robots.txt forbid automated collection or republishing. `normalize.mjs` drops their sources and clears any project field only they supported; `load.mjs` deletes their prices and stale records; `scripts/ingest/apply-policy.mjs` strips them from the committed research files (originals go to the gitignored `data/real/quarantine/`). Reviewed 2026-12-12: SquareYards and the Aurum PropTech Pulse GujRERA mirror (terms prohibit extraction), Housiey and HomeBazaar (robots.txt blocks AI crawlers), and Houssed and PropertyWala (portal compilations, permission unconfirmed) are excluded. Removing a domain from the list re-enables it on the next run, but do that only with the owner's written permission.
+
 ## What is deliberately not automated
 Gujarat RERA search (login/CAPTCHA), AnyROR (CAPTCHA), bulk collection from listing portals (terms), paywalled research. Discovery of new projects still needs research runs; verification of existing ones is automated by the freshness checker.

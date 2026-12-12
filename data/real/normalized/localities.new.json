@@ -90,15 +90,6 @@
   "existing": true
  },
  {
-  "name": "Bavla",
-  "slug": "bavla",
-  "lon": 72.3684741,
-  "lat": 22.8278859,
-  "osm": "node/245710005",
-  "category": "place/town",
-  "existing": true
- },
- {
   "name": "Narol",
   "slug": "narol",
   "lon": 72.5977854,
@@ -189,6 +180,33 @@
   "existing": true
  },
  {
+  "name": "Koba",
+  "slug": "koba",
+  "lon": 72.6357778,
+  "lat": 23.1615368,
+  "osm": "way/239878116",
+  "category": "highway/primary",
+  "existing": true
+ },
+ {
+  "name": "Raysan",
+  "slug": "raysan",
+  "lon": 72.6606212,
+  "lat": 23.1670595,
+  "osm": "way/761459674",
+  "category": "landuse/residential",
+  "existing": true
+ },
+ {
+  "name": "Bavla",
+  "slug": "bavla",
+  "lon": 72.3684741,
+  "lat": 22.8278859,
+  "osm": "node/245710005",
+  "category": "place/town",
+  "existing": true
+ },
+ {
   "name": "Usmanpura",
   "slug": "usmanpura",
   "lon": 72.5672615,
@@ -223,23 +241,5 @@
   "osm": "way/141607162",
   "category": "natural/water",
   "existing": true
- },
- {
-  "name": "Koba",
-  "slug": "koba",
-  "lon": 72.6357778,
-  "lat": 23.1615368,
-  "osm": "way/239878116",
-  "category": "highway/primary",
-  "existing": false
- },
- {
-  "name": "Raysan",
-  "slug": "raysan",
-  "lon": 72.6606212,
-  "lat": 23.1670595,
-  "osm": "way/761459674",
-  "category": "landuse/residential",
-  "existing": false
  }
 ]

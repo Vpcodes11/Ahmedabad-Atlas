@@ -79,8 +79,8 @@ try {
     const slug = (d.key || 'developer').replace(/\s+/g, '-').slice(0, 70) || 'developer';
     const r = await q(`INSERT INTO developers(slug,name,website,phone,email,office_address,is_demo,visibility,source_id,source_url,retrieved_on,verification,confidence,ingest_key,alt_names,field_sources)
       VALUES ($1,$2,$3,$4,$5,$6,false,'public',$7,$8,current_date,$9,'medium',$10,$11,$12)
-      ON CONFLICT (ingest_key) DO UPDATE SET name=EXCLUDED.name, website=coalesce(EXCLUDED.website,developers.website), phone=coalesce(EXCLUDED.phone,developers.phone), email=coalesce(EXCLUDED.email,developers.email),
-        office_address=coalesce(EXCLUDED.office_address,developers.office_address), alt_names=EXCLUDED.alt_names, field_sources=EXCLUDED.field_sources, updated_at=now()
+      ON CONFLICT (ingest_key) DO UPDATE SET name=EXCLUDED.name, website=EXCLUDED.website, phone=EXCLUDED.phone, email=EXCLUDED.email,
+        office_address=EXCLUDED.office_address, alt_names=EXCLUDED.alt_names, source_url=EXCLUDED.source_url, source_id=EXCLUDED.source_id, field_sources=EXCLUDED.field_sources, updated_at=now()
         WHERE verification_rank(developers.verification) <= verification_rank(EXCLUDED.verification)
       RETURNING id`, [slug + (await slugTaken(slug, d.ingest_key) ? '-' + crypto.createHash('md5').update(d.ingest_key).digest('hex').slice(0, 4) : ''), d.name, d.website, d.phone, d.email, d.office_address,
       srcId[typeOf(top)], top?.url ?? null, verOf(top), d.ingest_key, d.alt_names, JSON.stringify({ sources: d.sources.map((s) => ({ url: s.url, name: s.name, type: s.type })) })]);
@@ -220,9 +220,20 @@ try {
     [s.code, s.name, s.url, s.status, s.method, s.last_attempt, s.detail]);
 
   // records produced by earlier pipeline runs whose keys no longer exist (e.g. after improved matching) are archived, not deleted
-  stats.orphans_archived = (await q(`UPDATE projects SET visibility='archived', geocode_note=coalesce(geocode_note,'') || ' · superseded by a newer pipeline record'
+  stats.orphans_archived = (await q(`UPDATE projects SET visibility='archived', geocode_note=coalesce(geocode_note,'') || ' · no longer in the pipeline dataset'
     WHERE NOT is_demo AND ingest_key IS NOT NULL AND visibility <> 'archived' AND NOT (ingest_key = ANY($1))`, [projects.map((p) => p.ingest_key)])).rowCount;
   stats.orphans_archived += (await q(`UPDATE land_parcels SET visibility='archived' WHERE NOT is_demo AND ingest_key IS NOT NULL AND visibility <> 'archived' AND NOT (ingest_key = ANY($1))`, [land.map((l) => l.ingest_key)])).rowCount;
+
+  // source policy: remove everything that came from excluded sources (config/source_policy.json)
+  const excludedRe = JSON.parse(fs.readFileSync('config/source_policy.json', 'utf8')).excluded.map((e) => e.domain.replace(/\./g, '\\.')).join('|');
+  stats.policy_prices_deleted = (await q(`DELETE FROM price_observations WHERE source_url ~ $1`, [excludedRe])).rowCount;
+  stats.policy_projects_deleted = (await q(`DELETE FROM projects WHERE NOT is_demo AND ingest_key IS NOT NULL AND visibility='archived' AND NOT (ingest_key = ANY($1))
+    AND field_sources::text ~ $2`, [projects.map((p) => p.ingest_key), excludedRe])).rowCount;
+  stats.policy_projects_deleted += (await q(`DELETE FROM land_parcels WHERE NOT is_demo AND visibility='archived' AND source_url ~ $1`, [excludedRe])).rowCount;
+  const devKeys = developers.map((d) => d.ingest_key).filter(Boolean);
+  await q(`UPDATE projects SET developer_id=NULL WHERE visibility<>'public' AND developer_id IN (SELECT id FROM developers WHERE NOT is_demo AND ingest_key IS NOT NULL AND NOT (ingest_key = ANY($1)))`, [devKeys]);
+  stats.stale_developers_removed = (await q(`DELETE FROM developers d WHERE NOT is_demo AND ingest_key IS NOT NULL AND NOT (ingest_key = ANY($1))
+    AND NOT EXISTS (SELECT 1 FROM projects p WHERE p.developer_id=d.id)`, [devKeys])).rowCount;
 
   // isolate demo data from production views once genuine records exist
   const real = Number((await q(`SELECT count(*) FROM projects WHERE NOT is_demo AND visibility='public'`)).rows[0].count);
