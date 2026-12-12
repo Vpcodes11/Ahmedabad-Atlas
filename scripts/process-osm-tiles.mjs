@@ -20,6 +20,7 @@ const pois = new Map();
 const lines = { metro: [], rail: [], highway: [], flyover: [], busway: [], road_construction: [] };
 const cells = new Map(); // ~0.005° grid of mapped buildings
 const airports = new Map();
+const places = new Map(); // named suburbs / neighbourhoods / quarters / villages
 
 function ringAreaTile(ring) { let a = 0; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) a += (ring[j].x + ring[i].x) * (ring[j].y - ring[i].y); return Math.abs(a / 2); }
 
@@ -35,6 +36,15 @@ for (const f of files) {
     const g = ft.toGeoJSON(x, y, z).geometry; if (g.type !== 'Point') continue;
     const key = ft.id ? `${ft.id}` : `${name}:${g.coordinates.map((c) => c.toFixed(4)).join(',')}`;
     if (!pois.has(key)) pois.set(key, { type: 'Feature', geometry: g, properties: { category: cat, subcategory: p.subclass, name, osm_ref: ft.id ? `omt:${ft.id}` : null } });
+  }
+  const pl = t.layers.place;
+  if (pl) for (let i = 0; i < pl.length; i++) {
+    const ft = pl.feature(i); const p = ft.properties;
+    if (!['suburb', 'neighbourhood', 'quarter', 'village', 'hamlet', 'town'].includes(p.class)) continue;
+    const name = p['name:en'] || p['name:latin'] || p.name; if (!name) continue;
+    const g = ft.toGeoJSON(x, y, z).geometry; if (g.type !== 'Point') continue;
+    const key = ft.id ?? `${name}:${p.class}`;
+    if (!places.has(key)) places.set(key, { type: 'Feature', geometry: g, properties: { name, name_local: p.name && p.name !== name ? p.name : null, place: p.class } });
   }
   const tr = t.layers.transportation;
   if (tr) for (let i = 0; i < tr.length; i++) {
@@ -80,6 +90,7 @@ fs.mkdirSync('data/processed', { recursive: true });
 const fc = (features) => ({ type: 'FeatureCollection', features });
 fs.writeFileSync('data/processed/osm_pois.geojson', JSON.stringify(fc([...pois.values()])));
 for (const [k, v] of Object.entries(lines)) fs.writeFileSync(`data/processed/osm_lines_${k}.geojson`, JSON.stringify(fc(v)));
+fs.writeFileSync('data/processed/osm_places.geojson', JSON.stringify(fc([...places.values()])));
 fs.writeFileSync('data/processed/osm_airports.geojson', JSON.stringify(fc([...airports.values()])));
 const cellFeatures = [...cells.values()].map((c) => {
   const x0 = c.gx * 0.005, y0 = c.gy * 0.005;

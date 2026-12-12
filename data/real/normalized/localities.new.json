@@ -241,5 +241,959 @@
   "osm": "way/141607162",
   "category": "natural/water",
   "existing": true
+ },
+ {
+  "name": "Kadi",
+  "slug": "kadi",
+  "lon": 72.33063697814941,
+  "lat": 23.29694461078026,
+  "osm": null,
+  "category": "place/town",
+  "existing": false
+ },
+ {
+  "name": "Nanikadi",
+  "slug": "nanikadi",
+  "lon": 72.31768190860748,
+  "lat": 23.273548952440706,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Kala Bhagwtiwadi",
+  "slug": "kala-bhagwtiwadi",
+  "lon": 72.33935952186584,
+  "lat": 23.306148009643096,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Chekhla Godhavi",
+  "slug": "chekhla-godhavi",
+  "lon": 72.36861169338226,
+  "lat": 23.058825260730643,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Nidhraad",
+  "slug": "nidhraad",
+  "lon": 72.39072918891907,
+  "lat": 23.020853594470253,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Kaneti",
+  "slug": "kaneti",
+  "lon": 72.40163505077362,
+  "lat": 23.002164961435938,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Rajpur",
+  "slug": "rajpur",
+  "lon": 72.43135392665863,
+  "lat": 23.31697646109494,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Rancharda",
+  "slug": "rancharda",
+  "lon": 72.44105279445648,
+  "lat": 23.069639203973836,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Palodiya",
+  "slug": "palodiya",
+  "lon": 72.43976533412933,
+  "lat": 23.055261552791833,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Telav",
+  "slug": "telav",
+  "lon": 72.4352216720581,
+  "lat": 22.983039144754358,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Kavitha",
+  "slug": "kavitha",
+  "lon": 72.43662714958191,
+  "lat": 22.84332342544063,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Chhatral",
+  "slug": "chhatral",
+  "lon": 72.44504928588867,
+  "lat": 23.277939647332374,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Khatraj",
+  "slug": "khatraj",
+  "lon": 72.44422316551208,
+  "lat": 23.136512330544377,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Ranchhod pura",
+  "slug": "ranchhod-pura",
+  "lon": 72.45370745658875,
+  "lat": 23.087489439167328,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Badarkha",
+  "slug": "badarkha",
+  "lon": 72.45109498500824,
+  "lat": 22.840124822961414,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Vadsar",
+  "slug": "vadsar",
+  "lon": 72.47102379798889,
+  "lat": 23.15428955690227,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Santej",
+  "slug": "santej",
+  "lon": 72.4741941690445,
+  "lat": 23.10819905793143,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Bhadaj",
+  "slug": "bhadaj",
+  "lon": 72.48350143432617,
+  "lat": 23.086872591944328,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Pansar",
+  "slug": "pansar",
+  "lon": 72.49100625514984,
+  "lat": 23.30992673686613,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Lapkaman",
+  "slug": "lapkaman",
+  "lon": 72.49808728694916,
+  "lat": 23.12873775265865,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Prahladnagar",
+  "slug": "prahladnagar",
+  "lon": 72.50929355621338,
+  "lat": 23.01144788216415,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Jaspur",
+  "slug": "jaspur",
+  "lon": 72.51984536647797,
+  "lat": 23.154057738104584,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Ognaj",
+  "slug": "ognaj",
+  "lon": 72.51368165016174,
+  "lat": 23.117790422577755,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Bhagvat",
+  "slug": "bhagvat",
+  "lon": 72.52380967140198,
+  "lat": 23.088061870857743,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Bhagwat Nagar",
+  "slug": "bhagwat-nagar",
+  "lon": 72.5268942117691,
+  "lat": 23.06490111582265,
+  "osm": null,
+  "category": "place/hamlet",
+  "existing": false
+ },
+ {
+  "name": "Quresh Nagar Society",
+  "slug": "quresh-nagar-society",
+  "lon": 72.51656234264374,
+  "lat": 22.99549370228742,
+  "osm": null,
+  "category": "place/quarter",
+  "existing": false
+ },
+ {
+  "name": "Ashapur",
+  "slug": "ashapur",
+  "lon": 72.51579523086548,
+  "lat": 22.933071104476156,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Sertha",
+  "slug": "sertha",
+  "lon": 72.54518687725067,
+  "lat": 23.200581152051896,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Chanakyapuri",
+  "slug": "chanakyapuri",
+  "lon": 72.5348711013794,
+  "lat": 23.086171850064517,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Karmachari Nagar",
+  "slug": "karmachari-nagar",
+  "lon": 72.53906607627869,
+  "lat": 23.065004763286012,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Vasna",
+  "slug": "vasna",
+  "lon": 72.54724144935608,
+  "lat": 23.002006948747322,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Jivraj park",
+  "slug": "jivraj-park",
+  "lon": 72.53651797771454,
+  "lat": 23.006332479310416,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Adraj Moti",
+  "slug": "adraj-moti",
+  "lon": 72.56757259368896,
+  "lat": 23.26082448282294,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Jamyatpura",
+  "slug": "jamyatpura",
+  "lon": 72.55716025829315,
+  "lat": 23.176044211918025,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Khoraj",
+  "slug": "khoraj",
+  "lon": 72.55444049835205,
+  "lat": 23.14908093569366,
+  "osm": null,
+  "category": "place/hamlet",
+  "existing": false
+ },
+ {
+  "name": "Chenpur",
+  "slug": "chenpur",
+  "lon": 72.56093680858612,
+  "lat": 23.10262844984706,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Nava-Vadaj",
+  "slug": "nava-vadaj",
+  "lon": 72.5641018152237,
+  "lat": 23.068222730522578,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Ranna Park",
+  "slug": "ranna-park",
+  "lon": 72.56281971931458,
+  "lat": 22.999913263159186,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Piplaj",
+  "slug": "piplaj",
+  "lon": 72.56069540977478,
+  "lat": 22.969877153131307,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Lambha",
+  "slug": "lambha",
+  "lon": 72.57494330406189,
+  "lat": 22.931771768331146,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Madhupura",
+  "slug": "madhupura",
+  "lon": 72.59078979492188,
+  "lat": 23.04335551764231,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Dudheshwar",
+  "slug": "dudheshwar",
+  "lon": 72.58413791656494,
+  "lat": 23.055952583865434,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Khadia",
+  "slug": "khadia",
+  "lon": 72.58929312229156,
+  "lat": 23.021391749245012,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Dariyapur",
+  "slug": "dariyapur",
+  "lon": 72.59559094905853,
+  "lat": 23.033447827932463,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Kankaria",
+  "slug": "kankaria",
+  "lon": 72.59408891201019,
+  "lat": 23.001764991459382,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Jamalpur",
+  "slug": "jamalpur",
+  "lon": 72.58206188678741,
+  "lat": 23.013926511469535,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Behrampura",
+  "slug": "behrampura",
+  "lon": 72.58383750915527,
+  "lat": 23.003587067308473,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Tarapur",
+  "slug": "tarapur",
+  "lon": 72.5981068611145,
+  "lat": 23.185798381854227,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Ambapur",
+  "slug": "ambapur",
+  "lon": 72.6094901561737,
+  "lat": 23.15048175902855,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Amiyapur",
+  "slug": "amiyapur",
+  "lon": 72.61603474617004,
+  "lat": 23.124268153001225,
+  "osm": null,
+  "category": "place/neighbourhood",
+  "existing": false
+ },
+ {
+  "name": "Koteshwar",
+  "slug": "koteshwar",
+  "lon": 72.61357247829437,
+  "lat": 23.096894774912656,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Asarwa",
+  "slug": "asarwa",
+  "lon": 72.6088035106659,
+  "lat": 23.047250269370153,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Meghaninagar",
+  "slug": "meghaninagar",
+  "lon": 72.61564314365387,
+  "lat": 23.055641620321282,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Sarangpur",
+  "slug": "sarangpur",
+  "lon": 72.59979128837585,
+  "lat": 23.019777278477505,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Sukhrampura",
+  "slug": "sukhrampura",
+  "lon": 72.61466145515442,
+  "lat": 23.022547046736094,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Khokhra",
+  "slug": "khokhra",
+  "lon": 72.61863112449646,
+  "lat": 23.000841599455825,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Vasan",
+  "slug": "vasan",
+  "lon": 72.63155937194824,
+  "lat": 23.319419884137318,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Randheja",
+  "slug": "randheja",
+  "lon": 72.6380717754364,
+  "lat": 23.29170706049686,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Sector 26",
+  "slug": "sector-26",
+  "lon": 72.64060914516449,
+  "lat": 23.25433857697567,
+  "osm": null,
+  "category": "place/neighbourhood",
+  "existing": false
+ },
+ {
+  "name": "Sector 14",
+  "slug": "sector-14",
+  "lon": 72.63276100158691,
+  "lat": 23.23691969724139,
+  "osm": null,
+  "category": "place/neighbourhood",
+  "existing": false
+ },
+ {
+  "name": "Sector 13",
+  "slug": "sector-13",
+  "lon": 72.63325989246368,
+  "lat": 23.227509401600997,
+  "osm": null,
+  "category": "place/neighbourhood",
+  "existing": false
+ },
+ {
+  "name": "Sector 5",
+  "slug": "sector-5",
+  "lon": 72.62770235538483,
+  "lat": 23.218251271233584,
+  "osm": null,
+  "category": "place/neighbourhood",
+  "existing": false
+ },
+ {
+  "name": "Ambavadi / kubernagar",
+  "slug": "ambavadi-kubernagar",
+  "lon": 72.63404846191406,
+  "lat": 23.08040786276912,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Sahijpur",
+  "slug": "sahijpur",
+  "lon": 72.63022363185883,
+  "lat": 23.053173630212427,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Amraiwadi",
+  "slug": "amraiwadi",
+  "lon": 72.62698352336884,
+  "lat": 23.00575970012234,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Rajpur Gomtipur",
+  "slug": "rajpur-gomtipur",
+  "lon": 72.62057840824127,
+  "lat": 23.013694450498832,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Sector 24",
+  "slug": "sector-24",
+  "lon": 72.64386534690857,
+  "lat": 23.24214461418238,
+  "osm": null,
+  "category": "place/neighbourhood",
+  "existing": false
+ },
+ {
+  "name": "Sector 28",
+  "slug": "sector-28",
+  "lon": 72.65633761882782,
+  "lat": 23.247034162419624,
+  "osm": null,
+  "category": "place/neighbourhood",
+  "existing": false
+ },
+ {
+  "name": "Sector 22",
+  "slug": "sector-22",
+  "lon": 72.65733540058136,
+  "lat": 23.235761315306647,
+  "osm": null,
+  "category": "place/neighbourhood",
+  "existing": false
+ },
+ {
+  "name": "Sector 10 B",
+  "slug": "sector-10-b",
+  "lon": 72.66149282455444,
+  "lat": 23.224329764660425,
+  "osm": null,
+  "category": "place/neighbourhood",
+  "existing": false
+ },
+ {
+  "name": "Sector 9",
+  "slug": "sector-9",
+  "lon": 72.66315579414368,
+  "lat": 23.21384875086268,
+  "osm": null,
+  "category": "place/neighbourhood",
+  "existing": false
+ },
+ {
+  "name": "Sector 7",
+  "slug": "sector-7",
+  "lon": 72.64303386211395,
+  "lat": 23.210974462752077,
+  "osm": null,
+  "category": "place/neighbourhood",
+  "existing": false
+ },
+ {
+  "name": "Ramol -Jantanagar",
+  "slug": "ramol-jantanagar",
+  "lon": 72.64587700366974,
+  "lat": 22.986718346503977,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Sector 20",
+  "slug": "sector-20",
+  "lon": 72.67206609249115,
+  "lat": 23.228273489115423,
+  "osm": null,
+  "category": "place/neighbourhood",
+  "existing": false
+ },
+ {
+  "name": "Sector 30",
+  "slug": "sector-30",
+  "lon": 72.67120242118835,
+  "lat": 23.24028141255677,
+  "osm": null,
+  "category": "place/neighbourhood",
+  "existing": false
+ },
+ {
+  "name": "Hanspura",
+  "slug": "hanspura",
+  "lon": 72.68198490142822,
+  "lat": 23.08107902468693,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Nava Naroda",
+  "slug": "nava-naroda",
+  "lon": 72.67349302768707,
+  "lat": 23.068740954247005,
+  "osm": null,
+  "category": "place/suburb",
+  "existing": false
+ },
+ {
+  "name": "Hathijan",
+  "slug": "hathijan",
+  "lon": 72.6674473285675,
+  "lat": 22.941113865971317,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Barejadi",
+  "slug": "barejadi",
+  "lon": 72.67824590206146,
+  "lat": 22.895923951192515,
+  "osm": null,
+  "category": "place/town",
+  "existing": false
+ },
+ {
+  "name": "Lekawada",
+  "slug": "lekawada",
+  "lon": 72.69419431686401,
+  "lat": 23.263480853165333,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Dolarana Vasna",
+  "slug": "dolarana-vasna",
+  "lon": 72.70985305309296,
+  "lat": 23.308231988522053,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Shiholi",
+  "slug": "shiholi",
+  "lon": 72.72922396659851,
+  "lat": 23.24359375301252,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Alampur",
+  "slug": "alampur",
+  "lon": 72.71145164966583,
+  "lat": 23.251780598777913,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Raska",
+  "slug": "raska",
+  "lon": 72.7153730392456,
+  "lat": 22.89363094956728,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Jakhora",
+  "slug": "jakhora",
+  "lon": 72.74265110492706,
+  "lat": 23.3148876928867,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Dashela",
+  "slug": "dashela",
+  "lon": 72.72970676422119,
+  "lat": 23.269404516184565,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Mahudara",
+  "slug": "mahudara",
+  "lon": 72.74823009967804,
+  "lat": 23.24231713153523,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Mota Chiloda",
+  "slug": "mota-chiloda",
+  "lon": 72.73045778274536,
+  "lat": 23.22667629474695,
+  "osm": null,
+  "category": "place/town",
+  "existing": false
+ },
+ {
+  "name": "Kanbha",
+  "slug": "kanbha",
+  "lon": 72.73091912269592,
+  "lat": 23.01054430676767,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Dhanap",
+  "slug": "dhanap",
+  "lon": 72.75305807590485,
+  "lat": 23.26106597322358,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Magodi",
+  "slug": "magodi",
+  "lon": 72.76871681213379,
+  "lat": 23.20178421419729,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Mahemdavad",
+  "slug": "mahemdavad",
+  "lon": 72.75335848331451,
+  "lat": 22.82451634392008,
+  "osm": null,
+  "category": "place/town",
+  "existing": false
+ },
+ {
+  "name": "Giyod",
+  "slug": "giyod",
+  "lon": 72.788565158844,
+  "lat": 23.28405976839194,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Challa",
+  "slug": "challa",
+  "lon": 72.77362525463104,
+  "lat": 23.30695105974506,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Matapura",
+  "slug": "matapura",
+  "lon": 72.7900618314743,
+  "lat": 23.319661268250044,
+  "osm": null,
+  "category": "place/hamlet",
+  "existing": false
+ },
+ {
+  "name": "Mahemdabad",
+  "slug": "mahemdabad",
+  "lon": 72.77829229831696,
+  "lat": 22.821836469351183,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Halisa",
+  "slug": "halisa",
+  "lon": 72.8005975484848,
+  "lat": 23.27020778798108,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Kanpur",
+  "slug": "kanpur",
+  "lon": 72.8060907125473,
+  "lat": 23.316163618876985,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "MAMA SAHEB NA PARA",
+  "slug": "mama-saheb-na-para",
+  "lon": 72.8172916173935,
+  "lat": 23.259794447425634,
+  "osm": null,
+  "category": "place/hamlet",
+  "existing": false
+ },
+ {
+  "name": "Nadol",
+  "slug": "nadol",
+  "lon": 72.81697511672974,
+  "lat": 23.210649067748804,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Labdhi society",
+  "slug": "labdhi-society",
+  "lon": 72.81268358230591,
+  "lat": 23.161411624049677,
+  "osm": null,
+  "category": "place/neighbourhood",
+  "existing": false
+ },
+ {
+  "name": "Kuha",
+  "slug": "kuha",
+  "lon": 72.79752373695374,
+  "lat": 23.00022435528905,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Bilamana",
+  "slug": "bilamana",
+  "lon": 72.82708168029785,
+  "lat": 23.28996280703015,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Vashna Chaudhary",
+  "slug": "vashna-chaudhary",
+  "lon": 72.81808018684387,
+  "lat": 23.30127048462441,
+  "osm": null,
+  "category": "place/village",
+  "existing": false
+ },
+ {
+  "name": "Nana Jalundra",
+  "slug": "nana-jalundra",
+  "lon": 72.83690929412842,
+  "lat": 23.277284255377097,
+  "osm": null,
+  "category": "place/hamlet",
+  "existing": false
+ },
+ {
+  "name": "Dahegam",
+  "slug": "dahegam",
+  "lon": 72.82232880592346,
+  "lat": 23.168193018814108,
+  "osm": null,
+  "category": "place/town",
+  "existing": false
  }
 ]

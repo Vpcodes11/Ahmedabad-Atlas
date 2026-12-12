@@ -68,6 +68,18 @@ const loc = new Map(dbLocs.filter((r) => seedSlugs.has(r.slug) || dist({ lat: 23
 // localities added by earlier pipeline runs must also ship with the dataset (other databases may not have them yet)
 const carried = dbLocs.filter((r) => !seedSlugs.has(r.slug) && dist({ lat: 23.03, lon: 72.57 }, { lat: +r.lat, lon: +r.lon }) <= (r.name === 'Dholera' ? 120 : 40)).map((r) => ({ name: r.name, slug: r.slug, lon: +r.lon, lat: +r.lat, osm: r.osm_ref, category: (r.description?.match(/OSM feature \(([^)]+)\)/) ?? [])[1] ?? 'place', existing: true }));
 await db.end();
+// named OSM places (suburbs, neighbourhoods, quarters, villages) become reference localities when no existing locality is within 1 km
+const osmPlaces = JSON.parse(fs.readFileSync('data/processed/osm_places.geojson', 'utf8')).features;
+const osmPlaceLocs = [];
+for (const f of osmPlaces) {
+  const [lon, lat] = f.geometry.coordinates; const name = f.properties.name.trim();
+  if (dist({ lat: 23.03, lon: 72.57 }, { lat, lon }) > 40 || loc.has(name.toLowerCase())) continue;
+  if (!['suburb', 'neighbourhood', 'quarter'].includes(f.properties.place) && !/^[A-Z]/.test(name)) continue;
+  if ([...loc.values()].some((l) => dist(l, { lat, lon }) < 1 || (similarity(l.name, name) >= 0.8 && dist(l, { lat, lon }) < 4))) continue;
+  const l = { name, slug: slugify(name), lon, lat, osm: null, category: `place/${f.properties.place}`, existing: false };
+  if ([...loc.values()].some((x) => x.slug === l.slug)) continue;
+  loc.set(name.toLowerCase(), l); osmPlaceLocs.push(l);
+}
 const projects = JSON.parse(fs.readFileSync(`${N}/projects.json`, 'utf8'));
 const land = JSON.parse(fs.readFileSync(`${N}/land.json`, 'utf8'));
 const wanted = new Set([...projects, ...land].map((p) => p.locality).filter(Boolean));
@@ -131,5 +143,5 @@ for (const l of land) {
 fs.writeFileSync(CACHE, JSON.stringify(cache));
 fs.writeFileSync(`${N}/projects.geo.json`, JSON.stringify(projects, null, 1));
 fs.writeFileSync(`${N}/land.geo.json`, JSON.stringify(land, null, 1));
-fs.writeFileSync(`${N}/localities.new.json`, JSON.stringify([...carried.filter((c) => !newLocalities.some((n) => n.slug === c.slug)), ...newLocalities], null, 1));
-console.log({ projects: projects.length, ...stats, new_localities: newLocalities.map((l) => l.name), nominatim_calls: calls });
+fs.writeFileSync(`${N}/localities.new.json`, JSON.stringify([...carried.filter((c) => !newLocalities.some((n) => n.slug === c.slug)), ...newLocalities, ...osmPlaceLocs.filter((o) => !carried.some((c) => c.slug === o.slug))], null, 1));
+console.log({ projects: projects.length, ...stats, new_localities: newLocalities.map((l) => l.name), osm_place_localities: osmPlaceLocs.length, nominatim_calls: calls });

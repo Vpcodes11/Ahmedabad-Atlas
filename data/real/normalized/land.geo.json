@@ -1731,9 +1731,12 @@
    }
   ],
   "notes": "Educational-purpose plot on 99-year lease; base price after 50% concession under Land Disposal Policy; estimated value Rs 15.49 crore. DeshGujarat 11 May 2026: a 4,427 sq m Hanspura plot was auctioned to Utkarsh Seva Sansthan for Rs 26.6 crore.",
-  "locality_slug": null,
+  "locality_slug": "hanspura",
   "geo": {
-   "accuracy": "unverified"
+   "lat": 23.08107902468693,
+   "lon": 72.68198490142822,
+   "accuracy": "locality",
+   "source": "locality_reference_point"
   }
  },
  {

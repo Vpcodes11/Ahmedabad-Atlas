@@ -9150,7 +9150,7 @@
    "devs_a.jsonl"
   ],
   "notes": "Unit types as stated: 287 Units (Industrial and Commercial Units). Overview text says 263 industrial and commercial units (G+4) vs 287 in unit-types field. Developer page has a maps.app.goo.gl short link only (no literal coordinates); coordinates not recorded. (https://maps.app.goo.gl/ZKCy3UASAYNSkc5K7)",
-  "locality_slug": null,
+  "locality_slug": "asarwa",
   "geo": {
    "lat": 23.0445406,
    "lon": 72.6116057,
@@ -14151,10 +14151,13 @@
    "commercial.jsonl"
   ],
   "notes": "Shopping mall. Year column taken as opening year; secondary source (Wikipedia).",
-  "locality_slug": null,
+  "locality_slug": "kankaria",
   "geo": {
-   "accuracy": "unverified",
-   "note": "No locality or location evidence — not published on the map"
+   "lat": 23.001764991459382,
+   "lon": 72.59408891201019,
+   "accuracy": "locality",
+   "source": "locality_reference_point",
+   "note": "Placed at the Kankaria locality reference point — exact site unknown"
   }
  },
  {
@@ -21917,10 +21920,13 @@
    "devs_a.jsonl"
   ],
   "notes": "GujRERA project ID shown on page: CAA14731 (full registration number not shown).",
-  "locality_slug": null,
+  "locality_slug": "ognaj",
   "geo": {
-   "accuracy": "unverified",
-   "note": "No locality or location evidence — not published on the map"
+   "lat": 23.117790422577755,
+   "lon": 72.51368165016174,
+   "accuracy": "locality",
+   "source": "locality_reference_point",
+   "note": "Placed at the Ognaj locality reference point — exact site unknown"
   }
  },
  {
@@ -32350,7 +32356,7 @@
    "devs_a.jsonl"
   ],
   "notes": null,
-  "locality_slug": null,
+  "locality_slug": "khatraj",
   "geo": {
    "lat": 23.125770918265445,
    "lon": 72.44014971537737,
@@ -32961,7 +32967,7 @@
    "devs_a.jsonl"
   ],
   "notes": "Page lists multiple RERA numbers: Forreste 5: PR/GJ/GANDHINAGAR/KALOL/AUDA/RAA10718/300922; Forreste: PR/GJ/GANDHINAGAR/GANDHINAGAR/AUDA/RAA06788/A4R/161123.",
-  "locality_slug": null,
+  "locality_slug": "khatraj",
   "geo": {
    "lat": 23.139654719419806,
    "lon": 72.42352566892652,
@@ -33563,7 +33569,7 @@
    "devs_a.jsonl"
   ],
   "notes": null,
-  "locality_slug": null,
+  "locality_slug": "khokhra",
   "geo": {
    "lat": 23.00654358496117,
    "lon": 72.61892181422469,
@@ -66615,10 +66621,13 @@
    "devs_b.jsonl"
   ],
   "notes": null,
-  "locality_slug": null,
+  "locality_slug": "vasna",
   "geo": {
-   "accuracy": "unverified",
-   "note": "No locality or location evidence — not published on the map"
+   "lat": 23.002006948747322,
+   "lon": 72.54724144935608,
+   "accuracy": "locality",
+   "source": "locality_reference_point",
+   "note": "Placed at the Vasna locality reference point — exact site unknown"
   }
  },
  {
@@ -66727,7 +66736,7 @@
    "devs_b.jsonl"
   ],
   "notes": null,
-  "locality_slug": null,
+  "locality_slug": "vasna",
   "geo": {
    "lat": 23.0085778,
    "lon": 72.5068788,
